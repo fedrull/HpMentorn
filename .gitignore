@@ -1,0 +1,21 @@
+# Ignore environment variable files
+.env
+
+# Ignore node_modules and bun install dependencies
+node_modules/
+.bun/
+
+# Ignore log files
+*.log
+
+# Ignore OS and editor-specific files
+.DS_Store         # macOS
+Thumbs.db         # Windows
+.vscode/          # VSCode settings
+
+# Ignore Docker-related files
+docker-compose.override.yml
+
+# Ignore build directories (for example, if you're compiling TypeScript)
+dist/
+build/
