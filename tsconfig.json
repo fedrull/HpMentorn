@@ -1,0 +1,15 @@
+{
+    "compilerOptions": {
+      "target": "ES2022",
+      "module": "CommonJS",
+      "strict": true,
+      "esModuleInterop": true,
+      "skipLibCheck": true,
+      "forceConsistentCasingInFileNames": true,
+      "resolveJsonModule": true,
+      "outDir": "./dist"  // Optional: if you plan to compile the files
+    },
+    "include": ["db/**/*.ts"],
+    "exclude": ["node_modules"]
+  }
+  
