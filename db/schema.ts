@@ -1,8 +1,10 @@
-import { pgTable, PgTable, serial, text, varchar } from "drizzle-orm/pg-core";
+import { pgTable, serial, varchar, text, timestamp } from "drizzle-orm/pg-core";
 
-export const users = pgTable("users",{
+export const users = pgTable("users", {
     id: serial("id").primaryKey(),
-    username: varchar("username", {length: 50}).notNull(),
-    email: text("email").notNull(),
-    passwordHash: text("password_hash").notNull()
+    name: varchar("name", { length: 50 }).notNull(), 
+    email: text("email").notNull().unique(),
+    passwordHash: text("password_hash").notNull(),
+    createdAt: timestamp("created_at").defaultNow().notNull(),
+    updatedAt: timestamp("updated_at").defaultNow().notNull(),
 });
