@@ -1,23 +1,37 @@
 {
   "dependencies": {
+    "@esbuild-kit/core-utils": "^3.3.2",
+    "@esbuild-kit/esm-loader": "^2.6.5",
     "bcrypt": "^5.1.1",
     "body-parser": "^1.20.3",
+    "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",
     "drizzle-orm": "^0.36.4",
-    "express": "^4.21.1",
+    "esbuild": "^0.25.0",
+    "express": "4.21.2",
     "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
     "pg": "^8.13.1",
     "postgres": "^3.4.5"
   },
   "devDependencies": {
     "@types/bcrypt": "^5.0.2",
+    "@types/cookie-parser": "^1.4.8",
     "@types/cors": "^2.8.17",
-    "@types/express": "^5.0.0",
+    "@types/express": "^4.17.21",
     "@types/helmet": "^0.0.48",
+    "@types/jsonwebtoken": "^9.0.9",
     "@types/node": "^22.10.1",
     "dotenv": "^16.4.7",
-    "drizzle-kit": "^0.28.1",
+    "drizzle-kit": "^0.19.1",
     "ts-node": "^10.9.2",
-    "typescript": "^5.7.2"
+    "typescript": "5.4.5"
+  },
+  "scripts": {
+    "dev": "npx ts-node api/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "drizzle:generate": "npx drizzle-kit generate --config=drizzle.config.ts",
+    "drizzle:push": "npx drizzle-kit push --config=drizzle.config.ts"
   }
 }
