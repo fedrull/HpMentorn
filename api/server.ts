@@ -4,36 +4,50 @@ import helmet from "helmet";
 import cors from "cors";
 import dotenv from "dotenv";
 import cookieParser from "cookie-parser";
-import authRoutes from "./routes/auth.routes"; // Import the authentication routes
-import userRoutes from "./routes/user.routes"; // User protected routes
+import loginRoutes from "./routes/auth.login";
+import registerRoutes from "./routes/auth.register";
+import userRoutes from "./routes/user.routes";
+import { registerLimiter, loginLimiter } from "./middleware/rateLimiter";
+
 
 dotenv.config();
 
 const app = express();
 const port = process.env.PORT || 3000;
 
-// Middleware
-app.use(express.json());
-app.use(helmet());
-app.use(cors({ origin: "http://localhost:3000", credentials: true }));
+// 🛡️ Middleware
+app.use(express.json()); // Tillåter JSON i request body
+app.use(bodyParser.urlencoded({ extended: true })); // Tillåter form-data (HTML forms)
+app.use(helmet()); // Skyddar mot vanliga webbsårbarheter
+
+// 🔐 Rate Limiting för auth-routes
+app.use("/auth/register", registerLimiter); // Max 10 per minut
+app.use("/auth/login", loginLimiter); // Max 10 per minut
+
+// 🌐 CORS – tillåt frontend från Remix (port 5173 t.ex.)
+app.use(cors({
+  origin: "http://localhost:5173", // Justera om din frontend ligger på en annan port
+  credentials: true
+}));
+
 app.use(cookieParser());
 
+// 🔐 Routes
+app.use("/auth/login", loginRoutes);
+app.use("/auth/register", registerRoutes);
+app.use("/user", userRoutes);
 
-// Routes
-app.use("/auth", authRoutes); // Authentication routes
-app.use("/user", userRoutes); // Register protected routes
-
-// Test route
+// 🧪 Test route
 app.get("/status", (req, res) => {
   res.json({ status: "API is running" });
 });
 
-// Root route
+// 🏠 Root route
 app.get("/", (req, res) => {
   res.send("Welcome to the HP-Mentorn API!");
 });
 
-// Start server
+// 🚀 Start server
 app.listen(port, () => {
-  console.log(`API running at http://localhost:${port}`);
+  console.log(`✅ API running at http://localhost:${port}`);
 });

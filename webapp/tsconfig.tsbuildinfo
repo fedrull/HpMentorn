@@ -1,0 +1,1 @@
+{"root":["./tailwind.config.ts","./vite.config.ts","./app/lib/utils.ts","./app/entry.client.tsx","./app/entry.server.tsx","./app/root.tsx","./app/components/layout/footer.tsx","./app/components/layout/navbar.tsx","./app/components/ui/button.tsx","./app/components/ui/input.tsx","./app/routes/_index.tsx","./app/routes/auth.login.tsx"],"version":"5.8.2"}

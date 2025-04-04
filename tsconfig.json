@@ -10,7 +10,11 @@
     "rootDir": "./",
     "strictPropertyInitialization": false,
     "resolveJsonModule": true,
-    "types": ["node", "express"] 
+    "types": ["node", "express"],
+    "baseUrl": ".",
+    "paths": {
+      "@db/*": ["db/*"]
+    }
   },
   "include": ["api/**/*", "db/**/*"],
   "exclude": ["node_modules", "dist"]

@@ -6,8 +6,8 @@ import {
   ScrollRestoration,
 } from "@remix-run/react";
 import type { LinksFunction } from "@remix-run/node";
-
 import "./tailwind.css";
+import Navbar from "~/components/layout/navbar"; // 🔥 Importera navbar-komponenten
 
 export const links: LinksFunction = () => [
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -18,21 +18,32 @@ export const links: LinksFunction = () => [
   },
   {
     rel: "stylesheet",
-    href: "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap",
+    href: "https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,14..32,100..900;1,14..32,100..900&display=swap",
   },
 ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="sv" className="h-full">
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <Meta />
         <Links />
       </head>
-      <body>
-        {children}
+      <body className="min-h-screen bg-background text-foreground flex flex-col">
+        {/* 🔥 Använder Navbar-komponenten istället */}
+        <Navbar />
+
+        {/* 🌍 Huvudcontent */}
+        <main className="flex-grow container mx-auto p-6">{children}</main>
+
+        {/* 📌 FOOTER */}
+        <footer className="p-4 text-center text-sm text-muted-foreground">
+          &copy; {new Date().getFullYear()} HP-Mentorn. Alla rättigheter reserverade.
+        </footer>
+
+        {/* Remix-scripts */}
         <ScrollRestoration />
         <Scripts />
       </body>
