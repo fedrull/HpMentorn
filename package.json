@@ -30,7 +30,7 @@
     "typescript": "5.4.5"
   },
   "scripts": {
-    "dev": "npx ts-node api/server.ts",
+    "dev": "ts-node -r tsconfig-paths/register api/server.ts",
     "build": "tsc",
     "start": "node dist/server.js",
     "drizzle:generate": "npx drizzle-kit generate --config=drizzle.config.ts",
