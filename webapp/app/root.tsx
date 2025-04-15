@@ -4,10 +4,12 @@ import {
   Outlet,
   Scripts,
   ScrollRestoration,
+  useLocation,
 } from "@remix-run/react";
 import type { LinksFunction } from "@remix-run/node";
 import "./tailwind.css";
-import Navbar from "~/components/layout/navbar"; // 🔥 Importera navbar-komponenten
+import NavbarPublic from "~/components/layout/navbarPublic";
+import NavbarDashboard from "~/components/layout/navbarDashboard";
 
 export const links: LinksFunction = () => [
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -23,6 +25,8 @@ export const links: LinksFunction = () => [
 ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
+  const location = useLocation();
+
   return (
     <html lang="sv" className="h-full">
       <head>
@@ -32,8 +36,12 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
       <body className="min-h-screen bg-background text-foreground flex flex-col">
-        {/* 🔥 Använder Navbar-komponenten istället */}
-        <Navbar />
+        {/* 🔥 Visa rätt navbar beroende på route */}
+        {location.pathname.startsWith("/dashboard") ? (
+          <NavbarDashboard />
+        ) : (
+          <NavbarPublic />
+        )}
 
         {/* 🌍 Huvudcontent */}
         <main className="flex-grow container mx-auto p-6">{children}</main>

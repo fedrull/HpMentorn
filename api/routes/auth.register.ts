@@ -7,16 +7,22 @@ import { users } from "@db/schema";
 
 const router = express.Router();
 
-router.post("/register", async (req, res) => {
+router.post("/", async (req, res) => {
   const { name, email, password } = req.body;
 
   if (!name || !email || !password) {
-    return res.status(400).json({ message: "Name, email, and password are required." });
+    return res
+      .status(400)
+      .json({ message: "Name, email, and password are required." });
   }
 
   try {
     // Check if user already exists
-    const existing = await db.select().from(users).where(eq(users.email, email)).limit(1);
+    const existing = await db
+      .select()
+      .from(users)
+      .where(eq(users.email, email))
+      .limit(1);
     if (existing.length > 0) {
       return res.status(400).json({ message: "User already exists." });
     }
@@ -39,10 +45,12 @@ router.post("/register", async (req, res) => {
     const token = jwt.sign(
       { id: userId, email },
       process.env.JWT_SECRET || "your_jwt_secret",
-      { expiresIn: "1h" }
+      { expiresIn: "1h" },
     );
 
-    return res.status(201).json({ token, message: "User registered successfully." });
+    return res
+      .status(201)
+      .json({ token, message: "User registered successfully." });
   } catch (error) {
     console.error("Error registering user:", error);
     res.status(500).json({ message: "Failed to register user." });

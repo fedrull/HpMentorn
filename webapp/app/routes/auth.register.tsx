@@ -5,8 +5,9 @@ import { Button } from "~/components/ui/button";
 import { useEffect, useState } from "react";
 import { tokenCookie } from "~/sessions";
 import { Moon, Sun } from "lucide-react";
+import { API_URL } from "~/env.server";
 
-const API_URL = "http://localhost:3000/auth/register";
+const REGISTER_URL = `${API_URL}/auth/register`;
 
 type ActionData = {
   error?: string;
@@ -19,7 +20,6 @@ export async function action({ request }: ActionFunctionArgs) {
   const email = formData.get("email");
   const password = formData.get("password");
 
-  // Extra typkontroll
   if (
     typeof name !== "string" ||
     typeof email !== "string" ||
@@ -29,7 +29,7 @@ export async function action({ request }: ActionFunctionArgs) {
   }
 
   try {
-    const response = await fetch(API_URL, {
+    const response = await fetch(REGISTER_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ name, email, password }),
@@ -51,7 +51,10 @@ export async function action({ request }: ActionFunctionArgs) {
       },
     });
   } catch (error) {
-    return json<ActionData>({ error: "Något gick fel. Försök igen!" }, { status: 500 });
+    return json<ActionData>(
+      { error: "Något gick fel. Försök igen!" },
+      { status: 500 }
+    );
   }
 }
 
@@ -62,8 +65,10 @@ export default function RegisterPage() {
   const isSubmitting = navigation.state === "submitting";
 
   const [darkMode, setDarkMode] = useState(() => {
-    return typeof window !== "undefined" &&
-      window.localStorage.getItem("theme") === "dark";
+    return (
+      typeof window !== "undefined" &&
+      window.localStorage.getItem("theme") === "dark"
+    );
   });
 
   useEffect(() => {

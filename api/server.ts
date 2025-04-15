@@ -8,6 +8,8 @@ import loginRoutes from "./routes/auth.login";
 import registerRoutes from "./routes/auth.register";
 import userRoutes from "./routes/user.routes";
 import { registerLimiter, loginLimiter } from "./middleware/rateLimiter";
+import questionRoutes from "./routes/questions.routes";
+import questionSetRoutes from "./routes/questionSets.routes";
 
 
 dotenv.config();
@@ -23,12 +25,16 @@ app.use(helmet()); // Skyddar mot vanliga webbsårbarheter
 // 🔐 Rate Limiting för auth-routes
 app.use("/auth/register", registerLimiter); // Max 10 per minut
 app.use("/auth/login", loginLimiter); // Max 10 per minut
+app.use("/questions", questionRoutes); // <-- Klar!
+app.use("/question-sets", questionSetRoutes);
 
 // 🌐 CORS – tillåt frontend från Remix (port 5173 t.ex.)
-app.use(cors({
-  origin: "http://localhost:5173", // Justera om din frontend ligger på en annan port
-  credentials: true
-}));
+app.use(
+  cors({
+    origin: "http://localhost:5173", // Justera om din frontend ligger på en annan port
+    credentials: true,
+  }),
+);
 
 app.use(cookieParser());
 

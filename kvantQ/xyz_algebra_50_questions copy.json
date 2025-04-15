@@ -1,0 +1,1302 @@
+[
+  {
+    "content": "Vad är värdet på 7x + 5 när x = 5?",
+    "explanation": "7*5 + 5 = 35 + 5 = 40",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "41",
+        "is_correct": false
+      },
+      {
+        "content": "36",
+        "is_correct": false
+      },
+      {
+        "content": "40",
+        "is_correct": true
+      },
+      {
+        "content": "50",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 8x + 3 när x = 2?",
+    "explanation": "8*2 + 3 = 16 + 3 = 19",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "29",
+        "is_correct": false
+      },
+      {
+        "content": "19",
+        "is_correct": true
+      },
+      {
+        "content": "22",
+        "is_correct": false
+      },
+      {
+        "content": "18",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 10x + 8 när x = 5?",
+    "explanation": "10*5 + 8 = 50 + 8 = 58",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "60",
+        "is_correct": false
+      },
+      {
+        "content": "58",
+        "is_correct": true
+      },
+      {
+        "content": "68",
+        "is_correct": false
+      },
+      {
+        "content": "54",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 6x + 2 när x = 8?",
+    "explanation": "6*8 + 2 = 48 + 2 = 50",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "50",
+        "is_correct": true
+      },
+      {
+        "content": "47",
+        "is_correct": false
+      },
+      {
+        "content": "54",
+        "is_correct": false
+      },
+      {
+        "content": "60",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 6x + 2 när x = 9?",
+    "explanation": "6*9 + 2 = 54 + 2 = 56",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "61",
+        "is_correct": false
+      },
+      {
+        "content": "56",
+        "is_correct": true
+      },
+      {
+        "content": "46",
+        "is_correct": false
+      },
+      {
+        "content": "54",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 4x + 10 när x = 1?",
+    "explanation": "4*1 + 10 = 4 + 10 = 14",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "18",
+        "is_correct": false
+      },
+      {
+        "content": "9",
+        "is_correct": false
+      },
+      {
+        "content": "14",
+        "is_correct": true
+      },
+      {
+        "content": "24",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 2x + 6 när x = 7?",
+    "explanation": "2*7 + 6 = 14 + 6 = 20",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "30",
+        "is_correct": false
+      },
+      {
+        "content": "15",
+        "is_correct": false
+      },
+      {
+        "content": "21",
+        "is_correct": false
+      },
+      {
+        "content": "20",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 1x + 7 när x = 3?",
+    "explanation": "1*3 + 7 = 3 + 7 = 10",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "20",
+        "is_correct": false
+      },
+      {
+        "content": "12",
+        "is_correct": false
+      },
+      {
+        "content": "10",
+        "is_correct": true
+      },
+      {
+        "content": "7",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 5x + 5 när x = 7?",
+    "explanation": "5*7 + 5 = 35 + 5 = 40",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "35",
+        "is_correct": false
+      },
+      {
+        "content": "44",
+        "is_correct": false
+      },
+      {
+        "content": "40",
+        "is_correct": true
+      },
+      {
+        "content": "50",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 2x + 2 när x = 2?",
+    "explanation": "2*2 + 2 = 4 + 2 = 6",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "6",
+        "is_correct": true
+      },
+      {
+        "content": "16",
+        "is_correct": false
+      },
+      {
+        "content": "3",
+        "is_correct": false
+      },
+      {
+        "content": "11",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 5x + 6 när x = 5?",
+    "explanation": "5*5 + 6 = 25 + 6 = 31",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "41",
+        "is_correct": false
+      },
+      {
+        "content": "32",
+        "is_correct": false
+      },
+      {
+        "content": "30",
+        "is_correct": false
+      },
+      {
+        "content": "31",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 3x + 5 när x = 2?",
+    "explanation": "3*2 + 5 = 6 + 5 = 11",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "11",
+        "is_correct": true
+      },
+      {
+        "content": "9",
+        "is_correct": false
+      },
+      {
+        "content": "13",
+        "is_correct": false
+      },
+      {
+        "content": "1",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 7x + 2 när x = 10?",
+    "explanation": "7*10 + 2 = 70 + 2 = 72",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "72",
+        "is_correct": true
+      },
+      {
+        "content": "73",
+        "is_correct": false
+      },
+      {
+        "content": "70",
+        "is_correct": false
+      },
+      {
+        "content": "62",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 3x + 5 när x = 8?",
+    "explanation": "3*8 + 5 = 24 + 5 = 29",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "28",
+        "is_correct": false
+      },
+      {
+        "content": "32",
+        "is_correct": false
+      },
+      {
+        "content": "29",
+        "is_correct": true
+      },
+      {
+        "content": "39",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 9x + 1 när x = 2?",
+    "explanation": "9*2 + 1 = 18 + 1 = 19",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "29",
+        "is_correct": false
+      },
+      {
+        "content": "18",
+        "is_correct": false
+      },
+      {
+        "content": "20",
+        "is_correct": false
+      },
+      {
+        "content": "19",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 3x + 1 när x = 3?",
+    "explanation": "3*3 + 1 = 9 + 1 = 10",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "0",
+        "is_correct": false
+      },
+      {
+        "content": "6",
+        "is_correct": false
+      },
+      {
+        "content": "10",
+        "is_correct": true
+      },
+      {
+        "content": "12",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 4x + 5 när x = 2?",
+    "explanation": "4*2 + 5 = 8 + 5 = 13",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "9",
+        "is_correct": false
+      },
+      {
+        "content": "23",
+        "is_correct": false
+      },
+      {
+        "content": "13",
+        "is_correct": true
+      },
+      {
+        "content": "15",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 8x + 5 när x = 10?",
+    "explanation": "8*10 + 5 = 80 + 5 = 85",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "85",
+        "is_correct": true
+      },
+      {
+        "content": "88",
+        "is_correct": false
+      },
+      {
+        "content": "95",
+        "is_correct": false
+      },
+      {
+        "content": "82",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 4x + 10 när x = 10?",
+    "explanation": "4*10 + 10 = 40 + 10 = 50",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "50",
+        "is_correct": true
+      },
+      {
+        "content": "48",
+        "is_correct": false
+      },
+      {
+        "content": "60",
+        "is_correct": false
+      },
+      {
+        "content": "52",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 7x + 2 när x = 9?",
+    "explanation": "7*9 + 2 = 63 + 2 = 65",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "55",
+        "is_correct": false
+      },
+      {
+        "content": "70",
+        "is_correct": false
+      },
+      {
+        "content": "65",
+        "is_correct": true
+      },
+      {
+        "content": "62",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 1x + 9 när x = 1?",
+    "explanation": "1*1 + 9 = 1 + 9 = 10",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "8",
+        "is_correct": false
+      },
+      {
+        "content": "10",
+        "is_correct": true
+      },
+      {
+        "content": "20",
+        "is_correct": false
+      },
+      {
+        "content": "14",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 5x + 7 när x = 6?",
+    "explanation": "5*6 + 7 = 30 + 7 = 37",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "34",
+        "is_correct": false
+      },
+      {
+        "content": "27",
+        "is_correct": false
+      },
+      {
+        "content": "38",
+        "is_correct": false
+      },
+      {
+        "content": "37",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 3x + 1 när x = 5?",
+    "explanation": "3*5 + 1 = 15 + 1 = 16",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "21",
+        "is_correct": false
+      },
+      {
+        "content": "16",
+        "is_correct": true
+      },
+      {
+        "content": "26",
+        "is_correct": false
+      },
+      {
+        "content": "15",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 1x + 9 när x = 7?",
+    "explanation": "1*7 + 9 = 7 + 9 = 16",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "6",
+        "is_correct": false
+      },
+      {
+        "content": "16",
+        "is_correct": true
+      },
+      {
+        "content": "12",
+        "is_correct": false
+      },
+      {
+        "content": "19",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 4x + 8 när x = 3?",
+    "explanation": "4*3 + 8 = 12 + 8 = 20",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "23",
+        "is_correct": false
+      },
+      {
+        "content": "19",
+        "is_correct": false
+      },
+      {
+        "content": "30",
+        "is_correct": false
+      },
+      {
+        "content": "20",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 3x + 2 när x = 3?",
+    "explanation": "3*3 + 2 = 9 + 2 = 11",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "12",
+        "is_correct": false
+      },
+      {
+        "content": "11",
+        "is_correct": true
+      },
+      {
+        "content": "8",
+        "is_correct": false
+      },
+      {
+        "content": "1",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 5x + 7 när x = 7?",
+    "explanation": "5*7 + 7 = 35 + 7 = 42",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "32",
+        "is_correct": false
+      },
+      {
+        "content": "45",
+        "is_correct": false
+      },
+      {
+        "content": "42",
+        "is_correct": true
+      },
+      {
+        "content": "40",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 3x + 8 när x = 5?",
+    "explanation": "3*5 + 8 = 15 + 8 = 23",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "19",
+        "is_correct": false
+      },
+      {
+        "content": "28",
+        "is_correct": false
+      },
+      {
+        "content": "23",
+        "is_correct": true
+      },
+      {
+        "content": "13",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 1x + 8 när x = 9?",
+    "explanation": "1*9 + 8 = 9 + 8 = 17",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "16",
+        "is_correct": false
+      },
+      {
+        "content": "19",
+        "is_correct": false
+      },
+      {
+        "content": "17",
+        "is_correct": true
+      },
+      {
+        "content": "27",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 9x + 10 när x = 5?",
+    "explanation": "9*5 + 10 = 45 + 10 = 55",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "50",
+        "is_correct": false
+      },
+      {
+        "content": "65",
+        "is_correct": false
+      },
+      {
+        "content": "60",
+        "is_correct": false
+      },
+      {
+        "content": "55",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 7x + 2 när x = 7?",
+    "explanation": "7*7 + 2 = 49 + 2 = 51",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "51",
+        "is_correct": true
+      },
+      {
+        "content": "61",
+        "is_correct": false
+      },
+      {
+        "content": "46",
+        "is_correct": false
+      },
+      {
+        "content": "56",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 10x + 5 när x = 8?",
+    "explanation": "10*8 + 5 = 80 + 5 = 85",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "75",
+        "is_correct": false
+      },
+      {
+        "content": "85",
+        "is_correct": true
+      },
+      {
+        "content": "84",
+        "is_correct": false
+      },
+      {
+        "content": "87",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 7x + 9 när x = 6?",
+    "explanation": "7*6 + 9 = 42 + 9 = 51",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "46",
+        "is_correct": false
+      },
+      {
+        "content": "51",
+        "is_correct": true
+      },
+      {
+        "content": "61",
+        "is_correct": false
+      },
+      {
+        "content": "55",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 8x + 5 när x = 9?",
+    "explanation": "8*9 + 5 = 72 + 5 = 77",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "81",
+        "is_correct": false
+      },
+      {
+        "content": "77",
+        "is_correct": true
+      },
+      {
+        "content": "75",
+        "is_correct": false
+      },
+      {
+        "content": "87",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 9x + 10 när x = 7?",
+    "explanation": "9*7 + 10 = 63 + 10 = 73",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "73",
+        "is_correct": true
+      },
+      {
+        "content": "71",
+        "is_correct": false
+      },
+      {
+        "content": "77",
+        "is_correct": false
+      },
+      {
+        "content": "63",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 4x + 9 när x = 8?",
+    "explanation": "4*8 + 9 = 32 + 9 = 41",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "41",
+        "is_correct": true
+      },
+      {
+        "content": "37",
+        "is_correct": false
+      },
+      {
+        "content": "51",
+        "is_correct": false
+      },
+      {
+        "content": "42",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 8x + 1 när x = 4?",
+    "explanation": "8*4 + 1 = 32 + 1 = 33",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "33",
+        "is_correct": true
+      },
+      {
+        "content": "35",
+        "is_correct": false
+      },
+      {
+        "content": "43",
+        "is_correct": false
+      },
+      {
+        "content": "32",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 10x + 8 när x = 4?",
+    "explanation": "10*4 + 8 = 40 + 8 = 48",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "52",
+        "is_correct": false
+      },
+      {
+        "content": "44",
+        "is_correct": false
+      },
+      {
+        "content": "38",
+        "is_correct": false
+      },
+      {
+        "content": "48",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 3x + 2 när x = 4?",
+    "explanation": "3*4 + 2 = 12 + 2 = 14",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "18",
+        "is_correct": false
+      },
+      {
+        "content": "14",
+        "is_correct": true
+      },
+      {
+        "content": "4",
+        "is_correct": false
+      },
+      {
+        "content": "10",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 8x + 6 när x = 8?",
+    "explanation": "8*8 + 6 = 64 + 6 = 70",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "70",
+        "is_correct": true
+      },
+      {
+        "content": "60",
+        "is_correct": false
+      },
+      {
+        "content": "68",
+        "is_correct": false
+      },
+      {
+        "content": "75",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 2x + 7 när x = 5?",
+    "explanation": "2*5 + 7 = 10 + 7 = 17",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "14",
+        "is_correct": false
+      },
+      {
+        "content": "20",
+        "is_correct": false
+      },
+      {
+        "content": "17",
+        "is_correct": true
+      },
+      {
+        "content": "27",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 2x + 3 när x = 5?",
+    "explanation": "2*5 + 3 = 10 + 3 = 13",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "16",
+        "is_correct": false
+      },
+      {
+        "content": "8",
+        "is_correct": false
+      },
+      {
+        "content": "3",
+        "is_correct": false
+      },
+      {
+        "content": "13",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 6x + 9 när x = 2?",
+    "explanation": "6*2 + 9 = 12 + 9 = 21",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "24",
+        "is_correct": false
+      },
+      {
+        "content": "17",
+        "is_correct": false
+      },
+      {
+        "content": "21",
+        "is_correct": true
+      },
+      {
+        "content": "31",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 2x + 5 när x = 3?",
+    "explanation": "2*3 + 5 = 6 + 5 = 11",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "11",
+        "is_correct": true
+      },
+      {
+        "content": "7",
+        "is_correct": false
+      },
+      {
+        "content": "12",
+        "is_correct": false
+      },
+      {
+        "content": "1",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 9x + 3 när x = 3?",
+    "explanation": "9*3 + 3 = 27 + 3 = 30",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "30",
+        "is_correct": true
+      },
+      {
+        "content": "26",
+        "is_correct": false
+      },
+      {
+        "content": "31",
+        "is_correct": false
+      },
+      {
+        "content": "40",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 10x + 8 när x = 8?",
+    "explanation": "10*8 + 8 = 80 + 8 = 88",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "78",
+        "is_correct": false
+      },
+      {
+        "content": "93",
+        "is_correct": false
+      },
+      {
+        "content": "88",
+        "is_correct": true
+      },
+      {
+        "content": "85",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 3x + 3 när x = 7?",
+    "explanation": "3*7 + 3 = 21 + 3 = 24",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "24",
+        "is_correct": true
+      },
+      {
+        "content": "23",
+        "is_correct": false
+      },
+      {
+        "content": "25",
+        "is_correct": false
+      },
+      {
+        "content": "14",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 10x + 2 när x = 5?",
+    "explanation": "10*5 + 2 = 50 + 2 = 52",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "52",
+        "is_correct": true
+      },
+      {
+        "content": "62",
+        "is_correct": false
+      },
+      {
+        "content": "50",
+        "is_correct": false
+      },
+      {
+        "content": "55",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 9x + 3 när x = 9?",
+    "explanation": "9*9 + 3 = 81 + 3 = 84",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "86",
+        "is_correct": false
+      },
+      {
+        "content": "94",
+        "is_correct": false
+      },
+      {
+        "content": "83",
+        "is_correct": false
+      },
+      {
+        "content": "84",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "Vad är värdet på 3x + 5 när x = 1?",
+    "explanation": "3*1 + 5 = 3 + 5 = 8",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "8",
+        "is_correct": true
+      },
+      {
+        "content": "-2",
+        "is_correct": false
+      },
+      {
+        "content": "7",
+        "is_correct": false
+      },
+      {
+        "content": "13",
+        "is_correct": false
+      }
+    ]
+  }
+]
