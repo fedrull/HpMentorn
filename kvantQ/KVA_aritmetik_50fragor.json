@@ -1,0 +1,1302 @@
+[
+  {
+    "content": "Kvantitet I: 6 + 9\nKvantitet II: 15",
+    "explanation": "Kvantitet I = 6 + 9 = 15. Kvantitet II = 15. De är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 1/2\nKvantitet II: 0,5",
+    "explanation": "1/2 = 0,5. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 25 % av 80\nKvantitet II: 20",
+    "explanation": "25 % = 0,25. 0,25 * 80 = 20. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 3 * 4\nKvantitet II: 6 + 6",
+    "explanation": "3 * 4 = 12, 6 + 6 = 12. De är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 0,1 * 100\nKvantitet II: 10",
+    "explanation": "0,1 * 100 = 10. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 100 - 25\nKvantitet II: 75",
+    "explanation": "100 - 25 = 75. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 2^3\nKvantitet II: 8",
+    "explanation": "2^3 = 8. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 0,2 * 50\nKvantitet II: 10",
+    "explanation": "0,2 * 50 = 10. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 3/5\nKvantitet II: 0,6",
+    "explanation": "3/5 = 0,6. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 12 * 2\nKvantitet II: 30 - 6",
+    "explanation": "12 * 2 = 24, 30 - 6 = 24. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 30 % av 50\nKvantitet II: 15",
+    "explanation": "30 % = 0,3. 0,3 * 50 = 15. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 3^2\nKvantitet II: 9",
+    "explanation": "3^2 = 9. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 2 * 5 + 1\nKvantitet II: 11",
+    "explanation": "2 * 5 + 1 = 11. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 0,25 * 40\nKvantitet II: 10",
+    "explanation": "0,25 * 40 = 10. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 60 - 15\nKvantitet II: 45",
+    "explanation": "60 - 15 = 45. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 7 * 3\nKvantitet II: 21",
+    "explanation": "7 * 3 = 21. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 90 / 2\nKvantitet II: 45",
+    "explanation": "90 / 2 = 45. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 8 * 2\nKvantitet II: 16",
+    "explanation": "8 * 2 = 16. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 2^4\nKvantitet II: 16",
+    "explanation": "2^4 = 16. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 4 + 6\nKvantitet II: 9",
+    "explanation": "4 + 6 = 10, vilket är större än 9.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": true
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": false
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 50 % av 60\nKvantitet II: 30",
+    "explanation": "50 % = 0,5. 0,5 * 60 = 30. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 5 * 5\nKvantitet II: 10 + 15",
+    "explanation": "5 * 5 = 25, 10 + 15 = 25. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 6 * 7\nKvantitet II: 42",
+    "explanation": "6 * 7 = 42. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 2^5\nKvantitet II: 32",
+    "explanation": "2^5 = 32. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 100 / 4\nKvantitet II: 25",
+    "explanation": "100 / 4 = 25. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 3^2 + 1\nKvantitet II: 10",
+    "explanation": "3^2 = 9, 9 + 1 = 10. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 7 + 8\nKvantitet II: 14 + 1",
+    "explanation": "7 + 8 = 15, 14 + 1 = 15. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 6^2\nKvantitet II: 36",
+    "explanation": "6^2 = 36. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 3 + 3 * 3\nKvantitet II: 18",
+    "explanation": "Multiplikation först: 3 + (3 * 3) = 3 + 9 = 12. 12 < 18.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": true
+      },
+      {
+        "content": "De är lika",
+        "is_correct": false
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 0,1 + 0,2\nKvantitet II: 0,3",
+    "explanation": "0,1 + 0,2 = 0,3. Kvantiteterna är lika.",
+    "difficulty": 1,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: a + a\nKvantitet II: 2a",
+    "explanation": "a + a = 2a oavsett a. Kvantiteterna är lika.",
+    "difficulty": 2,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 1/x\nKvantitet II: x",
+    "explanation": "Om x > 1 så är 1/x < x. Men om 0 < x < 1 så är 1/x > x. Information saknas om x.",
+    "difficulty": 2,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": false
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": true
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: x^2\nKvantitet II: |x|",
+    "explanation": "För x > 1 så är x^2 > |x|. För 0 < x < 1 så är x^2 < |x|. Det går inte att avgöra.",
+    "difficulty": 2,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": false
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": true
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: x^2 - 4\nKvantitet II: (x - 2)(x + 2)",
+    "explanation": "x^2 - 4 = (x - 2)(x + 2). Kvantiteterna är lika.",
+    "difficulty": 2,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: x + y\nKvantitet II: y + x",
+    "explanation": "Addition är kommutativ, så x + y = y + x.",
+    "difficulty": 2,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: (x + 1)^2\nKvantitet II: x^2 + 2x + 1",
+    "explanation": "(x + 1)^2 = x^2 + 2x + 1. Kvantiteterna är lika.",
+    "difficulty": 2,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: x^2\nKvantitet II: x",
+    "explanation": "Om 0 < x < 1 så är x^2 < x, men om x > 1 så är x^2 > x. Går ej att avgöra.",
+    "difficulty": 2,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": false
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": true
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: |x - 3|\nKvantitet II: 3 - x",
+    "explanation": "Om x < 3 så är båda lika, men om x > 3 så är |x - 3| positivt och 3 - x negativt. Går ej att avgöra.",
+    "difficulty": 2,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": false
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": true
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 2a + 3a\nKvantitet II: 5a",
+    "explanation": "2a + 3a = 5a. Kvantiteterna är lika.",
+    "difficulty": 2,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: (a + b)^2\nKvantitet II: a^2 + 2ab + b^2",
+    "explanation": "(a + b)^2 = a^2 + 2ab + b^2. Kvantiteterna är lika.",
+    "difficulty": 2,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: (x - 2)^2\nKvantitet II: x^2 - 4",
+    "explanation": "(x - 2)^2 = x^2 - 4x + 4. Det är inte lika med x^2 - 4, så det går ej att avgöra utan värde på x.",
+    "difficulty": 2,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": false
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": true
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: x(x + 1)\nKvantitet II: x^2 + x",
+    "explanation": "x(x + 1) = x^2 + x. Kvantiteterna är lika.",
+    "difficulty": 2,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: x - x^2\nKvantitet II: x(1 - x)",
+    "explanation": "x - x^2 = x(1 - x). Kvantiteterna är lika.",
+    "difficulty": 2,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: 1/(x + 1)\nKvantitet II: 1/x",
+    "explanation": "Om x > 0 så är x + 1 > x, så 1/(x + 1) < 1/x. Men för negativa x är det tvärtom. Går ej att avgöra.",
+    "difficulty": 2,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": false
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": true
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: x^2 - 1\nKvantitet II: (x - 1)(x + 1)",
+    "explanation": "(x - 1)(x + 1) = x^2 - 1. Kvantiteterna är lika.",
+    "difficulty": 2,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: a^2 + 2a\nKvantitet II: (a + 1)^2",
+    "explanation": "(a + 1)^2 = a^2 + 2a + 1. Det är större än a^2 + 2a med 1 enhet. II är större.",
+    "difficulty": 3,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": true
+      },
+      {
+        "content": "De är lika",
+        "is_correct": false
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: (a - b)^2\nKvantitet II: a^2 - b^2",
+    "explanation": "(a - b)^2 = a^2 - 2ab + b^2, medan a^2 - b^2 = (a - b)(a + b). De är inte lika, och vilken som är störst beror på a och b. Går ej att avgöra.",
+    "difficulty": 3,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": false
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": true
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: √(a^2)\nKvantitet II: a",
+    "explanation": "√(a^2) = |a|. Alltså om a < 0 så är √(a^2) > a. Går ej att avgöra utan tecken på a.",
+    "difficulty": 3,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": false
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": true
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: x^2 - 4x + 4\nKvantitet II: (x - 2)^2",
+    "explanation": "x^2 - 4x + 4 = (x - 2)^2. Kvantiteterna är exakt lika.",
+    "difficulty": 3,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": true
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": false
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  },
+  {
+    "content": "Kvantitet I: x^2 - y^2\nKvantitet II: (x - y)^2",
+    "explanation": "x^2 - y^2 = (x - y)(x + y), (x - y)^2 = x^2 - 2xy + y^2. Det är olika uttryck. Jämförelse kräver mer info.",
+    "difficulty": 3,
+    "answers": [
+      {
+        "content": "A är större",
+        "is_correct": false
+      },
+      {
+        "content": "B är större",
+        "is_correct": false
+      },
+      {
+        "content": "De är lika",
+        "is_correct": false
+      },
+      {
+        "content": "Informationen räcker inte till",
+        "is_correct": true
+      }
+    ],
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "KVA"
+  }
+]

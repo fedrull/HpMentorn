@@ -1,4 +1,4 @@
-import { pgTable, uuid, varchar, text, timestamp, integer, serial, boolean } from "drizzle-orm/pg-core";
+import { pgTable, uuid, varchar, text, timestamp, integer, serial, boolean, } from "drizzle-orm/pg-core";
 
 export const users = pgTable("users", {
   id: uuid("id").primaryKey().defaultRandom(),
@@ -15,6 +15,8 @@ export const questions = pgTable("questions", {
   explanation: text("explanation"),
   difficulty: integer("difficulty"),
   type: text("type").notNull(),
+  createdAt: timestamp("created_at").defaultNow().notNull(),
+  updatedAt: timestamp("updated_at").defaultNow().notNull(),
 });
 
 export const answers = pgTable("answers", {

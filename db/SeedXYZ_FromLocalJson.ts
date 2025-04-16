@@ -28,6 +28,7 @@ const seedXYZ = async () => {
 
   for (const q of xyzAlgebraQuestions) {
     const questionId = randomUUID();
+    const now = new Date();
 
     await db.insert(questions).values({
       id: questionId,
@@ -35,6 +36,8 @@ const seedXYZ = async () => {
       explanation: q.explanation,
       difficulty: q.difficulty,
       type: q.type,
+      createdAt: now,
+      updatedAt: now,
     });
 
     await db.insert(answers).values(
