@@ -1,0 +1,1536 @@
+[
+  {
+    "content": "I: 3x + 2\nII: 2x + 4\nx = 1",
+    "explanation": "I = 3(1) + 2 = 5, II = 2(1) + 4 = 6 \u21d2 II \u00e4r st\u00f6rre. S\u00e4tt in v\u00e4rdet p\u00e5 x i b\u00e5da uttryck och j\u00e4mf\u00f6r resultatet.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x + x\nII: 2x",
+    "explanation": "x + x = 2x, allts\u00e5 uttrycken \u00e4r exakt lika. Det inneb\u00e4r att b\u00e5da uttryck ger samma v\u00e4rde oavsett x.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: (x + 1)\u00b2\nII: x\u00b2 + 2x + 1",
+    "explanation": "Kvadreringsregel: (x + 1)\u00b2 = x\u00b2 + 2x + 1 \u21d2 uttrycken \u00e4r lika. Det inneb\u00e4r att b\u00e5da uttryck ger samma v\u00e4rde oavsett x.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x - 5\nII: 5 - x n\u00e4r x = 2",
+    "explanation": "I = -3, II = 3 \u21d2 II \u00e4r st\u00f6rre. S\u00e4tt in v\u00e4rdet p\u00e5 x i b\u00e5da uttryck och j\u00e4mf\u00f6r resultatet.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x + 3 = 7\nII: x = 4",
+    "explanation": "L\u00f6s I: x = 4 \u21d2 uttrycken \u00e4r lika. Det inneb\u00e4r att b\u00e5da uttryck ger samma v\u00e4rde oavsett x.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: 2(x + 1)\nII: 2x + 1",
+    "explanation": "I = 2x + 2, II = 2x + 1 \u21d2 I \u00e4r st\u00f6rre. Detta g\u00e4ller f\u00f6r alla x i det givna intervallet eller generellt.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: 2\u00b2\nII: 2 * 2",
+    "explanation": "B\u00e5da ger 4, allts\u00e5 \u00e4r de lika stora. Det inneb\u00e4r att b\u00e5da uttryck ger samma v\u00e4rde oavsett x.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x/x\nII: 1 (x \u2260 0)",
+    "explanation": "x/x = 1 s\u00e5 l\u00e4nge x \u2260 0, allts\u00e5 \u00e4r de lika. Det inneb\u00e4r att b\u00e5da uttryck ger samma v\u00e4rde oavsett x.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: |x| n\u00e4r x = -3\nII: x",
+    "explanation": "I = 3, II = -3 \u21d2 I \u00e4r st\u00f6rre. S\u00e4tt in v\u00e4rdet p\u00e5 x i b\u00e5da uttryck och j\u00e4mf\u00f6r resultatet.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x + 1\nII: x - 1 n\u00e4r x = 2",
+    "explanation": "I = 3, II = 1 \u21d2 I \u00e4r st\u00f6rre. S\u00e4tt in v\u00e4rdet p\u00e5 x i b\u00e5da uttryck och j\u00e4mf\u00f6r resultatet.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: 3(x + 2)\nII: 3x + 5",
+    "explanation": "I = 3x + 6, II = 3x + 5 \u21d2 I \u00e4r st\u00f6rre. Detta g\u00e4ller f\u00f6r alla x i det givna intervallet eller generellt.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 - 4x + 4\nII: (x - 2)\u00b2",
+    "explanation": "Kvadreringsregel: (x - 2)\u00b2 = x\u00b2 - 4x + 4 \u21d2 lika uttryck. Det inneb\u00e4r att b\u00e5da uttryck ger samma v\u00e4rde oavsett x.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 + x\nII: x(x + 1)",
+    "explanation": "Utveckla II = x\u00b2 + x \u21d2 lika uttryck. Det inneb\u00e4r att b\u00e5da uttryck ger samma v\u00e4rde oavsett x.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 - 9\nII: (x - 3)(x + 3)",
+    "explanation": "Konjugatregeln: x\u00b2 - 9 = (x - 3)(x + 3) \u21d2 lika uttryck. Det inneb\u00e4r att b\u00e5da uttryck ger samma v\u00e4rde oavsett x.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: 1/x\nII: x n\u00e4r x = 0.5",
+    "explanation": "I = 2, II = 0.5 \u21d2 I \u00e4r st\u00f6rre. S\u00e4tt in v\u00e4rdet p\u00e5 x i b\u00e5da uttryck och j\u00e4mf\u00f6r resultatet.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 + 4x + 3\nII: (x + 1)(x + 3)",
+    "explanation": "Faktorisera I = (x + 1)(x + 3) \u21d2 lika uttryck. Det inneb\u00e4r att b\u00e5da uttryck ger samma v\u00e4rde oavsett x.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2\nII: |x| n\u00e4r x = -2",
+    "explanation": "I = 4, II = 2 \u21d2 I \u00e4r st\u00f6rre. S\u00e4tt in v\u00e4rdet p\u00e5 x i b\u00e5da uttryck och j\u00e4mf\u00f6r resultatet.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: 2x + 3 = 7\nII: x = 2",
+    "explanation": "L\u00f6s I: x = 2 \u21d2 uttrycken \u00e4r lika. Det inneb\u00e4r att b\u00e5da uttryck ger samma v\u00e4rde oavsett x.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: (x + 2)(x + 2)\nII: x\u00b2 + 4x + 4",
+    "explanation": "Kvadreringsregel: (x + 2)\u00b2 = x\u00b2 + 4x + 4 \u21d2 lika uttryck. Det inneb\u00e4r att b\u00e5da uttryck ger samma v\u00e4rde oavsett x.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 - 2x + 1\nII: (x - 1)\u00b2 + 1",
+    "explanation": "I = (x - 1)\u00b2, II = (x - 1)\u00b2 + 1 \u21d2 II \u00e4r st\u00f6rre oavsett x. Detta g\u00e4ller f\u00f6r alla x i det givna intervallet eller generellt.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 - 2x - 3\nII: (x - 3)(x + 1)",
+    "explanation": "Faktorisering av I ger (x - 3)(x + 1), allts\u00e5 uttrycken \u00e4r lika.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 + 2x + 1\nII: (x - 1)\u00b2",
+    "explanation": "I = (x + 1)\u00b2 medan II = (x - 1)\u00b2, allts\u00e5 olika uttryck. Det g\u00e5r inte att avg\u00f6ra generellt vilket som \u00e4r st\u00f6rre.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "I: \u221a(x\u00b2)\nII: x n\u00e4r x < 0",
+    "explanation": "\u221a(x\u00b2) = |x| = -x n\u00e4r x < 0. II \u00e4r mindre \u00e4n I.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 + x\nII: x n\u00e4r x = 2",
+    "explanation": "I = 4 + 2 = 6, II = 2 \u21d2 I \u00e4r st\u00f6rre.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: (x + 2)(x - 2)\nII: x\u00b2 - 4",
+    "explanation": "Detta \u00e4r konjugatregeln: (x + 2)(x - 2) = x\u00b2 - 4 \u21d2 lika uttryck.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: (x - 1)\u00b2\nII: x\u00b2 - 2x + 1",
+    "explanation": "Utveckling av I ger exakt II \u21d2 lika uttryck.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: 1/x\nII: x n\u00e4r x = 0.5",
+    "explanation": "I = 2, II = 0.5 \u21d2 I \u00e4r st\u00f6rre.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b3\nII: x\u00b2 n\u00e4r x = 0.5",
+    "explanation": "I = 0.125, II = 0.25 \u21d2 II \u00e4r st\u00f6rre.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 - x\nII: 0 n\u00e4r x = 1",
+    "explanation": "I = 1 - 1 = 0, II = 0 \u21d2 lika.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: |x - 3|\nII: 3 - x n\u00e4r x > 3",
+    "explanation": "I = x - 3, II = 3 - x \u21d2 I > II n\u00e4r x > 3.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: 2x + 1 = 7\nII: x = 3",
+    "explanation": "L\u00f6s I: x = 3 \u21d2 uttrycken \u00e4r lika.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: (x + 3)\u00b2\nII: x\u00b2 + 6x + 9",
+    "explanation": "Utveckling av I ger II \u21d2 lika uttryck.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 - 4x + 4\nII: (x - 1)(x - 3)",
+    "explanation": "I = (x - 2)\u00b2, II = x\u00b2 - 4x + 3 \u21d2 I > II om x \u2260 2 \u21d2 Det g\u00e5r ej att avg\u00f6ra generellt.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "I: (x + 1)(x - 1)\nII: x\u00b2 - 1",
+    "explanation": "Konjugatregeln: (x + 1)(x - 1) = x\u00b2 - 1 \u21d2 lika.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: \u221ax\u00b2\nII: -x n\u00e4r x < 0",
+    "explanation": "B\u00e5da ger |x| \u21d2 lika uttryck.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 - 1/x\u00b2 n\u00e4r x = 2\nII: 0",
+    "explanation": "I = 4 - 0.25 = 3.75 \u21d2 I \u00e4r st\u00f6rre.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 - 2x\nII: x(x - 2)",
+    "explanation": "Utveckla II = x\u00b2 - 2x \u21d2 lika uttryck.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 + 3x + 2\nII: (x + 2)(x + 1)",
+    "explanation": "Utveckling av II = x\u00b2 + 3x + 2 \u21d2 lika.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 - 9\nII: (x + 3)(x - 3)",
+    "explanation": "Konjugatregeln \u21d2 lika uttryck.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 + 4x + 3\nII: x\u00b2 + 2x + 1",
+    "explanation": "I - II = 2x + 2 \u21d2 I > II om x > -1 \u21d2 Det g\u00e5r ej att avg\u00f6ra utan x.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "I: 2x - 3\nII: 3x - 2\nx = 1",
+    "explanation": "I = 2(1) - 3 = -1, II = 3(1) - 2 = 1 \u2192 II \u00e4r st\u00f6rre.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: (x + 3)(x - 3)\nII: x\u00b2 - 9",
+    "explanation": "I \u00e4r en utveckling av konjugatregeln: x\u00b2 - 9 = x\u00b2 - 9 \u2192 uttrycken \u00e4r lika.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2\nII: x n\u00e4r x = -2",
+    "explanation": "I = 4, II = -2 \u2192 x\u00b2 \u00e4r st\u00f6rre.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: (x + 1)\u00b2\nII: x\u00b2 + 1 n\u00e4r x = 2",
+    "explanation": "I = 9, II = 5 \u2192 I \u00e4r st\u00f6rre.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x(x + 1)\nII: x\u00b2 + x",
+    "explanation": "Multiplicerar man ut I f\u00e5r man x\u00b2 + x vilket \u00e4r exakt samma som II.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: 2x + 4 = 10\nII: x = 3",
+    "explanation": "L\u00f6ser I: 2x = 6 \u21d2 x = 3 \u2192 allts\u00e5 samma v\u00e4rde.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 + 2x + 1\nII: x\u00b2 + 1\nx = -1",
+    "explanation": "I = 0, II = 1 \u2192 II \u00e4r st\u00f6rre.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: 3x + 2 = 2x + 5\nII: x = 3",
+    "explanation": "L\u00f6s I: x = 3 \u21d2 samma som II \u2192 De \u00e4r lika.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2\nII: -x\u00b2",
+    "explanation": "F\u00f6r alla x \u2260 0 \u00e4r x\u00b2 > -x\u00b2. Men f\u00f6r x = 0 \u00e4r de lika. Utan v\u00e4rde p\u00e5 x kan man inte avg\u00f6ra.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "I: (x + 2)\u00b2\nII: x\u00b2 + 4 n\u00e4r x = -2",
+    "explanation": "I = 0, II = 4 + 4 = 8 \u21d2 II \u00e4r st\u00f6rre.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: L\u00f6sningen till ekvationen 2x + 5 = 13\nII: 4",
+    "explanation": "L\u00f6s I: 2x = 8 \u21d2 x = 4. Allts\u00e5 uttrycken \u00e4r lika.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: L\u00f6sningen till ekvationen x\u00b2 = 16\nII: 4",
+    "explanation": "x\u00b2 = 16 \u21d2 x = \u00b14, allts\u00e5 det g\u00e5r inte att avg\u00f6ra utan mer information.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "I: (x + 1)(x - 2)\nII: x\u00b2 - x - 2",
+    "explanation": "Utvecklar I: x\u00b2 - x - 2, allts\u00e5 uttrycken \u00e4r lika.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x + 1/x n\u00e4r x = 2\nII: x - 1/x n\u00e4r x = 2",
+    "explanation": "I = 2 + 0.5 = 2.5, II = 2 - 0.5 = 1.5 \u2192 I \u00e4r st\u00f6rre.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: L\u00f6sningen till 3(x - 2) = x + 4\nII: 5",
+    "explanation": "3x - 6 = x + 4 \u21d2 2x = 10 \u21d2 x = 5. De \u00e4r lika.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 + 2x + 1\nII: x\u00b2 + x + 1 n\u00e4r x = -1",
+    "explanation": "I = 0, II = 1 \u2192 II \u00e4r st\u00f6rre.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": true
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": false
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: 2(x + 4) - x\nII: x + 8 n\u00e4r x = 2",
+    "explanation": "I = 2(6) - 2 = 10, II = 10. De \u00e4r lika.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: |x - 3|\nII: 3 - x n\u00e4r x = 2",
+    "explanation": "I = |2 - 3| = 1, II = 1 \u2192 De \u00e4r lika.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I: x\u00b2 + 2x + 1\nII: x\u00b2 + 1 n\u00e4r x = 0",
+    "explanation": "I = 0 + 0 + 1 = 1, II = 1. De \u00e4r lika.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "algebra",
+    "question_set": "KVA",
+    "answers": [
+      {
+        "content": "A) I \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "B) II \u00e4r st\u00f6rre",
+        "is_correct": false
+      },
+      {
+        "content": "C) De \u00e4r lika",
+        "is_correct": true
+      },
+      {
+        "content": "D) Det g\u00e5r ej att avg\u00f6ra",
+        "is_correct": false
+      }
+    ]
+  }
+]
