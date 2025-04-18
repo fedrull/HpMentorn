@@ -11,6 +11,7 @@ export const users = pgTable("users", {
 
 export const questions = pgTable("questions", {
   id: uuid("id").primaryKey().defaultRandom(),
+  passage: text("passage"), 
   content: text("content").notNull(),
   explanation: text("explanation"),
   difficulty: integer("difficulty"),
@@ -18,6 +19,7 @@ export const questions = pgTable("questions", {
   createdAt: timestamp("created_at").defaultNow().notNull(),
   updatedAt: timestamp("updated_at").defaultNow().notNull(),
 });
+
 
 export const answers = pgTable("answers", {
   id: serial("id").primaryKey(),

@@ -32,11 +32,12 @@ const seedDTK = async () => {
 
     await db.insert(questions).values({
       id: questionId,
+      passage: q.passage ?? null, // ✅ Nytt fält
       content: q.content,
       explanation: q.explanation,
       difficulty: q.difficulty,
       type: q.type,
-      createdAt: now,
+      createdAt: now, 
       updatedAt: now,
     });
 
