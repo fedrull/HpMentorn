@@ -1,0 +1,1302 @@
+[
+  {
+    "content": "Vad är 50 % av 60?",
+    "explanation": "50 % = 0,5. 0,5 × 60 = 30",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "30",
+        "is_correct": true
+      },
+      {
+        "content": "20",
+        "is_correct": false
+      },
+      {
+        "content": "40",
+        "is_correct": false
+      },
+      {
+        "content": "50",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är 1/4 + 1/2?",
+    "explanation": "1/4 + 1/2 = 1/4 + 2/4 = 3/4",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "3/4",
+        "is_correct": true
+      },
+      {
+        "content": "2/4",
+        "is_correct": false
+      },
+      {
+        "content": "5/8",
+        "is_correct": false
+      },
+      {
+        "content": "1/2",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vilket är det minsta heltalet som är delbart med både 4 och 6?",
+    "explanation": "Minsta gemensamma multipel av 4 och 6 är 12.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "12",
+        "is_correct": true
+      },
+      {
+        "content": "18",
+        "is_correct": false
+      },
+      {
+        "content": "16",
+        "is_correct": false
+      },
+      {
+        "content": "24",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är 10 × (-3)?",
+    "explanation": "Multiplikation med negativt tal: 10 × (-3) = -30",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "-30",
+        "is_correct": true
+      },
+      {
+        "content": "30",
+        "is_correct": false
+      },
+      {
+        "content": "-13",
+        "is_correct": false
+      },
+      {
+        "content": "-3",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Rita köper ett paket med 6 äpplen för 30 kr. Vad kostar ett äpple?",
+    "explanation": "30 ÷ 6 = 5 kr per äpple",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "5 kr",
+        "is_correct": true
+      },
+      {
+        "content": "4 kr",
+        "is_correct": false
+      },
+      {
+        "content": "6 kr",
+        "is_correct": false
+      },
+      {
+        "content": "3 kr",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "En vara kostade först 400 kr. Den sänktes med 15 % och höjdes därefter med 15 %. Vad är det nya priset?",
+    "explanation": "400 × 0,85 × 1,15 = 391 kr. Ej tillbaka till 400 kr.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "391 kr",
+        "is_correct": true
+      },
+      {
+        "content": "400 kr",
+        "is_correct": false
+      },
+      {
+        "content": "410 kr",
+        "is_correct": false
+      },
+      {
+        "content": "385 kr",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Tre vänner delar på en nota på 540 kr. En av dem betalar 60 kr mer än de andra två som betalar lika mycket. Hur mycket betalar varje person?",
+    "explanation": "Låt x vara summan de två andra betalar: x + x + (x + 60) = 540 → 3x + 60 = 540 → x = 160. De två betalar 160, en betalar 220.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "160, 160, 220",
+        "is_correct": true
+      },
+      {
+        "content": "150, 150, 240",
+        "is_correct": false
+      },
+      {
+        "content": "170, 170, 200",
+        "is_correct": false
+      },
+      {
+        "content": "180, 180, 180",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Ett företag höjer först ett pris med 20 %, och sedan ytterligare med 10 %. Vad är den totala procentuella höjningen?",
+    "explanation": "1,20 × 1,10 = 1,32 → ökning med 32 %",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "32 %",
+        "is_correct": true
+      },
+      {
+        "content": "30 %",
+        "is_correct": false
+      },
+      {
+        "content": "31 %",
+        "is_correct": false
+      },
+      {
+        "content": "33 %",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Ett lån på 10 000 kr får 5 % ränta första året och 10 % andra året. Hur mycket är skulden efter två år?",
+    "explanation": "10 000 × 1,05 × 1,10 = 11 550 kr",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "11 550 kr",
+        "is_correct": true
+      },
+      {
+        "content": "11 000 kr",
+        "is_correct": false
+      },
+      {
+        "content": "11 650 kr",
+        "is_correct": false
+      },
+      {
+        "content": "11 400 kr",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "En skola har 240 elever. 25 % av eleverna är från årskurs 9. Hur många elever går i årskurs 9?",
+    "explanation": "25 % av 240 = 0,25 × 240 = 60 elever",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "60",
+        "is_correct": true
+      },
+      {
+        "content": "50",
+        "is_correct": false
+      },
+      {
+        "content": "70",
+        "is_correct": false
+      },
+      {
+        "content": "80",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är 25 % av 60?",
+    "explanation": "25 % = 0,25. 0,25 * 60 = 15",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "15",
+        "is_correct": true
+      },
+      {
+        "content": "12",
+        "is_correct": false
+      },
+      {
+        "content": "18",
+        "is_correct": false
+      },
+      {
+        "content": "20",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vilket är värdet av 3/4 + 2/4?",
+    "explanation": "3/4 + 2/4 = 5/4",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "5/4",
+        "is_correct": true
+      },
+      {
+        "content": "3/8",
+        "is_correct": false
+      },
+      {
+        "content": "1",
+        "is_correct": false
+      },
+      {
+        "content": "7/4",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Felix har 0,2 liter mjölk hemma. Han köper 0,5 liter till. Hur mycket har han nu?",
+    "explanation": "0,2 + 0,5 = 0,7 liter",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "0,7 liter",
+        "is_correct": true
+      },
+      {
+        "content": "0,6 liter",
+        "is_correct": false
+      },
+      {
+        "content": "0,75 liter",
+        "is_correct": false
+      },
+      {
+        "content": "0,9 liter",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är 3 × (-5)?",
+    "explanation": "Multiplikation med negativt tal: 3 × (-5) = -15",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "-15",
+        "is_correct": true
+      },
+      {
+        "content": "15",
+        "is_correct": false
+      },
+      {
+        "content": "-8",
+        "is_correct": false
+      },
+      {
+        "content": "8",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är närmaste heltal till 98 delat med 10?",
+    "explanation": "98 ÷ 10 = 9,8, vilket avrundas till 10",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "10",
+        "is_correct": true
+      },
+      {
+        "content": "9",
+        "is_correct": false
+      },
+      {
+        "content": "8",
+        "is_correct": false
+      },
+      {
+        "content": "11",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vilket av följande tal är delbart med 4?",
+    "explanation": "32 ÷ 4 = 8. Övriga ger rest.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "32",
+        "is_correct": true
+      },
+      {
+        "content": "29",
+        "is_correct": false
+      },
+      {
+        "content": "15",
+        "is_correct": false
+      },
+      {
+        "content": "18",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Hur mycket är 1/2 av 1/4?",
+    "explanation": "1/2 × 1/4 = 1/8",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "1/8",
+        "is_correct": true
+      },
+      {
+        "content": "1/6",
+        "is_correct": false
+      },
+      {
+        "content": "1/4",
+        "is_correct": false
+      },
+      {
+        "content": "2/8",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vilket är medelvärdet av 4 och 12?",
+    "explanation": "(4 + 12) ÷ 2 = 16 ÷ 2 = 8",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "8",
+        "is_correct": true
+      },
+      {
+        "content": "6",
+        "is_correct": false
+      },
+      {
+        "content": "10",
+        "is_correct": false
+      },
+      {
+        "content": "7",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Om 100 kronor delas lika på 4 personer, hur mycket får varje person?",
+    "explanation": "100 ÷ 4 = 25",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "25",
+        "is_correct": true
+      },
+      {
+        "content": "20",
+        "is_correct": false
+      },
+      {
+        "content": "30",
+        "is_correct": false
+      },
+      {
+        "content": "40",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är 75 % av 80?",
+    "explanation": "75 % = 0,75. 0,75 * 80 = 60",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "60",
+        "is_correct": true
+      },
+      {
+        "content": "55",
+        "is_correct": false
+      },
+      {
+        "content": "65",
+        "is_correct": false
+      },
+      {
+        "content": "70",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Anna köper ett par skor som är nedsatta med 30 %. Det ursprungliga priset var 800 kr. Hur mycket betalar Anna efter rabatten?",
+    "explanation": "30 % av 800 kr = 0,3 × 800 = 240 kr. 800 - 240 = 560 kr.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "560 kr",
+        "is_correct": true
+      },
+      {
+        "content": "580 kr",
+        "is_correct": false
+      },
+      {
+        "content": "600 kr",
+        "is_correct": false
+      },
+      {
+        "content": "620 kr",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Ett tal multipliceras med 3 och därefter adderas 4. Resultatet blir 25. Vilket var talet?",
+    "explanation": "Lös ekvationen: 3x + 4 = 25 → 3x = 21 → x = 7",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "7",
+        "is_correct": true
+      },
+      {
+        "content": "6",
+        "is_correct": false
+      },
+      {
+        "content": "8",
+        "is_correct": false
+      },
+      {
+        "content": "5",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "En vara kostar 120 kr inklusive 20 % moms. Vad är priset exklusive moms?",
+    "explanation": "120 kr = 1,20 × priset → priset = 120 ÷ 1,20 = 100 kr",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "100 kr",
+        "is_correct": true
+      },
+      {
+        "content": "96 kr",
+        "is_correct": false
+      },
+      {
+        "content": "102 kr",
+        "is_correct": false
+      },
+      {
+        "content": "108 kr",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Kalle tjänar 15 000 kr per månad. Han sparar 20 % varje månad. Hur mycket har han sparat efter 6 månader?",
+    "explanation": "20 % av 15 000 = 3 000 kr. 3 000 × 6 = 18 000 kr.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "18 000 kr",
+        "is_correct": true
+      },
+      {
+        "content": "15 000 kr",
+        "is_correct": false
+      },
+      {
+        "content": "16 800 kr",
+        "is_correct": false
+      },
+      {
+        "content": "19 200 kr",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "En rektangel har sidorna 6 cm och 8 cm. Hur många kvadrater med sidan 2 cm ryms i den?",
+    "explanation": "Arean = 6×8 = 48 cm². Varje kvadrat = 2×2 = 4 cm². 48 ÷ 4 = 12 st.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "12",
+        "is_correct": true
+      },
+      {
+        "content": "10",
+        "is_correct": false
+      },
+      {
+        "content": "14",
+        "is_correct": false
+      },
+      {
+        "content": "16",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Anders kör 60 km på 1,5 timmar. Hur lång tid tar det att köra 100 km i samma takt?",
+    "explanation": "Hastighet = 60/1,5 = 40 km/h. Tid = 100/40 = 2,5 h",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "2,5 timmar",
+        "is_correct": true
+      },
+      {
+        "content": "2 timmar",
+        "is_correct": false
+      },
+      {
+        "content": "3 timmar",
+        "is_correct": false
+      },
+      {
+        "content": "3,5 timmar",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Medelvärdet av tre tal är 12. Två av talen är 10 och 14. Vilket är det tredje talet?",
+    "explanation": "Totalt = 12×3 = 36. Tredje talet = 36 - (10+14) = 12",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "12",
+        "is_correct": true
+      },
+      {
+        "content": "10",
+        "is_correct": false
+      },
+      {
+        "content": "14",
+        "is_correct": false
+      },
+      {
+        "content": "16",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "En triangel har basen 10 cm och höjden 6 cm. Hur stor är arean?",
+    "explanation": "Area = (10 × 6)/2 = 30 cm²",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "30 cm²",
+        "is_correct": true
+      },
+      {
+        "content": "60 cm²",
+        "is_correct": false
+      },
+      {
+        "content": "16 cm²",
+        "is_correct": false
+      },
+      {
+        "content": "36 cm²",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Priset på en bok höjs med 15 % till 460 kr. Vad var priset innan höjningen?",
+    "explanation": "460 = 1,15 × pris → pris = 460 ÷ 1,15 = 400 kr",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "400 kr",
+        "is_correct": true
+      },
+      {
+        "content": "390 kr",
+        "is_correct": false
+      },
+      {
+        "content": "410 kr",
+        "is_correct": false
+      },
+      {
+        "content": "420 kr",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I en klass är 60 % av eleverna tjejer. Det går 25 elever i klassen. Hur många är killar?",
+    "explanation": "60 % av 25 = 15 tjejer → 25 - 15 = 10 killar",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "10",
+        "is_correct": true
+      },
+      {
+        "content": "15",
+        "is_correct": false
+      },
+      {
+        "content": "12",
+        "is_correct": false
+      },
+      {
+        "content": "9",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "En vara kostar 240 kr efter en rabatt på 20 %. Vad var priset före rabatten?",
+    "explanation": "240 ÷ 0,80 = 300 kr",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "300 kr",
+        "is_correct": true
+      },
+      {
+        "content": "280 kr",
+        "is_correct": false
+      },
+      {
+        "content": "320 kr",
+        "is_correct": false
+      },
+      {
+        "content": "360 kr",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vad är skillnaden mellan 2/3 av 90 och 1/2 av 60?",
+    "explanation": "2/3 av 90 = 60. 1/2 av 60 = 30. Skillnaden = 60 - 30 = 30",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "30",
+        "is_correct": true
+      },
+      {
+        "content": "20",
+        "is_correct": false
+      },
+      {
+        "content": "40",
+        "is_correct": false
+      },
+      {
+        "content": "45",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "En flaska innehåller 1,5 liter. Hur många hela 2,5 dl-glas kan fyllas?",
+    "explanation": "1,5 liter = 150 cl = 15 dl. 15 ÷ 2,5 = 6 glas",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "6",
+        "is_correct": true
+      },
+      {
+        "content": "5",
+        "is_correct": false
+      },
+      {
+        "content": "7",
+        "is_correct": false
+      },
+      {
+        "content": "8",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Ett tal multipliceras med 4 och ökas sedan med 6. Resultatet är 38. Vilket var talet?",
+    "explanation": "4x + 6 = 38 → 4x = 32 → x = 8",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "8",
+        "is_correct": true
+      },
+      {
+        "content": "6",
+        "is_correct": false
+      },
+      {
+        "content": "10",
+        "is_correct": false
+      },
+      {
+        "content": "7",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Medelvärdet av tre tal är 24. Två av dem är 30 och 18. Vad är det tredje talet?",
+    "explanation": "24 × 3 = 72. 72 - (30 + 18) = 24",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "24",
+        "is_correct": true
+      },
+      {
+        "content": "22",
+        "is_correct": false
+      },
+      {
+        "content": "26",
+        "is_correct": false
+      },
+      {
+        "content": "28",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Om 2/5 av ett tal är 18, vad är hela talet?",
+    "explanation": "18 ÷ (2/5) = 18 × (5/2) = 45",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "45",
+        "is_correct": true
+      },
+      {
+        "content": "36",
+        "is_correct": false
+      },
+      {
+        "content": "50",
+        "is_correct": false
+      },
+      {
+        "content": "40",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "En vara höjs med 25 % och kostar då 500 kr. Vad kostade den innan höjningen?",
+    "explanation": "500 ÷ 1,25 = 400 kr",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "400 kr",
+        "is_correct": true
+      },
+      {
+        "content": "420 kr",
+        "is_correct": false
+      },
+      {
+        "content": "380 kr",
+        "is_correct": false
+      },
+      {
+        "content": "440 kr",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Kalle kör i 60 km/h. Hur långt hinner han på 1 timme och 45 minuter?",
+    "explanation": "1 timme och 45 min = 1,75 h. 60 × 1,75 = 105 km",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "105 km",
+        "is_correct": true
+      },
+      {
+        "content": "100 km",
+        "is_correct": false
+      },
+      {
+        "content": "95 km",
+        "is_correct": false
+      },
+      {
+        "content": "110 km",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Hur stor är skillnaden mellan 3/4 av 200 och 2/5 av 150?",
+    "explanation": "3/4 av 200 = 150, 2/5 av 150 = 60, skillnad = 90",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "90",
+        "is_correct": true
+      },
+      {
+        "content": "85",
+        "is_correct": false
+      },
+      {
+        "content": "100",
+        "is_correct": false
+      },
+      {
+        "content": "110",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Ett pris sänks först med 10 % och sedan höjs med 10 %. Hur mycket förändras priset totalt?",
+    "explanation": "Pris × 0,90 × 1,10 = 0,99 → sänkning med 1 %",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "Sänkning med 1 %",
+        "is_correct": true
+      },
+      {
+        "content": "Oförändrat",
+        "is_correct": false
+      },
+      {
+        "content": "Ökning med 1 %",
+        "is_correct": false
+      },
+      {
+        "content": "Sänkning med 2 %",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "En tröja är nedsatt med 25 % och kostar nu 600 kr. Efter rean höjs priset med 20 %. Vad blir det nya priset?",
+    "explanation": "Ursprungspris: 600 ÷ 0,75 = 800 kr. Nytt pris: 800 × 1,20 = 960 kr.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "960 kr",
+        "is_correct": true
+      },
+      {
+        "content": "900 kr",
+        "is_correct": false
+      },
+      {
+        "content": "840 kr",
+        "is_correct": false
+      },
+      {
+        "content": "1020 kr",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Ett pris höjs med 20 % och sänks därefter med 20 %. Hur förändras priset totalt?",
+    "explanation": "Pris × 1,20 × 0,80 = 0,96 → sänkning med 4 %",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "Minskning med 4 %",
+        "is_correct": true
+      },
+      {
+        "content": "Oförändrat pris",
+        "is_correct": false
+      },
+      {
+        "content": "Ökning med 4 %",
+        "is_correct": false
+      },
+      {
+        "content": "Minskning med 8 %",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "En butik har en kampanj: Köp 3 varor, betala för 2. En vara kostar 120 kr. Hur mycket rabatt i procent får man per vara om man köper exakt 3?",
+    "explanation": "Betalar 240 kr för 3 → 240 ÷ 3 = 80 kr/st. Rabatt = (120 - 80)/120 = 0,333... = 33,3 %",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "33,3 %",
+        "is_correct": true
+      },
+      {
+        "content": "25 %",
+        "is_correct": false
+      },
+      {
+        "content": "20 %",
+        "is_correct": false
+      },
+      {
+        "content": "50 %",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "En person investerar 10 000 kr i aktier. Första året ökar värdet med 20 %, andra året minskar det med 20 %. Vad är det nya värdet?",
+    "explanation": "10 000 × 1,20 × 0,80 = 9600 kr",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "9 600 kr",
+        "is_correct": true
+      },
+      {
+        "content": "10 000 kr",
+        "is_correct": false
+      },
+      {
+        "content": "9 800 kr",
+        "is_correct": false
+      },
+      {
+        "content": "9 200 kr",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "En förpackning innehåller 30 % nötter, 50 % torkad frukt och resten choklad. Förpackningen väger 800 g. Hur många gram är choklad?",
+    "explanation": "30 % + 50 % = 80 %, alltså 20 % choklad. 0,20 × 800 = 160 g",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "160 g",
+        "is_correct": true
+      },
+      {
+        "content": "120 g",
+        "is_correct": false
+      },
+      {
+        "content": "180 g",
+        "is_correct": false
+      },
+      {
+        "content": "240 g",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Medelvärdet av fem heltal är 12. Fyra av talen är 10, 11, 13 och 14. Vilket är det femte talet?",
+    "explanation": "Totalt = 5 × 12 = 60. Summa kända = 48. Femte talet = 60 - 48 = 12",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "12",
+        "is_correct": true
+      },
+      {
+        "content": "11",
+        "is_correct": false
+      },
+      {
+        "content": "13",
+        "is_correct": false
+      },
+      {
+        "content": "14",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Ett företag höjer lönerna med 5 % varje år. Vad är den totala procentuella ökningen efter två år?",
+    "explanation": "Totalt: 1,05 × 1,05 = 1,1025 → ökning 10,25 %",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "10,25 %",
+        "is_correct": true
+      },
+      {
+        "content": "10 %",
+        "is_correct": false
+      },
+      {
+        "content": "9,75 %",
+        "is_correct": false
+      },
+      {
+        "content": "11 %",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "En person får 20 % rabatt och betalar 480 kr. Vad skulle priset bli med 10 % rabatt istället?",
+    "explanation": "Ursprung: 480 ÷ 0,80 = 600. Med 10 % rabatt: 600 × 0,90 = 540 kr",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "540 kr",
+        "is_correct": true
+      },
+      {
+        "content": "520 kr",
+        "is_correct": false
+      },
+      {
+        "content": "500 kr",
+        "is_correct": false
+      },
+      {
+        "content": "560 kr",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "En låda innehåller röda, blå och gröna kulor i förhållandet 3:2:5. Det finns totalt 100 kulor. Hur många är gröna?",
+    "explanation": "3+2+5=10 delar. Gröna = 5/10 × 100 = 50 st.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "50",
+        "is_correct": true
+      },
+      {
+        "content": "40",
+        "is_correct": false
+      },
+      {
+        "content": "60",
+        "is_correct": false
+      },
+      {
+        "content": "45",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Ett pris minskas först med 10 % och därefter med ytterligare 15 %. Vad är den totala minskningen i procent?",
+    "explanation": "Pris × 0,90 × 0,85 = 0,765 → sänkning 23,5 %",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "XYZ",
+    "answers": [
+      {
+        "content": "23,5 %",
+        "is_correct": true
+      },
+      {
+        "content": "25 %",
+        "is_correct": false
+      },
+      {
+        "content": "22 %",
+        "is_correct": false
+      },
+      {
+        "content": "20 %",
+        "is_correct": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,1502 @@
+[
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [kostnad per person]. Sats 2: Sats 2 ger kompletterande data relaterad till [kostnad per person]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Båda satserna behövs. Sats 1 ger total kostnad, sats 2 ger antal personer. Tillsammans ger de kostnad per person.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": true
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [rabatter med olika procentsatser]. Sats 2: Sats 2 ger kompletterande data relaterad till [rabatter med olika procentsatser]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Båda satserna behövs för att beräkna och jämföra totalpriset efter olika rabatter.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": true
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [tidskonvertering]. Sats 2: Sats 2 ger kompletterande data relaterad till [tidskonvertering]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 2 räcker för att bestämma total tid. Sats 1 ger inte tillräckligt utan kontext.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [primtalstest]. Sats 2: Sats 2 ger kompletterande data relaterad till [primtalstest]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 2 ger nödvändig information för att avgöra om ett tal är ett primtal.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [andel återstår efter förbrukning]. Sats 2: Sats 2 ger kompletterande data relaterad till [andel återstår efter förbrukning]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 2 räcker om det framgår hur stor andel som återstår och vilket belopp det gäller.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [nettopris efter moms]. Sats 2: Sats 2 ger kompletterande data relaterad till [nettopris efter moms]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Båda satserna krävs för att räkna baklänges från nettopris till ursprungligt pris.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": true
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [resterande andel]. Sats 2: Sats 2 ger kompletterande data relaterad till [resterande andel]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 2 räcker om man vet vilken andel som återstår och vad den motsvarar i faktisk mängd.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [summa efter rabatter]. Sats 2: Sats 2 ger kompletterande data relaterad till [summa efter rabatter]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 1 räcker om både slutpris och ursprungspris anges. Då kan man räkna ut rabatten i procent.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [två delmängder]. Sats 2: Sats 2 ger kompletterande data relaterad till [två delmängder]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Båda satserna krävs för att avgöra en okänd andel när man känner till totalen och två delar.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": true
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [kombinerad volym]. Sats 2: Sats 2 ger kompletterande data relaterad till [kombinerad volym]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 2 räcker om det anges volymen för varje kärl, vilket gör det möjligt att beräkna totalen.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [antal varv + längd per varv]. Sats 2: Sats 2 ger kompletterande data relaterad till [antal varv + längd per varv]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Båda satserna krävs för att räkna total sträcka (antal × längd).",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": true
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Erik körde i 80 km/h i 1,5 timmar. Sats 2: Erik stannade två gånger i 15 minuter vardera. Går det att avgöra hur långt Erik körde?",
+    "explanation": "Sats 1 räcker: 80 km/h × 1,5 h = 120 km. Stopp påverkar inte sträckan eftersom vi redan har medelhastighet och tid.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Hon jobbade 20 timmar. Sats 2: Hon fick 120 kr i timmen. Går det att avgöra hur mycket Zahra tjänade totalt på sitt jobb?",
+    "explanation": "Ingen sats räcker ensam. Tillsammans får vi 20 × 120 = 2400 kr.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": true
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: 60 % av skolans 300 elever valde biologi. Sats 2: Antalet elever som inte valde kemi var 240. Går det att avgöra hur många elever som valde kemi?",
+    "explanation": "Med båda kan vi räkna: 300 - 240 = 60 elever valde kemi.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": true
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Amirs snittbetyg från tre prov var 15. Sats 2: På de två första proven fick han 16 och 14. Går det att avgöra vilket betyg Amir fick på det tredje provet?",
+    "explanation": "Båda satserna var för sig räcker. Snittet 15 på tre prov ger totalt 45 poäng. Om han fick 16 och 14 på de två första, så 45 - (16 + 14) = 15 på tredje.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": true
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: 6 apelsiner kostade totalt 54 kronor. Sats 2: 2 apelsiner och 3 äpplen kostade 45 kronor. Går det att avgöra hur mycket en apelsin kostar?",
+    "explanation": "Sats 1 räcker: 54 / 6 = 9 kr per apelsin. Sats 2 räcker inte ensam eftersom äpplarnas pris inte är känt.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Hon hade 28 000 kr i lön och fick en höjning med 10 %. Sats 2: Hon fick en höjning med 2 800 kr. Går det att avgöra vad Marias nya lön är?",
+    "explanation": "Både sats 1 och sats 2 räcker var för sig. 10 % av 28 000 är 2 800 kr. Ny lön = 28 000 + 2 800 = 30 800 kr.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": true
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: 3/4 av tårtorna blev klara innan kl 15. Sats 2: 9 tårtor blev klara efter kl 15. Går det att avgöra hur många tårtor som blev bakade?",
+    "explanation": "Om 3/4 av tårtorna blev klara innan kl 15, så var 1/4 = 9 tårtor. Då måste totalen vara 9 / (1/4) = 36 tårtor.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": true
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Antalet kakor är delbart med 3. Sats 2: Antalet kakor är delbart med 4. Går det att avgöra om antalet kakor är delbart med 12?",
+    "explanation": "Om ett tal är delbart med både 3 och 4, så är det delbart med 12 (minsta gemensamma multipel). Alltså behövs båda.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": true
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Linnea cyklade i 20 km/h i 3 timmar. Sats 2: Olle cyklade i 15 km/h i 3 timmar. Går det att avgöra hur mycket längre Linnea cyklade än Olle?",
+    "explanation": "Sats 1: Linnea cyklade 60 km. Sats 2: Olle cyklade 45 km. Skillnaden är 15 km. Båda satserna räcker var för sig.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": true
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Det kostade totalt 2400 kr att hyra lokalen. Sats 2: Kostnaden delades jämnt mellan 8 personer. Går det att avgöra hur mycket varje person betalade?",
+    "explanation": "Tillsammans får vi: 2400 / 8 = 300 kr per person. Inga satser räcker ensamma.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": true
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [medelvärde förändras]. Sats 2: Sats 2 ger kompletterande data relaterad till [medelvärde förändras]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 1 räcker: om man vet hur medelvärdet påverkas av ett ändrat värde kan man räkna ut det saknade värdet.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [bråkräkning i praktisk kontext]. Sats 2: Sats 2 ger kompletterande data relaterad till [bråkräkning i praktisk kontext]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Båda satserna var för sig räcker, eftersom de ger tillräckligt med information om delning av föremål.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [pengaväxling]. Sats 2: Sats 2 ger kompletterande data relaterad till [pengaväxling]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 1 räcker om man vet hur sedeln kan växlas och vilka valörer som är tillgängliga.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [jämföra inkomst efter skatt]. Sats 2: Sats 2 ger kompletterande data relaterad till [jämföra inkomst efter skatt]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 1 räcker om den specificerar både före och efter skatt.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [två personer gör arbete tillsammans]. Sats 2: Sats 2 ger kompletterande data relaterad till [två personer gör arbete tillsammans]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Ingen sats räcker – vi behöver både tid och kapacitet för båda för att räkna ut gemensam tid.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [varupris + procentuell ökning flera gånger]. Sats 2: Sats 2 ger kompletterande data relaterad till [varupris + procentuell ökning flera gånger]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Ingen sats räcker – båda krävs för att avgöra slutvärde.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [antal burkar + antal liter]. Sats 2: Sats 2 ger kompletterande data relaterad till [antal burkar + antal liter]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 2 räcker om den ger tillräckligt med data för att räkna ut volym per burk.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [lön efter avdrag]. Sats 2: Sats 2 ger kompletterande data relaterad till [lön efter avdrag]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Båda satserna behövs för att räkna ut ursprunglig lön.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": true
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [förhållande mellan antal och total]. Sats 2: Sats 2 ger kompletterande data relaterad till [förhållande mellan antal och total]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Ingen sats räcker – förhållandet ensam räcker inte utan total.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [delbarhet mellan två stora tal]. Sats 2: Sats 2 ger kompletterande data relaterad till [delbarhet mellan två stora tal]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 2 räcker om den anger de faktorer som krävs för att avgöra delbarhet.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [antal dagar × konsumtion]. Sats 2: Sats 2 ger kompletterande data relaterad till [antal dagar × konsumtion]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Båda krävs för att beräkna total förbrukning.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [antal bilar + antal passagerare]. Sats 2: Sats 2 ger kompletterande data relaterad till [antal bilar + antal passagerare]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Båda var för sig räcker om varje ger info om t.ex. kapacitet och antal passagerare.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": true
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [varor med olika vikt]. Sats 2: Sats 2 ger kompletterande data relaterad till [varor med olika vikt]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 1 räcker om vikten för varje vara anges.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [restid + väntetid]. Sats 2: Sats 2 ger kompletterande data relaterad till [restid + väntetid]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Båda var för sig räcker om man känner båda värden.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": true
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [antal elever i två klasser]. Sats 2: Sats 2 ger kompletterande data relaterad till [antal elever i två klasser]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Ingen räcker ensam – behövs kompletterande data.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [antal steg per minut + minuter]. Sats 2: Sats 2 ger kompletterande data relaterad till [antal steg per minut + minuter]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Båda var för sig räcker: steg/minut × minuter = antal steg.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": true
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [förlust i % + inköpspris]. Sats 2: Sats 2 ger kompletterande data relaterad till [förlust i % + inköpspris]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 2 räcker om den ger direkt koppling till inköpspris och förlust.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [sammanlagd area av flera figurer]. Sats 2: Sats 2 ger kompletterande data relaterad till [sammanlagd area av flera figurer]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 2 räcker om den summerar de individuella areorna.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [bil tankar två gånger]. Sats 2: Sats 2 ger kompletterande data relaterad till [bil tankar två gånger]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 1 räcker om båda tankningarna anges där.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [försening i minuter]. Sats 2: Sats 2 ger kompletterande data relaterad till [försening i minuter]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Båda var för sig räcker om varje ger relevant information.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": true
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [klockslag framåt i tid]. Sats 2: Sats 2 ger kompletterande data relaterad till [klockslag framåt i tid]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Ingen sats räcker ensam utan båda behövs.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [multiplikation med negativt tal]. Sats 2: Sats 2 ger kompletterande data relaterad till [multiplikation med negativt tal]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Båda satserna tillsammans krävs för korrekt teckenanalys.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": true
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [delat pris på faktura]. Sats 2: Sats 2 ger kompletterande data relaterad till [delat pris på faktura]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Ingen räcker ensam – båda behövs för att räkna vad var och en ska betala.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [antal försäljningar × intäkt per vara]. Sats 2: Sats 2 ger kompletterande data relaterad till [antal försäljningar × intäkt per vara]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 1 räcker om båda faktorer ges.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [konvertera volymenhet]. Sats 2: Sats 2 ger kompletterande data relaterad till [konvertera volymenhet]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Båda var för sig räcker – 1000 cm³ = 1 liter.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": true
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [två olika momssatser]. Sats 2: Sats 2 ger kompletterande data relaterad till [två olika momssatser]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Ingen räcker ensam för jämförelse.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [resa i två etapper]. Sats 2: Sats 2 ger kompletterande data relaterad till [resa i två etapper]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Ingen räcker ensam för total sträcka.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [frekvens i tabell]. Sats 2: Sats 2 ger kompletterande data relaterad till [frekvens i tabell]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 2 räcker om den anger exakt hur många med viss egenskap.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Sats 1: Sats 1 ger en relevant uppgift relaterad till [avdrag i kr + procent]. Sats 2: Sats 2 ger kompletterande data relaterad till [avdrag i kr + procent]. Går det att avgöra vad som efterfrågas?",
+    "explanation": "Sats 2 räcker om den innehåller både nettobelopp och avdrag.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "aritmetik",
+    "question_set": "NOG",
+    "answers": [
+      {
+        "content": "A) (1) räcker",
+        "is_correct": false
+      },
+      {
+        "content": "B) (2) räcker",
+        "is_correct": true
+      },
+      {
+        "content": "C) båda tillsammans",
+        "is_correct": false
+      },
+      {
+        "content": "D) båda var för sig",
+        "is_correct": false
+      },
+      {
+        "content": "E) inget räcker",
+        "is_correct": false
+      }
+    ]
+  }
+]

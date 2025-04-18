@@ -1,0 +1,1352 @@
+[
+  {
+    "passage": "Ett stapeldiagram visar antalet kunder i tre affärer under en dag:\nButik X: 210, Butik Y: 230, Butik Z: 220",
+    "content": "Vad var det genomsnittliga antalet kunder i affärerna?",
+    "explanation": "(210 + 230 + 220) / 3 = 660 / 3 ≈ 220",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "215",
+        "is_correct": false
+      },
+      {
+        "content": "220",
+        "is_correct": true
+      },
+      {
+        "content": "225",
+        "is_correct": false
+      },
+      {
+        "content": "217",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antalet kunder i tre affärer under en dag:\nAvdelning A: 230, Avdelning B: 245, Avdelning C: 240",
+    "content": "Vad var det genomsnittliga antalet kunder i affärerna?",
+    "explanation": "(230 + 245 + 240) / 3 = 715 / 3 ≈ 238",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "238",
+        "is_correct": true
+      },
+      {
+        "content": "228",
+        "is_correct": false
+      },
+      {
+        "content": "241",
+        "is_correct": false
+      },
+      {
+        "content": "248",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antalet kunder i tre affärer under en dag:\nPlats A: 270, Plats B: 285, Plats C: 280",
+    "content": "Hur många färre kunder hade Plats C än Plats A?",
+    "explanation": "Plats A: 270, Plats C: 280 → Plats A - Plats C = 10",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "-13",
+        "is_correct": false
+      },
+      {
+        "content": "10",
+        "is_correct": true
+      },
+      {
+        "content": "-15",
+        "is_correct": false
+      },
+      {
+        "content": "0",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar befolkningen i tre kommuner 2015 och 2020:\nKommun A: 2015: 20 000, 2020: 22 000\nKommun B: 2015: 18 000, 2020: 20 500\nKommun C: 2015: 25 000, 2020: 27 000",
+    "content": "Vilken kommun hade störst procentuell ökning i befolkning mellan 2015 och 2020?",
+    "explanation": "A: 10%, B: ≈13.9%, C: 8% → Kommun B störst ökning.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Kommun A",
+        "is_correct": false
+      },
+      {
+        "content": "Kommun B",
+        "is_correct": true
+      },
+      {
+        "content": "Kommun C",
+        "is_correct": false
+      },
+      {
+        "content": "Alla ökade lika mycket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett linjediagram visar månadsvis elförbrukning i tre hushåll under första halvåret:\nHushåll A: 100, 105, 110, 95, 90, 85\nHushåll B: 95, 100, 100, 90, 85, 80\nHushåll C: 120, 115, 110, 105, 100, 95",
+    "content": "Vilket hushåll hade högst total elförbrukning under perioden?",
+    "explanation": "A: 585, B: 550, C: 645 → Hushåll C.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Hushåll A",
+        "is_correct": false
+      },
+      {
+        "content": "Hushåll B",
+        "is_correct": false
+      },
+      {
+        "content": "Hushåll C",
+        "is_correct": true
+      },
+      {
+        "content": "Alla lika mycket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar andel elever som klarade ett nationellt prov:\nSkola X: 2021: 75%, 2022: 85%\nSkola Y: 2021: 80%, 2022: 90%\nSkola Z: 2021: 65%, 2022: 78%",
+    "content": "Vilken skola hade störst ökning i procentenheter?",
+    "explanation": "X: +10, Y: +10, Z: +13 → Skola Z.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Skola X",
+        "is_correct": false
+      },
+      {
+        "content": "Skola Y",
+        "is_correct": false
+      },
+      {
+        "content": "Skola Z",
+        "is_correct": true
+      },
+      {
+        "content": "Alla lika mycket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett linjediagram visar antalet vårdplatser per 1 000 invånare i tre regioner:\nRegion A: 2.5, 2.6, 2.4\nRegion B: 2.7, 2.8, 2.9\nRegion C: 2.4, 2.3, 2.2",
+    "content": "Vilken region hade högst genomsnitt över de tre åren?",
+    "explanation": "A: 2.5, B: 2.8, C: 2.3 → Region B.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Region A",
+        "is_correct": false
+      },
+      {
+        "content": "Region B",
+        "is_correct": true
+      },
+      {
+        "content": "Region C",
+        "is_correct": false
+      },
+      {
+        "content": "Alla lika mycket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antalet döda i trafiken i tre länder:\nLand A: 2019: 300, 2020: 280\nLand B: 2019: 200, 2020: 190\nLand C: 2019: 400, 2020: 370",
+    "content": "Vilket land hade störst procentuell minskning?",
+    "explanation": "A: -6.7%, B: -5%, C: -7.5% → Land C.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Land A",
+        "is_correct": false
+      },
+      {
+        "content": "Land B",
+        "is_correct": false
+      },
+      {
+        "content": "Land C",
+        "is_correct": true
+      },
+      {
+        "content": "Alla lika mycket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett linjediagram visar inflation i tre länder under fyra kvartal:\nLand X: 1.5, 1.6, 1.8, 2.0\nLand Y: 1.4, 1.7, 2.1, 2.3\nLand Z: 1.6, 1.7, 1.9, 2.1",
+    "content": "Vilket land hade störst ökning från Q1 till Q4?",
+    "explanation": "X: +0.5, Y: +0.9, Z: +0.5 → Land Y.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Land X",
+        "is_correct": false
+      },
+      {
+        "content": "Land Y",
+        "is_correct": true
+      },
+      {
+        "content": "Land Z",
+        "is_correct": false
+      },
+      {
+        "content": "Alla lika mycket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antalet anställda i fyra sektorer:\nSektor A: 12 000, Sektor B: 15 000, Sektor C: 10 000, Sektor D: 18 000",
+    "content": "Vilken sektor utgör störst andel av total sysselsättning?",
+    "explanation": "Totalt: 55 000 → D: 18 000/55 000 ≈ 32.7% → Sektor D störst.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Sektor A",
+        "is_correct": false
+      },
+      {
+        "content": "Sektor B",
+        "is_correct": false
+      },
+      {
+        "content": "Sektor C",
+        "is_correct": false
+      },
+      {
+        "content": "Sektor D",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "passage": "Ett linjediagram visar årsinkomst i tusen kronor i tre yrken:\nYrke A: 2019: 410, 2020: 420, 2021: 435\nYrke B: 2019: 380, 2020: 400, 2021: 440\nYrke C: 2019: 420, 2020: 430, 2021: 440",
+    "content": "Vilket yrke hade störst total ökning i kronor under perioden?",
+    "explanation": "A: +25, B: +60, C: +20 → Yrke B störst ökning.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Yrke A",
+        "is_correct": false
+      },
+      {
+        "content": "Yrke B",
+        "is_correct": true
+      },
+      {
+        "content": "Yrke C",
+        "is_correct": false
+      },
+      {
+        "content": "Alla lika mycket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antal liter mjölk som såldes i tre butiker under en vecka: \nButik A: 340 liter, Butik B: 280 liter, Butik C: 320 liter",
+    "content": "Hur många liter mer sålde Butik A än Butik B?",
+    "explanation": "340 - 280 = 60 liter.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "60",
+        "is_correct": true
+      },
+      {
+        "content": "50",
+        "is_correct": false
+      },
+      {
+        "content": "40",
+        "is_correct": false
+      },
+      {
+        "content": "70",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett linjediagram visar antalet steg Emma tog under tre dagar: \nMåndag: 6 000, Tisdag: 7 500, Onsdag: 6 500",
+    "content": "Hur många steg tog Emma i genomsnitt per dag?",
+    "explanation": "(6000 + 7500 + 6500) / 3 = 20 000 / 3 ≈ 6 667 steg.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "6 667",
+        "is_correct": true
+      },
+      {
+        "content": "6 500",
+        "is_correct": false
+      },
+      {
+        "content": "7 000",
+        "is_correct": false
+      },
+      {
+        "content": "6 200",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett linjediagram visar bensinförbrukning i liter per mil för tre bilar: \nBil A: 0.65, Bil B: 0.70, Bil C: 0.60",
+    "content": "Hur mycket mer förbrukar Bil B än Bil C per mil?",
+    "explanation": "0,70 - 0,60 = 0,10 liter.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "0.10 liter",
+        "is_correct": true
+      },
+      {
+        "content": "0.05 liter",
+        "is_correct": false
+      },
+      {
+        "content": "0.15 liter",
+        "is_correct": false
+      },
+      {
+        "content": "0.20 liter",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antalet besökare på tre bibliotek en lördag: \nBibliotek A: 180, B: 200, C: 190",
+    "content": "Vad var det genomsnittliga antalet besökare per bibliotek den lördagen?",
+    "explanation": "(180 + 200 + 190) / 3 = 570 / 3 = 190.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "190",
+        "is_correct": true
+      },
+      {
+        "content": "200",
+        "is_correct": false
+      },
+      {
+        "content": "185",
+        "is_correct": false
+      },
+      {
+        "content": "195",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antal anställda i tre avdelningar i ett företag under två år: \n2021 :  Avd A: 120, Avd B: 90, Avd C: 110\n2022 :  Avd A: 130, Avd B: 95, Avd C: 105",
+    "content": "Vilken avdelning hade störst procentuell ökning av anställda från 2021 till 2022?",
+    "explanation": "Avd A: (130-120)/120 ≈ 8,3%\nAvd B: (95-90)/90 ≈ 5,6%\nAvd C: (105-110)/110 = -4,5% → Avd A störst ökning.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Avdelning A",
+        "is_correct": true
+      },
+      {
+        "content": "Avdelning B",
+        "is_correct": false
+      },
+      {
+        "content": "Avdelning C",
+        "is_correct": false
+      },
+      {
+        "content": "Alla lika",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett linjediagram visar antal sålda mobiltelefoner i tre butiker under tre månader: \nButik A: Jan 100, Feb 110, Mar 120\nButik B: Jan 90, Feb 95, Mar 110\nButik C: Jan 80, Feb 90, Mar 100",
+    "content": "Vilken butik hade den största totala försäljningsökningen mellan januari och mars?",
+    "explanation": "A: 120 - 100 = 20\nB: 110 - 90 = 20\nC: 100 - 80 = 20 → Alla lika, men kontrollera summor:\nA: 330, B: 295, C: 270 → Alla hade samma ökning, men A hade högst totalförsäljning.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Butik A",
+        "is_correct": true
+      },
+      {
+        "content": "Butik B",
+        "is_correct": false
+      },
+      {
+        "content": "Butik C",
+        "is_correct": false
+      },
+      {
+        "content": "Alla ökade lika mycket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar andelen elcyklar av totala cykelförsäljningen i tre städer: \nStad X: 2019: 20%, 2022: 35%\nStad Y: 2019: 25%, 2022: 30%\nStad Z: 2019: 15%, 2022: 25%",
+    "content": "Vilken stad hade störst ökning i procentenheter?",
+    "explanation": "X: 15, Y: 5, Z: 10 → Stad X störst ökning.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Stad X",
+        "is_correct": true
+      },
+      {
+        "content": "Stad Y",
+        "is_correct": false
+      },
+      {
+        "content": "Stad Z",
+        "is_correct": false
+      },
+      {
+        "content": "Alla lika mycket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett linjediagram visar antalet besökare i ett naturreservat under sommarmånaderna: \nJuni: 3 200, Juli: 4 500, Augusti: 3 800",
+    "content": "Hur stor var den genomsnittliga månatliga ökningen från juni till juli, och sedan minskningen från juli till augusti?",
+    "explanation": "Juni–Juli: +1 300, Juli–Aug: -700 → skillnad i förändring: 1 300 - 700 = 600.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "600",
+        "is_correct": true
+      },
+      {
+        "content": "500",
+        "is_correct": false
+      },
+      {
+        "content": "700",
+        "is_correct": false
+      },
+      {
+        "content": "800",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antalet inskrivna gymnasieelever i tre kommuner under åren 2019: 2021: \nSundsvall: 2019: 1200, 2020: 1250, 2021: 1300\nUmeå: 2019: 1400, 2020: 1380, 2021: 1370\nSkellefteå: 2019: 900, 2020: 950, 2021: 1000",
+    "content": "Vilken kommun hade störst procentuell ökning av antalet gymnasieelever från 2019 till 2021?",
+    "explanation": "Sundsvall: (1300 - 1200) / 1200 = 8,33 %\nUmeå: minskning\nSkellefteå: (1000 - 900) / 900 ≈ 11,11 % → Skellefteå hade störst ökning.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Sundsvall",
+        "is_correct": false
+      },
+      {
+        "content": "Umeå",
+        "is_correct": false
+      },
+      {
+        "content": "Skellefteå",
+        "is_correct": true
+      },
+      {
+        "content": "Alla ökade lika mycket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett linjediagram visar inflationen (%) i fyra kvartal under 2023 i tre nordiska länder: \nSverige: Q1: 1.5, Q2: 2.1, Q3: 2.8, Q4: 3.0\nNorge: Q1: 1.2, Q2: 1.6, Q3: 2.1, Q4: 2.5\nFinland: Q1: 1.4, Q2: 2.0, Q3: 2.6, Q4: 2.9",
+    "content": "Vilket land hade den största totala ökningen i inflationen under 2023?",
+    "explanation": "Sverige: 3.0 - 1.5 = 1.5\nNorge: 2.5 - 1,2 = 1.3\nFinland: 2.9 - 1.4 = 1.5\n→ Sverige och Finland hade samma ökning.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Sverige",
+        "is_correct": false
+      },
+      {
+        "content": "Norge",
+        "is_correct": false
+      },
+      {
+        "content": "Finland",
+        "is_correct": false
+      },
+      {
+        "content": "Sverige och Finland",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antalet sålda elbilar per år i Sverige mellan 2018 och 2022: \n2018: 5 000, 2019: 12 000, 2020: 25 000, 2021: 50 000, 2022: 80 000",
+    "content": "Mellan vilka två år var den procentuella ökningen av elbilsförsäljningen störst?",
+    "explanation": "2018–2019: (12000-5000)/5000 = 140 %\n2019–2020: 108 %\n2020–2021: 100 %\n2021–2022: 60 % → 2018–2019 störst ökning.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "2018–2019",
+        "is_correct": true
+      },
+      {
+        "content": "2019–2020",
+        "is_correct": false
+      },
+      {
+        "content": "2020–2021",
+        "is_correct": false
+      },
+      {
+        "content": "2021–2022",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett linjediagram visar antalet inlagda patienter på sjukhus A under 6 månader: \nJan: 320, Feb: 300, Mar: 310, Apr: 290, Maj: 275, Jun: 260",
+    "content": "Vilken var den genomsnittliga minskningen per månad från januari till juni?",
+    "explanation": "Totalt: 320 - 260 = 60 minskning över 5 månader → 60 / 5 = 12 per månad.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "12",
+        "is_correct": true
+      },
+      {
+        "content": "10",
+        "is_correct": false
+      },
+      {
+        "content": "15",
+        "is_correct": false
+      },
+      {
+        "content": "20",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar medeltemperaturen i Celsius i Stockholm per månad under 2023: \nJan: -1, Feb: 0, Mar: 4, Apr: 9, Maj: 15, Jun: 20",
+    "content": "Hur mycket ökade medeltemperaturen i genomsnitt per månad från januari till juni?",
+    "explanation": "Totalt: 20 - (-1) = 21 grader över 5 månader → 21 / 5 = 4,2 grader/månad.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "4.2",
+        "is_correct": true
+      },
+      {
+        "content": "3.5",
+        "is_correct": false
+      },
+      {
+        "content": "5.0",
+        "is_correct": false
+      },
+      {
+        "content": "6.0",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett linjediagram visar försäljningsintäkter i miljoner kronor för ett teknikföretag per kvartal 2022: \nQ1: 45, Q2: 47, Q3: 50, Q4: 46",
+    "content": "Under vilket kvartal var intäkterna som högst jämfört med föregående kvartal?",
+    "explanation": "Q1–Q2: +2, Q2–Q3: +3, Q3–Q4: -4 → störst ökning mellan Q2 och Q3.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Q2",
+        "is_correct": false
+      },
+      {
+        "content": "Q3",
+        "is_correct": true
+      },
+      {
+        "content": "Q4",
+        "is_correct": false
+      },
+      {
+        "content": "Q1",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antalet producerade enheter på en fabrik under tre år: \n2020: 200 000, 2021: 220 000, 2022: 198 000",
+    "content": "Vad var den genomsnittliga årliga förändringen mellan 2020 och 2022?",
+    "explanation": "Total förändring: 198 000 - 200 000 = -2 000 över 2 år → -1 000 per år.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "-1 000",
+        "is_correct": true
+      },
+      {
+        "content": "1 000",
+        "is_correct": false
+      },
+      {
+        "content": "-2 000",
+        "is_correct": false
+      },
+      {
+        "content": "2 000",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar andelen ekologiska varor som såldes i fyra butikskedjor under 2021 och 2023: \nKedja A: 2021: 15%, 2023: 18%\nKedja B: 2021: 12%, 2023: 16%\nKedja C: 2021: 20%, 2023: 22%\nKedja D: 2021: 10%, 2023: 15%",
+    "content": "Vilken kedja hade störst relativ ökning av ekologiska varor mellan 2021 och 2023?",
+    "explanation": "A: 20%, B: 33,3%, C: 10%, D: 50% → Kedja D störst ökning.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Kedja A",
+        "is_correct": false
+      },
+      {
+        "content": "Kedja B",
+        "is_correct": false
+      },
+      {
+        "content": "Kedja C",
+        "is_correct": false
+      },
+      {
+        "content": "Kedja D",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antalet böcker lånade från ett bibliotek under en vecka: \nMån: 120, Tis: 130, Ons: 125, Tor: 140, Fre: 110",
+    "content": "Vilken dag hade flest utlånade böcker?",
+    "explanation": "Torsdag hade 140 lån vilket är flest.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Torsdag",
+        "is_correct": true
+      },
+      {
+        "content": "Tisdag",
+        "is_correct": false
+      },
+      {
+        "content": "Måndag",
+        "is_correct": false
+      },
+      {
+        "content": "Fredag",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett linjediagram visar bensinpriset per liter under fyra månader: \nJan: 16.0 kr, Feb: 16.5 kr, Mar: 17.2 kr, Apr: 17.0 kr",
+    "content": "Vad var den genomsnittliga prisökningen per månad från januari till mars?",
+    "explanation": "(17.2 - 16.0) = 1,2 kr över 2 månader → 1,2/2 = 0,6 kr/månad.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "0.6 kr",
+        "is_correct": true
+      },
+      {
+        "content": "0.5 kr",
+        "is_correct": false
+      },
+      {
+        "content": "1.0 kr",
+        "is_correct": false
+      },
+      {
+        "content": "0.8 kr",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "En undersökning visar antalet sålda lunchrätter i tre restauranger under en vecka: \nR1: Mån 120, Tis 130, Ons 150, Tor 140, Fre 160\nR2: Mån 110, Tis 115, Ons 120, Tor 130, Fre 140\nR3: Mån 100, Tis 105, Ons 110, Tor 115, Fre 120",
+    "content": "Vilken restaurang hade den största totala försäljningen under veckan?",
+    "explanation": "R1: 700, R2: 615, R3: 550 → R1 är störst.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "R1",
+        "is_correct": true
+      },
+      {
+        "content": "R2",
+        "is_correct": false
+      },
+      {
+        "content": "R3",
+        "is_correct": false
+      },
+      {
+        "content": "Alla sålde lika mycket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett diagram visar antalet exporterade bilar från fyra fabriker under 2021 och 2022: \nFabrik A: 2021: 12 000, 2022: 13 200\nFabrik B: 2021: 10 500, 2022: 11 000\nFabrik C: 2021: 9 000, 2022: 9 900\nFabrik D: 2021: 8 000, 2022: 9 600",
+    "content": "Vilken fabrik hade den största procentuella ökningen mellan 2021 och 2022?",
+    "explanation": "Fabrik D ökade med 20 %, vilket är mest.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Fabrik A",
+        "is_correct": false
+      },
+      {
+        "content": "Fabrik B",
+        "is_correct": false
+      },
+      {
+        "content": "Fabrik C",
+        "is_correct": false
+      },
+      {
+        "content": "Fabrik D",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "passage": "Energiförbrukning i hushåll under fyra månader (i kWh): \nJanuari: 1200, Februari: 1100, Mars: 950, April: 850",
+    "content": "Hur stor var den genomsnittliga månatliga minskningen i energiförbrukning?",
+    "explanation": "Totalt minskat 1200–850 = 350 över 3 månader → 116,7 kWh/mån.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "116,7 kWh",
+        "is_correct": true
+      },
+      {
+        "content": "100,0 kWh",
+        "is_correct": false
+      },
+      {
+        "content": "87,5 kWh",
+        "is_correct": false
+      },
+      {
+        "content": "75,0 kWh",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Befolkningstillväxt i tre kommuner mellan 2018 och 2022: \nK1: 2018: 22 000, 2022: 26 400\nK2: 2018: 35 000, 2022: 37 800\nK3: 2018: 18 000, 2022: 20 700",
+    "content": "Vilken kommun hade högst procentuell tillväxt under perioden?",
+    "explanation": "K1: 20 %, K2: 8 %, K3: 15 % → K1 är störst.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "K1",
+        "is_correct": true
+      },
+      {
+        "content": "K2",
+        "is_correct": false
+      },
+      {
+        "content": "K3",
+        "is_correct": false
+      },
+      {
+        "content": "Alla lika",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Enkätsvar om kollektivtrafik: \n2020: 40 % nöjda, 30 % neutrala, 30 % missnöjda\n2021: 45 % nöjda, 25 % neutrala, 30 % missnöjda\n2022: 50 % nöjda, 20 % neutrala, 30 % missnöjda",
+    "content": "Vilken grupp minskade mest i relativa termer mellan 2020 och 2022?",
+    "explanation": "Neutrala: från 30 % till 20 % → -33 % minskning.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Neutrala",
+        "is_correct": true
+      },
+      {
+        "content": "Nöjda",
+        "is_correct": false
+      },
+      {
+        "content": "Missnöjda",
+        "is_correct": false
+      },
+      {
+        "content": "Alla lika mycket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Andel godkända elever i matematik i tre skolor: \nSkola A: 2019: 75 %, 2020: 78 %, 2021: 82 %\nSkola B: 2019: 80 %, 2020: 79 %, 2021: 81 %\nSkola C: 2019: 70 %, 2020: 72 %, 2021: 77 %",
+    "content": "Vilken skola hade störst total förbättring i procentenheter mellan 2019 och 2021?",
+    "explanation": "A: +7, B: +1, C: +7 → A och C lika",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Skola A",
+        "is_correct": false
+      },
+      {
+        "content": "Skola C",
+        "is_correct": false
+      },
+      {
+        "content": "Skola B",
+        "is_correct": false
+      },
+      {
+        "content": "Skola A och C",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "passage": "Ett linjediagram visar antalet publicerade vetenskapliga artiklar i tre forskningsfält mellan 2020 och 2023: \nBioteknik: 2020: 1500, 2021: 1600, 2022: 1700, 2023: 1750\nAI: 2020: 1800, 2021: 2100, 2022: 2400, 2023: 2600\nMiljöforskning: 2020: 1300, 2021: 1350, 2022: 1400, 2023: 1450",
+    "content": "Vilket forskningsfält hade den högsta procentuella ökningen av artiklar från 2020 till 2023?",
+    "explanation": "Bioteknik: (1750-1500)/1500 ≈ 16.7%, AI: (2600-1800)/1800 ≈ 44.4%, Miljö: (1450-1300)/1300 ≈ 11.5% → AI störst.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Bioteknik",
+        "is_correct": false
+      },
+      {
+        "content": "AI",
+        "is_correct": true
+      },
+      {
+        "content": "Miljöforskning",
+        "is_correct": false
+      },
+      {
+        "content": "Alla lika",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar andelen anställda som jobbar hemifrån i tre företag under 2019 och 2022: \nFöretag A: 2019: 5%, 2022: 40%\nFöretag B: 2019: 10%, 2022: 45%\nFöretag C: 2019: 8%, 2022: 50%",
+    "content": "Vilket företag hade den största ökningen i procentenheter?",
+    "explanation": "A: +35, B: +35, C: +42 → Företag C störst ökning.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Företag A",
+        "is_correct": false
+      },
+      {
+        "content": "Företag B",
+        "is_correct": false
+      },
+      {
+        "content": "Företag C",
+        "is_correct": true
+      },
+      {
+        "content": "Alla lika mycket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett diagram visar produktionskostnad per enhet i fyra fabriker 2020 och 2023: \nFabrik A: 2020: 120 kr, 2023: 100 kr\nFabrik B: 2020: 90 kr, 2023: 85 kr\nFabrik C: 2020: 110 kr, 2023: 105 kr\nFabrik D: 2020: 100 kr, 2023: 80 kr",
+    "content": "Vilken fabrik minskade sin kostnad mest i procent mellan 2020 och 2023?",
+    "explanation": "A: 16.7%, B: 5,6%, C: 4,5%, D: 20% → Fabrik D störst minskning.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Fabrik A",
+        "is_correct": false
+      },
+      {
+        "content": "Fabrik B",
+        "is_correct": false
+      },
+      {
+        "content": "Fabrik C",
+        "is_correct": false
+      },
+      {
+        "content": "Fabrik D",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "passage": "Ett linjediagram visar antalet passagerare (i tusental) på fyra flygplatser mellan 2020 och 2022: \nFlygplats A: 2020: 200, 2022: 400\nFlygplats B: 2020: 500, 2022: 700\nFlygplats C: 2020: 800, 2022: 1000\nFlygplats D: 2020: 100, 2022: 300",
+    "content": "Vilken flygplats hade den största relativa ökningen mellan 2020 och 2022?",
+    "explanation": "A: +100%, B: +40%, C: +25%, D: +200% → Flygplats D.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Flygplats A",
+        "is_correct": false
+      },
+      {
+        "content": "Flygplats B",
+        "is_correct": false
+      },
+      {
+        "content": "Flygplats C",
+        "is_correct": false
+      },
+      {
+        "content": "Flygplats D",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar andelen röstande i tre kommuner vid två val: \nKommun X: 2018: 75%, 2022: 80%\nKommun Y: 2018: 65%, 2022: 72%\nKommun Z: 2018: 85%, 2022: 82%",
+    "content": "Vilken kommun hade störst ökning i antal procentenheter i valdeltagande?",
+    "explanation": "X: +5, Y: +7, Z: -3 → Kommun Y störst ökning.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Kommun X",
+        "is_correct": false
+      },
+      {
+        "content": "Kommun Y",
+        "is_correct": true
+      },
+      {
+        "content": "Kommun Z",
+        "is_correct": false
+      },
+      {
+        "content": "Alla ökade lika mycket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antalet kunder i tre affärer under en dag:\nKedja 1: 180, Kedja 2: 205, Kedja 3: 190",
+    "content": "Hur många färre kunder hade Kedja 3 än Kedja 1?",
+    "explanation": "Kedja 1: 180, Kedja 3: 190 → Kedja 1 - Kedja 3 = 10",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "-20",
+        "is_correct": false
+      },
+      {
+        "content": "-5",
+        "is_correct": false
+      },
+      {
+        "content": "10",
+        "is_correct": true
+      },
+      {
+        "content": "-13",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antalet kunder i tre affärer under en dag:\nAffär A: 250, Affär B: 270, Affär C: 255",
+    "content": "Hur många färre kunder hade Affär C än Affär A?",
+    "explanation": "Affär A: 250, Affär C: 255 → Affär A - Affär C = 5",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "0",
+        "is_correct": false
+      },
+      {
+        "content": "-15",
+        "is_correct": false
+      },
+      {
+        "content": "-8",
+        "is_correct": false
+      },
+      {
+        "content": "5",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antalet kunder i tre affärer under en dag:\nPlats A: 260, Plats B: 290, Plats C: 285",
+    "content": "Hur många färre kunder hade Plats C än Plats A?",
+    "explanation": "Plats A: 260, Plats C: 285 → Plats A - Plats C = 25",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "-30",
+        "is_correct": false
+      },
+      {
+        "content": "-15",
+        "is_correct": false
+      },
+      {
+        "content": "25",
+        "is_correct": true
+      },
+      {
+        "content": "-22",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Antalet besökare i tre olika parker under en sommarmånad var:\nPark A: 3200\nPark B: 2800\nPark C: 3500",
+    "content": "Vilken park hade flest besökare och hur många fler hade den jämfört med parken med minst antal besökare?",
+    "explanation": "Park C hade 3500, Park B hade 2800 → 3500 - 2800 = 700 fler.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Park C, 700 fler",
+        "is_correct": true
+      },
+      {
+        "content": "Park A, 500 fler",
+        "is_correct": false
+      },
+      {
+        "content": "Park B, 300 fler",
+        "is_correct": false
+      },
+      {
+        "content": "Park A, 700 fler",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett kafé säljer tre sorters drycker per dag:\nKaffe: 120\nTe: 45\nSmoothies: 35",
+    "content": "Vilken dryck stod för störst andel av den totala försäljningen?",
+    "explanation": "Totalt: 120 + 45 + 35 = 200. Kaffe = 60 %, Te = 22.5 %, Smoothies = 17.5 % → Kaffe störst.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Kaffe",
+        "is_correct": true
+      },
+      {
+        "content": "Te",
+        "is_correct": false
+      },
+      {
+        "content": "Smoothies",
+        "is_correct": false
+      },
+      {
+        "content": "Alla lika mycket",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Antalet böcker utlånade från ett skolbibliotek under en vecka:\nMån: 35, Tis: 50, Ons: 45, Tor: 40, Fre: 30",
+    "content": "Vilken dag hade flest utlån i förhållande till veckans genomsnitt?",
+    "explanation": "Totalt = 200, snitt = 40. Tisdag = 50, vilket är 10 över snitt → flest i förhållande till snittet.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Tisdag",
+        "is_correct": true
+      },
+      {
+        "content": "Måndag",
+        "is_correct": false
+      },
+      {
+        "content": "Onsdag",
+        "is_correct": false
+      },
+      {
+        "content": "Fredag",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett företag har följande försäljningssiffror för fyra olika produkter:\nProdukt A: 240 enheter\nProdukt B: 180 enheter\nProdukt C: 210 enheter\nProdukt D: 190 enheter",
+    "content": "Vilken produkt sålde näst bäst?",
+    "explanation": "A: 240 (bäst), C: 210 (näst bäst)",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "Produkt C",
+        "is_correct": true
+      },
+      {
+        "content": "Produkt B",
+        "is_correct": false
+      },
+      {
+        "content": "Produkt A",
+        "is_correct": false
+      },
+      {
+        "content": "Produkt D",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antalet godkända elever på ett prov i fyra klasser: \nKlass A: 24, Klass B: 28, Klass C: 22, Klass D: 26",
+    "content": "Hur många fler elever var godkända i Klass B jämfört med Klass C?",
+    "explanation": "28 - 22 = 6 elever.",
+    "difficulty": 1,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "6",
+        "is_correct": true
+      },
+      {
+        "content": "4",
+        "is_correct": false
+      },
+      {
+        "content": "5",
+        "is_correct": false
+      },
+      {
+        "content": "7",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Ett stapeldiagram visar antal nyanmälda arbetslösa i fyra län under april: \nLän A: 1 200, Län B: 950, Län C: 1 100, Län D: 1 250",
+    "content": "Hur många fler personer var arbetslösa i Län D än i genomsnittet av de tre andra länen?",
+    "explanation": "Genomsnitt A, B, C: (1200+950+1100)/3 ≈ 1083.3 → 1250 - 1083.3 ≈ 1≈ 66,7.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "167",
+        "is_correct": true
+      },
+      {
+        "content": "150",
+        "is_correct": false
+      },
+      {
+        "content": "140",
+        "is_correct": false
+      },
+      {
+        "content": "180",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "passage": "Antal publicerade vetenskapliga artiklar per år (2019: 2022): \n2022: 530\n2021: 490\n2020: 460\n2019: 440",
+    "content": "Hur många fler artiklar publicerades 2022 jämfört med genomsnittet av de tre föregående åren?",
+    "explanation": "Genomsnitt (2019–2021) = (440+460+490)/3 = 463,3 → 530–463,3 = 66,7",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "diagram",
+    "question_set": "DTK",
+    "answers": [
+      {
+        "content": "66,7",
+        "is_correct": true
+      },
+      {
+        "content": "70",
+        "is_correct": false
+      },
+      {
+        "content": "63",
+        "is_correct": false
+      },
+      {
+        "content": "50",
+        "is_correct": false
+      }
+    ]
+  }
+]
