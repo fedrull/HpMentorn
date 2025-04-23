@@ -1,0 +1,1302 @@
+[
+  {
+    "content": "Konstnärens verk tolkades på olika sätt beroende på betraktarens egna ___ och kulturella ___ .",
+    "explanation": "Rätt svar är 'erfarenheter' och 'referensramar'. Detta relaterar till subjektiv tolkning inom konst och humaniora.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "erfarenheter / referensramar",
+        "is_correct": true
+      },
+      {
+        "content": "tankar / konventioner",
+        "is_correct": false
+      },
+      {
+        "content": "synsätt / dialoger",
+        "is_correct": false
+      },
+      {
+        "content": "uttryck / resurser",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Ledningens ovilja att erkänna problemet uppfattades som ___, vilket ytterligare ___ förtroendet hos de anställda.",
+    "explanation": "Rätt svar är 'arrogans' och 'urholkade'. En psykologiskt och språkligt välformad konsekvenskedja.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "arrogans / urholkade",
+        "is_correct": true
+      },
+      {
+        "content": "försiktighet / stärkte",
+        "is_correct": false
+      },
+      {
+        "content": "besvikelse / underminerade",
+        "is_correct": false
+      },
+      {
+        "content": "klarsynthet / utmanade",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Under seminariet framhölls vikten av att skilja mellan personlig ___ och vetenskaplig ___.",
+    "explanation": "Rätt svar är 'åsikt' och 'förankring'. Det handlar om att särskilja subjektiva och objektiva argument.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "åsikt / förankring",
+        "is_correct": true
+      },
+      {
+        "content": "känsla / struktur",
+        "is_correct": false
+      },
+      {
+        "content": "uppfattning / presentation",
+        "is_correct": false
+      },
+      {
+        "content": "idé / påverkan",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Organisationens styrka låg i dess ___, vilket möjliggjorde snabba anpassningar till en föränderlig ___.",
+    "explanation": "Rätt svar är 'flexibilitet' och 'omvärld'. Detta speglar ett typiskt ledarskaps- och managementperspektiv.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "flexibilitet / omvärld",
+        "is_correct": true
+      },
+      {
+        "content": "mångfald / infrastruktur",
+        "is_correct": false
+      },
+      {
+        "content": "tydlighet / marknadsföring",
+        "is_correct": false
+      },
+      {
+        "content": "effektivitet / produktion",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Det nya regelverket har skapat en viss ___ bland företagen, eftersom det fortfarande råder oklarhet kring hur det ska ___.",
+    "explanation": "Rätt svar är 'osäkerhet' och 'tillämpas'. Vanligt språkbruk i juridik, ekonomi eller offentlig förvaltning.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "osäkerhet / tillämpas",
+        "is_correct": true
+      },
+      {
+        "content": "förvirring / skapas",
+        "is_correct": false
+      },
+      {
+        "content": "frustration / ändras",
+        "is_correct": false
+      },
+      {
+        "content": "förväntan / utvärderas",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Debattören menade att en alltför snabb teknisk utveckling riskerar att skapa en ___ mellan individens behov och samhällets ___.",
+    "explanation": "Rätt svar är 'klyfta' och 'struktur'. Det återspeglar ett socialt problematiskt perspektiv.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "klyfta / struktur",
+        "is_correct": true
+      },
+      {
+        "content": "dialog / ambition",
+        "is_correct": false
+      },
+      {
+        "content": "kontakt / riktning",
+        "is_correct": false
+      },
+      {
+        "content": "konflikt / funktion",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Vid tillfället då beslutet togs fanns det varken ___ data eller tydliga ___ att luta sig mot.",
+    "explanation": "Rätt svar är 'tillförlitlig' och 'prognoser'. Typiskt för beslutsfattande under osäkerhet.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "tillförlitlig / prognoser",
+        "is_correct": true
+      },
+      {
+        "content": "komplex / svar",
+        "is_correct": false
+      },
+      {
+        "content": "teknisk / avsikter",
+        "is_correct": false
+      },
+      {
+        "content": "lättillgänglig / hinder",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Trots sin roll som ledare höll han en ___ ton i samtalet, vilket skapade en känsla av ___ bland deltagarna.",
+    "explanation": "Rätt svar är 'ödmjuk' och 'delaktighet'. Det handlar om ledarskap och psykologisk effekt.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "ödmjuk / delaktighet",
+        "is_correct": true
+      },
+      {
+        "content": "vänlig / tveksamhet",
+        "is_correct": false
+      },
+      {
+        "content": "formell / tystnad",
+        "is_correct": false
+      },
+      {
+        "content": "skarp / opposition",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Efter flera års pendlande började han känna en växande ___, som fick honom att ifrågasätta sitt val av ___.",
+    "explanation": "Rätt svar är 'trötthet' och 'livsstil'. En vardagsnära men reflekterande MEK.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "trötthet / livsstil",
+        "is_correct": true
+      },
+      {
+        "content": "ilska / arbete",
+        "is_correct": false
+      },
+      {
+        "content": "besvikelse / relation",
+        "is_correct": false
+      },
+      {
+        "content": "rastlöshet / kost",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Den senaste utredningen avslöjade en rad ___ i systemet, vilket väckte krav på både översyn och ___.",
+    "explanation": "Rätt svar är 'brister' och 'förändring'. Fungerar väl i byråkratisk och politisk kontext.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "brister / förändring",
+        "is_correct": true
+      },
+      {
+        "content": "luckor / expansion",
+        "is_correct": false
+      },
+      {
+        "content": "fel / återgång",
+        "is_correct": false
+      },
+      {
+        "content": "luckor / förnekelse",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Han talade med en ___ som fick även skeptikerna att ___ hans idéer.",
+    "explanation": "Rätt svar är 'övertygelse' och 'överväga'. Fokuserar på inflytande genom trovärdighet.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "övertygelse / överväga",
+        "is_correct": true
+      },
+      {
+        "content": "ilska / ifrågasätta",
+        "is_correct": false
+      },
+      {
+        "content": "säkerhet / avvisa",
+        "is_correct": false
+      },
+      {
+        "content": "intensitet / utmana",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "För att klara det omfattande arbetet krävdes en noggrann planering och en god ___ av tillgängliga resurser.",
+    "explanation": "Rätt svar är 'fördelning'. Det är centralt i projektledning och logistik.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "fördelning",
+        "is_correct": true
+      },
+      {
+        "content": "reglering",
+        "is_correct": false
+      },
+      {
+        "content": "inspektion",
+        "is_correct": false
+      },
+      {
+        "content": "inbromsning",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Det är viktigt att kunna skilja mellan en välgrundad kritik och en personlig ___, särskilt i offentliga debatter.",
+    "explanation": "Rätt svar är 'attack'. Det belyser behovet av saklighet i diskussioner.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "attack",
+        "is_correct": true
+      },
+      {
+        "content": "sanning",
+        "is_correct": false
+      },
+      {
+        "content": "ursäkt",
+        "is_correct": false
+      },
+      {
+        "content": "invändning",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I sin rapport lyfte hon fram den ekonomiska ___ som en central faktor bakom utvecklingens ___.",
+    "explanation": "Rätt svar är 'obalansen' och 'begränsning'. Det är ett vanligt orsak-verkan-resonemang.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "obalansen / begränsning",
+        "is_correct": true
+      },
+      {
+        "content": "tillväxten / möjligheter",
+        "is_correct": false
+      },
+      {
+        "content": "kostnaden / förbättring",
+        "is_correct": false
+      },
+      {
+        "content": "planeringen / utveckling",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Efter flera års forskning kunde man till slut ___ ett samband mellan livsstil och psykisk ___ .",
+    "explanation": "Rätt svar är 'påvisa' och 'hälsa'. Forskningsterminologi med rimlig logik.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "påvisa / hälsa",
+        "is_correct": true
+      },
+      {
+        "content": "utreda / påfrestning",
+        "is_correct": false
+      },
+      {
+        "content": "upptäcka / oro",
+        "is_correct": false
+      },
+      {
+        "content": "föreslå / sjukdom",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "När konstverket avtäcktes möttes det av både ___ och förvåning, vilket vittnade om dess ___.",
+    "explanation": "Rätt svar är 'entusiasm' och 'originalitet'. Typisk i konstkritik.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "entusiasm / originalitet",
+        "is_correct": true
+      },
+      {
+        "content": "oro / storlek",
+        "is_correct": false
+      },
+      {
+        "content": "misstro / färgsättning",
+        "is_correct": false
+      },
+      {
+        "content": "glädje / tydlighet",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Det fanns en påtaglig ___ mellan vad ledningen sa och vad som faktiskt ___ i organisationen.",
+    "explanation": "Rätt svar är 'skillnad' och 'skedde'. En klassisk diskrepans mellan ord och handling.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "skillnad / skedde",
+        "is_correct": true
+      },
+      {
+        "content": "tystnad / förväntades",
+        "is_correct": false
+      },
+      {
+        "content": "glidning / diskuterades",
+        "is_correct": false
+      },
+      {
+        "content": "samsyn / upplevdes",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Det är viktigt att inte förväxla ___ med kunskap; det ena handlar om data, det andra om ___.",
+    "explanation": "Rätt svar är 'information' och 'förståelse'. Klassisk skillnad inom pedagogik och vetenskap.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "information / förståelse",
+        "is_correct": true
+      },
+      {
+        "content": "fakta / språk",
+        "is_correct": false
+      },
+      {
+        "content": "inlärning / analys",
+        "is_correct": false
+      },
+      {
+        "content": "studier / disciplin",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "När hon konfronterades med kritiken valde hon att ___ snarare än att ___.",
+    "explanation": "Rätt svar är 'lyssna' och 'försvara sig'. Vanlig kontrast i konflikthantering och samtalskultur.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "lyssna / försvara sig",
+        "is_correct": true
+      },
+      {
+        "content": "tala / tystna",
+        "is_correct": false
+      },
+      {
+        "content": "undvika / reagera",
+        "is_correct": false
+      },
+      {
+        "content": "glömma / svara",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Föreläsaren lyckades ___ ett komplext ämne utan att ___ dess djup.",
+    "explanation": "Rätt svar är 'förenkla' och 'förlora'. Det handlar om att balansera pedagogik och innehåll.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "förenkla / förlora",
+        "is_correct": true
+      },
+      {
+        "content": "förkasta / bevara",
+        "is_correct": false
+      },
+      {
+        "content": "strukturera / förstå",
+        "is_correct": false
+      },
+      {
+        "content": "komprimera / öka",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I takt med att konflikten fördjupades blev det allt svårare att skilja mellan fakta och ___.",
+    "explanation": "Rätt svar är 'propaganda'. Det passar inom politik och mediekritik.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "propaganda",
+        "is_correct": true
+      },
+      {
+        "content": "förståelse",
+        "is_correct": false
+      },
+      {
+        "content": "position",
+        "is_correct": false
+      },
+      {
+        "content": "forskning",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Trots kritik från flera håll fortsatte organisationen att ___ sina metoder, vilket bidrog till ytterligare ___.",
+    "explanation": "Rätt svar är 'försvara' och 'kontrovers'. En logisk följd inom kommunikation eller PR.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "försvara / kontrovers",
+        "is_correct": true
+      },
+      {
+        "content": "ändra / osäkerhet",
+        "is_correct": false
+      },
+      {
+        "content": "dölja / förståelse",
+        "is_correct": false
+      },
+      {
+        "content": "justera / stöd",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Det nya lagförslaget väckte ___ i samhällsdebatten, särskilt på grund av dess möjliga ___ för individens frihet.",
+    "explanation": "Rätt svar är 'reaktioner' och 'konsekvenser'. Det är en klassisk samhällsanalytisk vinkel.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "reaktioner / konsekvenser",
+        "is_correct": true
+      },
+      {
+        "content": "protester / inskränkningar",
+        "is_correct": false
+      },
+      {
+        "content": "synpunkter / riktlinjer",
+        "is_correct": false
+      },
+      {
+        "content": "argument / resultat",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "När samtalet blev allt mer polariserat försökte moderatorn ___ diskussionen genom att föra in mer ___ perspektiv.",
+    "explanation": "Rätt svar är 'nyansera' och 'balanserade'. Det handlar om att medla i debatt.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "nyansera / balanserade",
+        "is_correct": true
+      },
+      {
+        "content": "dominera / starka",
+        "is_correct": false
+      },
+      {
+        "content": "förhindra / ovanliga",
+        "is_correct": false
+      },
+      {
+        "content": "dämpa / aggressiva",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Hennes föreläsning präglades av en ___ mellan det personliga och det akademiska, vilket gjorde den både ___ och lärorik.",
+    "explanation": "Rätt svar är 'balans' och 'tillgänglig'. Det beskriver en effektiv pedagogisk stil.",
+    "difficulty": 2,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "balans / tillgänglig",
+        "is_correct": true
+      },
+      {
+        "content": "motsättning / tydlig",
+        "is_correct": false
+      },
+      {
+        "content": "spänning / komplex",
+        "is_correct": false
+      },
+      {
+        "content": "övergång / underhållande",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Under utredningens gång blev det tydligt att bristen på samordning hade lett till en ___ som försvårade effektiv ___.",
+    "explanation": "Rätt svar är 'fragmentering' och 'styrning'. Det speglar ett administrativt problem i organisationer.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "fragmentering / styrning",
+        "is_correct": true
+      },
+      {
+        "content": "fördelning / analys",
+        "is_correct": false
+      },
+      {
+        "content": "splittring / samverkan",
+        "is_correct": false
+      },
+      {
+        "content": "avgränsning / kommunikation",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I sin analys framhöll han hur språkets struktur kan både ___ och ___ vår förståelse av världen.",
+    "explanation": "Rätt svar är 'begränsa' och 'forma'. Detta speglar språkteori och perception.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "begränsa / forma",
+        "is_correct": true
+      },
+      {
+        "content": "beskriva / styra",
+        "is_correct": false
+      },
+      {
+        "content": "förklara / underlätta",
+        "is_correct": false
+      },
+      {
+        "content": "underminera / förstärka",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Trots upprepade försök att reformera organisationen kvarstod en känsla av ___, vilket fick många medarbetare att ___ framtiden.",
+    "explanation": "Rätt svar är 'stagnation' och 'misstro'. 'Stagnation' uttrycker stillastående trots reformförsök, och 'misstro' förklarar personalens brist på framtidstro. Övriga alternativ är antingen för neutrala eller inte logiskt förenliga.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "stagnation / misstro",
+        "is_correct": true
+      },
+      {
+        "content": "entusiasm / hoppas på",
+        "is_correct": false
+      },
+      {
+        "content": "upplösning / fly",
+        "is_correct": false
+      },
+      {
+        "content": "förenkling / analysera",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Det är avgörande att inte ___ kritik som ett personligt angrepp, utan istället se det som en möjlighet att ___ sina insikter.",
+    "explanation": "Rätt svar är 'tolka' och 'fördjupa'. Kritik ska tolkas – inte tas personligt – och kan fördjupa förståelsen. De andra alternativen är grammatiskt korrekta men ändrar hela betydelsen till något osammanhängande eller felaktigt.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "tolka / fördjupa",
+        "is_correct": true
+      },
+      {
+        "content": "förkasta / utvärdera",
+        "is_correct": false
+      },
+      {
+        "content": "avfärda / bevara",
+        "is_correct": false
+      },
+      {
+        "content": "skapa / mäta",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Under samtalet ___ hon sina åsikter så skickligt att publiken knappt märkte att de hade ___ perspektiv.",
+    "explanation": "Rätt svar är 'vävde in' och 'bytt'. Det antyder en skicklig retorik där en förändring sker utan att åhörarna märker det. De andra alternativen saknar denna subtila skiftning.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "vävde in / bytt",
+        "is_correct": true
+      },
+      {
+        "content": "upprepade / förstärkt",
+        "is_correct": false
+      },
+      {
+        "content": "undvek / skiftat",
+        "is_correct": false
+      },
+      {
+        "content": "betonade / förstått",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I sin analys av samtidens politiska debatt pekade forskaren på en växande ___ mellan retorik och faktisk ___ .",
+    "explanation": "Rätt svar är 'diskrepans' och 'handlingskraft'. Diskrepans antyder ett gap mellan ord och handling, vilket är kärnan i kritiken.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "diskrepans / handlingskraft",
+        "is_correct": true
+      },
+      {
+        "content": "debatt / påverkan",
+        "is_correct": false
+      },
+      {
+        "content": "synpunkt / hållning",
+        "is_correct": false
+      },
+      {
+        "content": "variation / reaktion",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Projektets initiala entusiasm byttes snart ut mot en ___ som undergrävde all form av ___ framåt.",
+    "explanation": "Rätt svar är 'apati' och 'drivkraft'. Apati syftar på likgiltighet, vilket motverkar framåtrörelse.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "apati / drivkraft",
+        "is_correct": true
+      },
+      {
+        "content": "brist / vilja",
+        "is_correct": false
+      },
+      {
+        "content": "stagnation / utveckling",
+        "is_correct": false
+      },
+      {
+        "content": "försening / produktion",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Det var inte hypotesens ___ som övertygade juryn, utan snarare det ___ sätt på vilket den framfördes.",
+    "explanation": "Rätt svar är 'innehåll' och 'resonemangsmässiga'. Meningen handlar om övertygelse genom form, inte innehåll.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "innehåll / resonemangsmässiga",
+        "is_correct": true
+      },
+      {
+        "content": "längd / emotionella",
+        "is_correct": false
+      },
+      {
+        "content": "grund / intuitiva",
+        "is_correct": false
+      },
+      {
+        "content": "ursprung / enkla",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Den senaste forskningen inom klimatpsykologi belyser en paradoxal ___: ju mer information individer får, desto större blir ofta deras känsla av ___.",
+    "explanation": "Rätt svar är 'implikation' och 'maktlöshet'. Detta är en känd paradox inom beteendevetenskaplig klimatforskning.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "implikation / maktlöshet",
+        "is_correct": true
+      },
+      {
+        "content": "fördel / nyfikenhet",
+        "is_correct": false
+      },
+      {
+        "content": "replik / obalans",
+        "is_correct": false
+      },
+      {
+        "content": "nyans / passivitet",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Att betrakta historien som en linjär process är att bortse från dess inneboende ___ och ständiga ___.",
+    "explanation": "Rätt svar är 'komplexitet' och 'förhandling'. Historia är inte linjär, utan fylld av tolkningar och diskussion.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "komplexitet / förhandling",
+        "is_correct": true
+      },
+      {
+        "content": "klarhet / sammanbrott",
+        "is_correct": false
+      },
+      {
+        "content": "regelbundenhet / reflektion",
+        "is_correct": false
+      },
+      {
+        "content": "struktur / växling",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Under utfrågningen visade kandidaten prov på retorisk ___ snarare än verklig förståelse av ämnets ___.",
+    "explanation": "Rätt svar är 'skicklighet' och 'substans'. Det är en vanlig kritik mot ytliga framträdanden.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "skicklighet / substans",
+        "is_correct": true
+      },
+      {
+        "content": "trovärdighet / variation",
+        "is_correct": false
+      },
+      {
+        "content": "entusiasm / nyans",
+        "is_correct": false
+      },
+      {
+        "content": "svaghet / komplexitet",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Genom att formulera problemet på ett mer abstrakt sätt kunde hon ___ debatten och föra in den i ett mer ___ sammanhang.",
+    "explanation": "Rätt svar är 'omkoda' och 'principiellt'. Att lyfta debattens nivå kräver abstraktion och principdiskussion.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "omkoda / principiellt",
+        "is_correct": true
+      },
+      {
+        "content": "slopa / etiskt",
+        "is_correct": false
+      },
+      {
+        "content": "komplicera / känslomässigt",
+        "is_correct": false
+      },
+      {
+        "content": "ignorera / förenklat",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "När systemet för informationsflöde blev överbelastat uppstod en ___ som gjorde att viktiga beslut ___.",
+    "explanation": "Rätt svar är 'flaskhals' och 'fördröjdes'. Detta används ofta i organisatorisk och teknisk analys.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "flaskhals / fördröjdes",
+        "is_correct": true
+      },
+      {
+        "content": "brist / förminskades",
+        "is_correct": false
+      },
+      {
+        "content": "störning / förstärktes",
+        "is_correct": false
+      },
+      {
+        "content": "mängd / förkastades",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Kritikern menade att bokens anspråk på originalitet var ___, eftersom huvudtesen i själva verket var en ___ av tidigare idéer.",
+    "explanation": "Rätt svar är 'överdrivet' och 'omformulering'. Det beskriver en typisk kritik inom akademisk publicistik.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "överdrivet / omformulering",
+        "is_correct": true
+      },
+      {
+        "content": "felaktigt / översättning",
+        "is_correct": false
+      },
+      {
+        "content": "grundlöst / repetition",
+        "is_correct": false
+      },
+      {
+        "content": "rimligt / tillämpning",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Att föra ett samtal i god ton kräver inte bara tålamod utan även ett mått av ___, särskilt när man konfronteras med idéer som står i direkt ___ till ens egna.",
+    "explanation": "Rätt svar är 'självbehärskning' och 'opposition'. Båda termerna är vanliga i diskussion om dialog och tolerans.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "självbehärskning / opposition",
+        "is_correct": true
+      },
+      {
+        "content": "vänlighet / närhet",
+        "is_correct": false
+      },
+      {
+        "content": "noggrannhet / anklagelse",
+        "is_correct": false
+      },
+      {
+        "content": "engagemang / tilltro",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Forskaren betonade att sambandet mellan orsak och verkan inte alltid är ___, särskilt i studier där många faktorer ___ varandra.",
+    "explanation": "Rätt svar är 'linjärt' och 'samverkar'. Vetenskaplig kontext med avancerade distraktorer.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "linjärt / samverkar",
+        "is_correct": true
+      },
+      {
+        "content": "klart / förutsätter",
+        "is_correct": false
+      },
+      {
+        "content": "entydigt / ignorerar",
+        "is_correct": false
+      },
+      {
+        "content": "begripligt / förminskar",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Romanens styrka ligger i dess förmåga att skildra vardagliga situationer med en ___ som både överraskar och ___.",
+    "explanation": "Rätt svar är 'skärpa' och 'berör'. Ett litterärt sammanhang där de andra alternativen är plausible men svagare.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "skärpa / berör",
+        "is_correct": true
+      },
+      {
+        "content": "enkelhet / roar",
+        "is_correct": false
+      },
+      {
+        "content": "omsorg / förklarar",
+        "is_correct": false
+      },
+      {
+        "content": "struktur / engagerar",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Många historiker menar att samhällsförändringar sällan sker abrupt utan snarare genom långsamma, ibland knappt märkbara ___ .",
+    "explanation": "Rätt svar är 'skiften'. Akademiskt språk, rimlig kontext.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "skiften",
+        "is_correct": true
+      },
+      {
+        "content": "påståenden",
+        "is_correct": false
+      },
+      {
+        "content": "misslyckanden",
+        "is_correct": false
+      },
+      {
+        "content": "reformer",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Trots sin ungdom visade hon en ___ förståelse för ämnets komplexitet, vilket imponerade på hela ___.",
+    "explanation": "Rätt svar är 'djupgående' och 'kommittén'. Det passar en akademisk kontext med fokus på analys.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "djupgående / kommittén",
+        "is_correct": true
+      },
+      {
+        "content": "modig / familjen",
+        "is_correct": false
+      },
+      {
+        "content": "grundläggande / föreningen",
+        "is_correct": false
+      },
+      {
+        "content": "ytlig / publiken",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Pjäsen lyckades både underhålla och ___, vilket gjorde att den ___ långt efter att ridån fallit.",
+    "explanation": "Rätt svar är 'utmana' och 'dröjde kvar'. Kulturellt sammanhang med emotionell resonans.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "utmana / dröjde kvar",
+        "is_correct": true
+      },
+      {
+        "content": "provocera / glömdes bort",
+        "is_correct": false
+      },
+      {
+        "content": "lugna / stängdes ned",
+        "is_correct": false
+      },
+      {
+        "content": "lyfta / upprepades",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Författaren använder sig av symbolik för att ___ teman som annars vore svåra att ___ direkt.",
+    "explanation": "Rätt svar är 'gestalta' och 'uttrycka'. Passar litterär analys och har tydlig betydelselogik.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "gestalta / uttrycka",
+        "is_correct": true
+      },
+      {
+        "content": "undvika / tolka",
+        "is_correct": false
+      },
+      {
+        "content": "upprepa / säga",
+        "is_correct": false
+      },
+      {
+        "content": "beskriva / förstå",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Det krävdes år av forskning för att ___ det experimentella resultatet med etablerad ___.",
+    "explanation": "Rätt svar är 'förena' och 'teori'. Vetenskapligt tema med logisk progression.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "förena / teori",
+        "is_correct": true
+      },
+      {
+        "content": "ersätta / analys",
+        "is_correct": false
+      },
+      {
+        "content": "beskriva / metod",
+        "is_correct": false
+      },
+      {
+        "content": "koppla / utfall",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Den plötsliga förändringen i strategin tyder på en viss ___, snarare än en noggrant ___ plan.",
+    "explanation": "Rätt svar är 'impulsivitet' och 'utarbetad'. Frågan testar förståelse för strategiskt beslutsfattande.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "impulsivitet / utarbetad",
+        "is_correct": true
+      },
+      {
+        "content": "osäkerhet / avvisad",
+        "is_correct": false
+      },
+      {
+        "content": "övertygelse / genomförd",
+        "is_correct": false
+      },
+      {
+        "content": "omsorg / tänkt",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "I takt med att tekniken utvecklas ställs samhället inför etiska ___ som inte har några enkla ___.",
+    "explanation": "Rätt svar är 'dilemman' och 'lösningar'. Det är vanligt i diskussion om AI, medicin, m.m.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "dilemman / lösningar",
+        "is_correct": true
+      },
+      {
+        "content": "problem / svar",
+        "is_correct": false
+      },
+      {
+        "content": "utmaningar / riktlinjer",
+        "is_correct": false
+      },
+      {
+        "content": "risker / analyser",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "content": "Efter att ha läst rapporten framstod det som att de ansvariga hade ___ riskerna, snarare än att ___ dem.",
+    "explanation": "Rätt svar är 'förminskat' och 'hantera'. Handlar om bristande riskhantering.",
+    "difficulty": 3,
+    "type": "multiple_choice",
+    "topic": "meningskomplettering",
+    "question_set": "MEK",
+    "answers": [
+      {
+        "content": "förminskat / hantera",
+        "is_correct": true
+      },
+      {
+        "content": "ignorerat / beskriva",
+        "is_correct": false
+      },
+      {
+        "content": "bedömt / mildra",
+        "is_correct": false
+      },
+      {
+        "content": "analyserat / eliminera",
+        "is_correct": false
+      }
+    ]
+  }
+]
