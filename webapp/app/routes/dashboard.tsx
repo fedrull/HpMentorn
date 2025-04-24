@@ -2,7 +2,7 @@ import { LoaderFunctionArgs, json } from "@remix-run/node";
 import { useLoaderData } from "@remix-run/react";
 import { API_URL } from "~/env.server";
 // import Sidebar from "~/components/dashboard/Sidebar";
-import Header from "~/components/dashboard/Header";
+import Header from "~/components/dashboard/header";
 import QuestionSetCard from "~/components/dashboard/questionSetCard";
 import RightPanel from "~/components/dashboard/rightPanel";
 

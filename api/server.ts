@@ -10,6 +10,8 @@ import userRoutes from "./routes/user.routes";
 import { registerLimiter, loginLimiter } from "./middleware/rateLimiter";
 import questionRoutes from "./routes/questions.routes";
 import questionSetRoutes from "./routes/questionSets.routes";
+import questionSetTopicsRoutes from "./routes/questionSetTopics.routes";
+import questionsBySetAndTopicRoutes from "./routes/questionsBySetAndTopic.routes";
 
 
 dotenv.config();
@@ -27,6 +29,8 @@ app.use("/auth/register", registerLimiter); // Max 10 per minut
 app.use("/auth/login", loginLimiter); // Max 10 per minut
 app.use("/questions", questionRoutes); // <-- Klar!
 app.use("/question-sets", questionSetRoutes);
+app.use("/question-sets", questionSetTopicsRoutes);
+app.use("/questions", questionsBySetAndTopicRoutes);
 
 // 🌐 CORS – tillåt frontend från Remix (port 5173 t.ex.)
 app.use(
