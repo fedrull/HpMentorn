@@ -32,10 +32,10 @@ export default function QuestionSetCard({
       </div>
       <div className="p-4 border-t">
         <a
-          href={`/questions/${name.toLowerCase()}`}
+          href={`/categories/${name.toLowerCase()}`}
           className="block text-center text-sm font-semibold text-white bg-blue-600 py-2 rounded hover:bg-blue-700"
         >
-           Träna nu
+          Träna nu
         </a>
       </div>
     </Card>
