@@ -22,6 +22,22 @@ export default function QuizPage() {
   const [showExplanation, setShowExplanation] = useState(false);
 
   const question = questions[currentIndex];
+
+  // ➡️ Lägg till en check här
+  if (!question) {
+    return (
+      <div className="max-w-xl mx-auto space-y-6">
+        <h1 className="text-2xl font-bold capitalize">{topic} ({set})</h1>
+        <div className="border rounded-lg p-4 bg-card shadow-sm">
+          <p className="text-red-500 mt-4">Inga frågor hittades för detta ämne. 🛠️</p>
+          <Button className="mt-4" asChild>
+            <a href="/dashboard" className="text-center">Gå tillbaka till dashboard</a>
+          </Button>
+        </div>
+      </div>
+    );
+  }
+
   const isCorrect = selected !== null && question.answers[selected].is_correct;
 
   return (

@@ -6,40 +6,39 @@ import { eq, inArray, sql } from "drizzle-orm";
 const {
   questionSets,
   questionSetMembers,
-  questions,
-  topics,
   questionTopics,
+  topics,
 } = schema;
 
 export const getTopicsForSet = async (req: Request, res: Response) => {
-  const setId = req.params.id;
+  const { id } = req.params;
 
   try {
-    // 1. Hämta set-ID (case-insensitive matchning)
-    const set = await db
+    // 1. Hämta det valda setet baserat på NAME (case-insensitive)
+    const setResult = await db
       .select()
       .from(questionSets)
-      .where(eq(sql`LOWER(${questionSets.name})`, setId.toLowerCase()));
+      .where(eq(sql`LOWER(${questionSets.name})`, id.toLowerCase()));
 
-    if (set.length === 0) {
-      return res.status(404).json({ message: `Question set '${setId}' not found.` });
+    if (setResult.length === 0) {
+      return res.status(404).json({ message: `Question set '${id}' not found.` });
     }
 
-    const questionSetId = set[0].id;
+    const questionSetId = setResult[0].id;
 
-    // 2. Hämta fråge-ID:n kopplade till detta set
+    // 2. Hämta alla frågor som tillhör detta set
     const setLinks = await db
       .select({ question_id: questionSetMembers.question_id })
       .from(questionSetMembers)
       .where(eq(questionSetMembers.question_set_id, questionSetId));
 
-    const questionIds = setLinks.map((link) => link.question_id);
+    const questionIds = setLinks.map((q) => q.question_id);
 
     if (questionIds.length === 0) {
       return res.json([]);
     }
 
-    // 3. Hämta topic-kopplingar för dessa frågor
+    // 3. Hämta alla topic-kopplingar för dessa frågor
     const topicLinks = await db
       .select({
         topic_id: questionTopics.topic_id,
@@ -48,7 +47,7 @@ export const getTopicsForSet = async (req: Request, res: Response) => {
       .from(questionTopics)
       .where(inArray(questionTopics.question_id, questionIds));
 
-    // 4. Räkna antal frågor per topic
+    // 4. Räkna hur många frågor som tillhör varje topic
     const topicCountMap = topicLinks.reduce<Record<string, number>>((acc, curr) => {
       acc[curr.topic_id] = (acc[curr.topic_id] || 0) + 1;
       return acc;
@@ -56,18 +55,22 @@ export const getTopicsForSet = async (req: Request, res: Response) => {
 
     const topicIds = Object.keys(topicCountMap);
 
-    // 5. Hämta topic-namn
+    if (topicIds.length === 0) {
+      return res.json([]);
+    }
+
+    // 5. Hämta topic-namn och info baserat på topicIds
     const topicData = await db
       .select()
       .from(topics)
       .where(inArray(topics.id, topicIds));
 
-    // 6. Returnera resultatet
+    // 6. Returnera en clean lista
     const result = topicData.map((topic) => ({
       id: topic.id,
       name: topic.name,
       questionCount: topicCountMap[topic.id] || 0,
-      progress: 0.3, // mockad progress
+      progress: 0.3, // mockat progress för nu
     }));
 
     res.json(result);
