@@ -23,7 +23,6 @@ export default function QuizPage() {
 
   const question = questions[currentIndex];
 
-  // ➡️ Lägg till en check här
   if (!question) {
     return (
       <div className="max-w-xl mx-auto space-y-6">
@@ -45,6 +44,15 @@ export default function QuizPage() {
       <h1 className="text-2xl font-bold capitalize">{topic} ({set})</h1>
       <div className="border rounded-lg p-4 bg-card shadow-sm">
         <p className="font-medium">Fråga {currentIndex + 1} av {questions.length}</p>
+
+        {/* 📝 Visa passage om det finns */}
+        {question.passage && (
+          <div className="mb-4 p-4 rounded bg-muted text-sm text-muted-foreground shadow-inner">
+            <p>{question.passage}</p>
+          </div>
+        )}
+
+        {/* Själva frågan */}
         <p className="text-lg mt-2 mb-4">{question.content}</p>
 
         <div className="space-y-2">

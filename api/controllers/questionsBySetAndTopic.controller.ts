@@ -28,6 +28,7 @@ export const getQuestionsBySetAndTopic = async (req: Request, res: Response) => 
         explanation: questions.explanation,
         difficulty: questions.difficulty,
         type: questions.type,
+        passage: questions.passage, // 👈 lägg till passage här!
       })
       .from(questions)
       .innerJoin(questionSetMembers, eq(questions.id, questionSetMembers.question_id))
@@ -67,6 +68,7 @@ export const getQuestionsBySetAndTopic = async (req: Request, res: Response) => 
         explanation: question.explanation,
         difficulty: question.difficulty,
         type: question.type,
+        passage: question.passage,
         topic: topicParam.toLowerCase(),
         answers: answerOptions,
       };
