@@ -1,7 +1,7 @@
-// app/routes/categories.$set.tsx
-import { LoaderFunctionArgs, json } from "@remix-run/node";
+import { LoaderFunctionArgs, json, redirect } from "@remix-run/node";
 import { useLoaderData, Link } from "@remix-run/react";
 import { API_URL } from "~/env.server";
+import { getSession } from "~/sessions"; // Hämta session
 import { Card } from "~/components/ui/card";
 import { Progress } from "~/components/ui/progress";
 
@@ -12,7 +12,15 @@ type Topic = {
   progress: number; // 0–1
 };
 
-export async function loader({ params }: LoaderFunctionArgs) {
+export async function loader({ request, params }: LoaderFunctionArgs) {
+  const cookieHeader = request.headers.get("Cookie");
+  const session = await getSession(cookieHeader);
+
+  // Kontrollera om användaren är inloggad
+  if (!session.get("token")) {
+    return redirect("/auth/login"); // Skicka till login om inte inloggad
+  }
+
   const questionSet = params.set;
 
   if (!questionSet) {

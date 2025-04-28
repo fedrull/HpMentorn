@@ -37,11 +37,12 @@ export function Layout({ children }: { children: React.ReactNode }) {
       </head>
       <body className="min-h-screen bg-background text-foreground flex flex-col">
         {/* 🔥 Visa rätt navbar beroende på route */}
-        {location.pathname.startsWith("/dashboard") ? (
+        {["/dashboard", "/categories", "/questions"].some(path => location.pathname.startsWith(path)) ? (
           <NavbarDashboard />
         ) : (
           <NavbarPublic />
         )}
+
 
         {/* 🌍 Huvudcontent */}
         <main className="flex-grow container mx-auto p-6">{children}</main>

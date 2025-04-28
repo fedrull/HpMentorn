@@ -1,11 +1,20 @@
 // app/routes/questions.$set.$topic.tsx
-import { LoaderFunctionArgs, json } from "@remix-run/node";
+import { LoaderFunctionArgs, json, redirect } from "@remix-run/node";
 import { useLoaderData } from "@remix-run/react";
 import { API_URL } from "~/env.server";
+import { getSession } from "~/sessions"; // Importera session-helper
 import { useState } from "react";
 import { Button } from "~/components/ui/button";
 
-export async function loader({ params }: LoaderFunctionArgs) {
+export async function loader({ request, params }: LoaderFunctionArgs) {
+  const cookieHeader = request.headers.get("Cookie");
+  const session = await getSession(cookieHeader);
+
+  // Kontrollera om användaren är inloggad
+  if (!session.get("token")) {
+    return redirect("/auth/login"); // Om inte inloggad, skicka till login
+  }
+
   const { set, topic } = params;
 
   const res = await fetch(`${API_URL}/questions/${set}/${topic}`);
@@ -47,7 +56,7 @@ export default function QuizPage() {
 
         {/* 📝 Visa passage om det finns */}
         {question.passage && (
-          <div className="mb-4 p-4 rounded bg-muted text-sm text-muted-foreground shadow-inner">
+          <div className="mb-4 p-4 rounded bg-muted text-sm text-muted-foreground shadow-inner animate-fade-in">
             <p>{question.passage}</p>
           </div>
         )}
