@@ -1,6 +1,6 @@
 import { LoaderFunctionArgs, json, redirect } from "@remix-run/node";
 import { useLoaderData } from "@remix-run/react";
-import { API_URL } from "~/env.server";
+import { API_URL, JWT_SECRET } from "~/env.server";
 import { getSession } from "~/sessions";
 import jwt from "jsonwebtoken";
 const { verify } = jwt;
@@ -14,8 +14,8 @@ type QuestionSet = {
   name: string;
   title: string;
   description: string;
-  progress: number;
-  prognosis: number;
+  progress: number; // 0–1
+  prognosis: number; // 0–2
 };
 
 export async function loader({ request }: LoaderFunctionArgs) {
@@ -25,10 +25,11 @@ export async function loader({ request }: LoaderFunctionArgs) {
 
   if (!token) return redirect("/auth/login");
 
-  const decoded = verify(token, process.env.JWT_SECRET!) as { name: string };
+  const decoded = verify(token, JWT_SECRET!) as { id: string; name: string };
+  const userId = decoded.id;
   const name = decoded.name;
 
-  const res = await fetch(`${API_URL}/question-sets`);
+  const res = await fetch(`${API_URL}/question-sets?userId=${userId}`);
   if (!res.ok) throw new Error("Failed to fetch question sets");
   const questionSets: QuestionSet[] = await res.json();
 

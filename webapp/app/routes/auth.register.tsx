@@ -50,6 +50,7 @@ export async function action({ request }: ActionFunctionArgs) {
         "Set-Cookie": await tokenCookie.serialize(token),
       },
     });
+    
   } catch (error) {
     return json<ActionData>(
       { error: "Något gick fel. Försök igen!" },

@@ -3,7 +3,6 @@ import { getQuestionsBySetAndTopic } from "../controllers/questionsBySetAndTopic
 
 const router = express.Router();
 
-// 🔹 GET /questions/:set/:topic
 router.get("/:set/:topic", getQuestionsBySetAndTopic);
 
 export default router;

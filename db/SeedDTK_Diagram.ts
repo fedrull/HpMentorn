@@ -13,7 +13,7 @@ import fs from "fs";
 import path from "path";
 
 // 🔁 Sökväg till JSON-filen
-const filePath = path.join(__dirname, "../kvantQ/DTK.Diagram.50.questions.json");
+const filePath = "/Users/felix/HpMentorn/kvantQ/DTK.Diagram.50.questions.json";
 const fileData = fs.readFileSync(filePath, "utf-8");
 const dtkDiagramQuestions = JSON.parse(fileData);
 

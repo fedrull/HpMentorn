@@ -21,41 +21,60 @@ export const getQuestionsBySetAndTopic = async (req: Request, res: Response) => 
   const topicParam = req.params.topic;
 
   try {
-    const questionData = await db
-      .select({
-        questionId: questions.id,
-        content: questions.content,
-        explanation: questions.explanation,
-        difficulty: questions.difficulty,
-        type: questions.type,
-        passage: questions.passage, // 👈 lägg till passage här!
-      })
-      .from(questions)
-      .innerJoin(questionSetMembers, eq(questions.id, questionSetMembers.question_id))
-      .innerJoin(questionSets, eq(questionSetMembers.question_set_id, questionSets.id))
-      .innerJoin(questionTopics, eq(questions.id, questionTopics.question_id))
-      .innerJoin(topics, eq(questionTopics.topic_id, topics.id))
-      .where(
-        and(
-          eq(sql`LOWER(${questionSets.name})`, setParam.toLowerCase()),
-          eq(sql`LOWER(${topics.name})`, topicParam.toLowerCase())
-        )
-      );
+    const setResult = await db
+      .select()
+      .from(questionSets)
+      .where(eq(sql`LOWER(${questionSets.name})`, setParam.toLowerCase()));
 
-    if (questionData.length === 0) {
+    if (setResult.length === 0) {
+      return res.status(404).json({ message: `Set '${setParam}' not found.` });
+    }
+
+    const setId = setResult[0].id;
+
+    const topicResult = await db
+      .select()
+      .from(topics)
+      .where(eq(sql`LOWER(${topics.name})`, topicParam.toLowerCase()));
+
+    if (topicResult.length === 0) {
+      return res.status(404).json({ message: `Topic '${topicParam}' not found.` });
+    }
+
+    const topicId = topicResult[0].id;
+
+    const setLinks = await db
+      .select({ question_id: questionSetMembers.question_id })
+      .from(questionSetMembers)
+      .where(eq(questionSetMembers.question_set_id, setId));
+
+    const topicLinks = await db
+      .select({ question_id: questionTopics.question_id })
+      .from(questionTopics)
+      .where(eq(questionTopics.topic_id, topicId));
+
+    const setQuestionIds = setLinks.map((q) => q.question_id);
+    const topicQuestionIds = topicLinks.map((q) => q.question_id);
+
+    const commonIds = setQuestionIds.filter((id) => topicQuestionIds.includes(id));
+
+    if (commonIds.length === 0) {
       return res.json([]);
     }
 
-    const questionIds = questionData.map((q) => q.questionId);
+    const fetchedQuestions = await db
+      .select()
+      .from(questions)
+      .where(inArray(questions.id, commonIds));
 
     const fetchedAnswers = await db
       .select()
       .from(answers)
-      .where(inArray(answers.question_id, questionIds));
+      .where(inArray(answers.question_id, commonIds));
 
-    const result = questionData.map((question) => {
+    const result = fetchedQuestions.map((question) => {
       const answerOptions = fetchedAnswers
-        .filter((a) => a.question_id === question.questionId)
+        .filter((a) => a.question_id === question.id)
         .map((a) => ({
           id: a.id,
           content: a.content,
@@ -63,13 +82,13 @@ export const getQuestionsBySetAndTopic = async (req: Request, res: Response) => 
         }));
 
       return {
-        id: question.questionId,
+        id: question.id,
         content: question.content,
         explanation: question.explanation,
         difficulty: question.difficulty,
         type: question.type,
-        passage: question.passage,
         topic: topicParam.toLowerCase(),
+        passage: question.passage || null,
         answers: answerOptions,
       };
     });

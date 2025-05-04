@@ -11,10 +11,10 @@ import userRoutes from "./routes/user.routes";
 import { registerLimiter, loginLimiter } from "./middleware/rateLimiter";
 
 import questionRoutes from "./routes/questions.routes";
-import questionsBySetAndTopicRoutes from "./routes/questionsBySetAndTopic.routes";
+import questionsBySetAndTopicRoutes from "./routes/questionsBySetAndTopic.routes"; // ✅ FIXAT
 import questionSetRoutes from "./routes/questionSets.routes";
 import questionSetTopicsRoutes from "./routes/questionSetTopics.routes";
-
+import progressRoutes from "./routes/progress.routes";
 
 dotenv.config();
 
@@ -44,12 +44,14 @@ app.use("/user", userRoutes);
 
 // 🔹 Questions
 app.use("/questions", questionRoutes);
-app.use("/questions", questionsBySetAndTopicRoutes);
-
+app.use("/questions", questionsBySetAndTopicRoutes); // ✅ FIXAD namn
 
 // 🔹 Question Sets
-app.use("/question-sets", questionSetTopicsRoutes); // Lägg Topics först!
+app.use("/question-sets", questionSetTopicsRoutes); // Lägg Topics först
 app.use("/question-sets", questionSetRoutes);       // Sen Sets
+
+// 🧠 Progress
+app.use("/progress", progressRoutes);
 
 // 🧪 Test route
 app.get("/status", (req, res) => {

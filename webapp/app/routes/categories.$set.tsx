@@ -1,7 +1,10 @@
 import { LoaderFunctionArgs, json, redirect } from "@remix-run/node";
 import { useLoaderData, Link } from "@remix-run/react";
-import { API_URL } from "~/env.server";
-import { getSession } from "~/sessions"; // Hämta session
+import { API_URL, JWT_SECRET } from "~/env.server";
+import { getSession } from "~/sessions";
+import jwt from "jsonwebtoken";
+const { verify } = jwt;
+
 import { Card } from "~/components/ui/card";
 import { Progress } from "~/components/ui/progress";
 
@@ -15,19 +18,19 @@ type Topic = {
 export async function loader({ request, params }: LoaderFunctionArgs) {
   const cookieHeader = request.headers.get("Cookie");
   const session = await getSession(cookieHeader);
+  const token = session.get("token");
 
-  // Kontrollera om användaren är inloggad
-  if (!session.get("token")) {
-    return redirect("/auth/login"); // Skicka till login om inte inloggad
-  }
+  if (!token) return redirect("/auth/login");
+
+  const decoded = verify(token, JWT_SECRET!) as { id: string };
+  const userId = decoded.id;
 
   const questionSet = params.set;
+  if (!questionSet) throw new Error("Delprov saknas i URL.");
 
-  if (!questionSet) {
-    throw new Error("Delprov saknas i URL.");
-  }
-
-  const res = await fetch(`${API_URL}/question-sets/${questionSet}/topics`);
+  const res = await fetch(
+    `${API_URL}/question-sets/${questionSet}/topics?userId=${userId}`
+  );
   if (!res.ok) throw new Error("Kunde inte hämta ämnen");
 
   const topics: Topic[] = await res.json();
