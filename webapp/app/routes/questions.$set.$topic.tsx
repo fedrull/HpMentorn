@@ -19,18 +19,27 @@ export async function loader({ request, params }: LoaderFunctionArgs) {
 
   const decoded = verify(token, JWT_SECRET!) as { id: string };
   const userId = decoded.id;
-
   const { set, topic } = params;
 
+  // 🔁 Hämta frågorna
   const res = await fetch(`${API_URL}/questions/${set}/${topic}`);
   if (!res.ok) throw new Error("Kunde inte hämta frågor");
-
   const questions = await res.json();
-  return json({ set, topic, questions, token, userId });
+
+  // 🔁 Hämta senaste attempt
+  const attemptRes = await fetch(
+    `${API_URL}/progress/attempt?userId=${userId}&set=${set}&topic=${topic}`
+  );
+  if (!attemptRes.ok) throw new Error("Kunde inte hämta attempt-nummer");
+  const { latestAttempt } = await attemptRes.json();
+  const nextAttempt = latestAttempt + 1;
+
+  return json({ set, topic, questions, token, userId, attemptNumber: nextAttempt });
 }
 
 export default function QuizPage() {
-  const { set, topic, questions, token, userId } = useLoaderData<typeof loader>();
+  const { set, topic, questions, token, userId, attemptNumber } =
+    useLoaderData<typeof loader>();
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
   const [showExplanation, setShowExplanation] = useState(false);
@@ -40,7 +49,9 @@ export default function QuizPage() {
   if (!question) {
     return (
       <div className="max-w-xl mx-auto space-y-6">
-        <h1 className="text-2xl font-bold capitalize">{topic} ({set})</h1>
+        <h1 className="text-2xl font-bold capitalize">
+          {topic} ({set})
+        </h1>
         <div className="border rounded-lg p-4 bg-card shadow-sm">
           <p className="text-red-500 mt-4">Inga frågor hittades för detta ämne.</p>
           <Button className="mt-4" asChild>
@@ -57,16 +68,12 @@ export default function QuizPage() {
     setSelected(idx);
 
     const selectedAnswerId = question.answers[idx].id;
-    const answered_correctly = question.answers[idx].is_correct;
 
-    // 🧠 Här skickar vi progress till API
-    console.log("Skickar progress-data till backend:", {
+    console.log("Skickar progress:", {
       userId,
       questionId: question.id,
       selectedAnswerId,
-      questionSetId: question.question_set_id,
-      topicId: question.topic_id,
-      attemptNumber: 1,
+      attemptNumber,
     });
 
     try {
@@ -80,9 +87,7 @@ export default function QuizPage() {
           userId,
           questionId: question.id,
           selectedAnswerId,
-          questionSetId: question.question_set_id,
-          topicId: question.topic_id,
-          attemptNumber: 1, // kan göras dynamisk senare
+          attemptNumber,
         }),
       });
     } catch (error) {
@@ -92,9 +97,13 @@ export default function QuizPage() {
 
   return (
     <div className="max-w-xl mx-auto space-y-6">
-      <h1 className="text-2xl font-bold capitalize">{topic} ({set})</h1>
+      <h1 className="text-2xl font-bold capitalize">
+        {topic} ({set})
+      </h1>
       <div className="border rounded-lg p-4 bg-card shadow-sm">
-        <p className="font-medium">Fråga {currentIndex + 1} av {questions.length}</p>
+        <p className="font-medium">
+          Fråga {currentIndex + 1} av {questions.length}
+        </p>
 
         {question.passage && (
           <div className="mb-4 p-4 rounded bg-muted text-sm text-muted-foreground shadow-inner animate-fade-in">
@@ -128,7 +137,10 @@ export default function QuizPage() {
             <p className="text-sm font-medium">
               {isCorrect ? "✅ Rätt svar!" : "❌ Fel svar"}
             </p>
-            <Button className="mt-2" onClick={() => setShowExplanation(!showExplanation)}>
+            <Button
+              className="mt-2"
+              onClick={() => setShowExplanation(!showExplanation)}
+            >
               {showExplanation ? "Dölj förklaring" : "Visa förklaring"}
             </Button>
             {showExplanation && (
