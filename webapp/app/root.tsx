@@ -8,6 +8,7 @@ import {
 } from "@remix-run/react";
 import type { LinksFunction } from "@remix-run/node";
 import "./tailwind.css";
+
 import NavbarPublic from "~/components/layout/navbarPublic";
 import NavbarDashboard from "~/components/layout/navbarDashboard";
 
@@ -27,6 +28,11 @@ export const links: LinksFunction = () => [
 export function Layout({ children }: { children: React.ReactNode }) {
   const location = useLocation();
 
+  /** ⏩ Dashboard‑vägar som ska ha container + padding */
+  const isDashboard = ["/dashboard", "/categories", "/questions"].some((path) =>
+    location.pathname.startsWith(path)
+  );
+
   return (
     <html lang="sv" className="h-full">
       <head>
@@ -35,24 +41,30 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Meta />
         <Links />
       </head>
-      <body className="min-h-screen bg-background text-foreground flex flex-col">
-        {/* 🔥 Visa rätt navbar beroende på route */}
-        {["/dashboard", "/categories", "/questions"].some(path => location.pathname.startsWith(path)) ? (
-          <NavbarDashboard />
-        ) : (
-          <NavbarPublic />
-        )}
 
+      {/* 🟢 bg-white för att matcha nav‑baren och marknadssektionerna */}
+      <body className="min-h-screen bg-white text-foreground flex flex-col antialiased">
+        {/* 🔄 Välj navbar beroende på route */}
+        {isDashboard ? <NavbarDashboard /> : <NavbarPublic />}
 
-        {/* 🌍 Huvudcontent */}
-        <main className="flex-grow container mx-auto p-6">{children}</main>
+        {/* 🌍 Main‑innehåll */}
+        <main
+          className={
+            isDashboard
+              ? "flex-grow container mx-auto p-6"
+              : "flex-grow" /* marketing‑sidor (full bredd) */
+          }
+        >
+          {children}
+        </main>
 
-        {/* 📌 FOOTER */}
+        {/* 📌 FOOTER */}
         <footer className="p-4 text-center text-sm text-muted-foreground">
-          &copy; {new Date().getFullYear()} HP-Mentorn. Alla rättigheter reserverade.
+          &copy; {new Date().getFullYear()} HP‑Mentorn. Alla rättigheter
+          reserverade.
         </footer>
 
-        {/* Remix-scripts */}
+        {/* Remix scripts */}
         <ScrollRestoration />
         <Scripts />
       </body>
