@@ -1,82 +1,81 @@
-import { ActionFunctionArgs, json, redirect } from "@remix-run/node";
+import {
+  json,
+  redirect,
+  type ActionFunctionArgs,
+} from "@remix-run/node";
 import { Form, useActionData, useNavigation } from "@remix-run/react";
-import { Input } from "~/components/ui/input";
-import { Button } from "~/components/ui/button";
 import { useEffect, useState } from "react";
 import { Moon, Sun } from "lucide-react";
-import { tokenCookie } from "~/sessions";
+import { Input } from "~/components/ui/input";
+import { Button } from "~/components/ui/button";
+import { commitToken } from "~/sessions";          // ⬅️ använd helpern
 import { API_URL } from "~/env.server";
 
 const LOGIN_URL = `${API_URL}/auth/login`;
 
-type ActionData = {
-  error?: string;
-};
+type ActionData = { error?: string };
 
-// ✅ Server-side login handler
+// ─────────────────────────────────────────────────────
+//  SERVER: action
+// ─────────────────────────────────────────────────────
 export async function action({ request }: ActionFunctionArgs) {
   const formData = await request.formData();
   const email = formData.get("email");
   const password = formData.get("password");
 
   try {
-    const response = await fetch(LOGIN_URL, {
+    const res = await fetch(LOGIN_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ email, password }),
     });
 
-    if (!response.ok) {
-      const errorData = await response.json();
+    if (!res.ok) {
+      const { message } = await res.json();
       return json<ActionData>(
-        { error: errorData?.message ?? "Inloggningen misslyckades." },
-        { status: response.status }
+        { error: message ?? "Inloggningen misslyckades." },
+        { status: res.status },
       );
     }
 
-    const { token } = await response.json();
+    const { token } = await res.json();
 
-    // ✅ Sätt JWT-token som cookie
     return redirect("/dashboard", {
       headers: {
-        "Set-Cookie": await tokenCookie.serialize(token),
+        "Set-Cookie": await commitToken(token),  // ❗️ vänta här också
       },
     });
-  } catch (error) {
+  } catch {
     return json<ActionData>(
       { error: "Något gick fel. Försök igen!" },
-      { status: 500 }
+      { status: 500 },
     );
   }
 }
 
-// ✅ Login page component
+// ─────────────────────────────────────────────────────
+//  CLIENT: React-komponenten
+// ─────────────────────────────────────────────────────
 export default function LoginPage() {
   const actionData = useActionData<ActionData>();
   const navigation = useNavigation();
-  const isSubmitting = navigation.state === "submitting";
-
-  const [darkMode, setDarkMode] = useState(() => {
-    return (
-      typeof window !== "undefined" &&
-      window.localStorage.getItem("theme") === "dark"
-    );
-  });
+  const [darkMode, setDarkMode] = useState(() =>
+    typeof window !== "undefined" &&
+    window.localStorage.getItem("theme") === "dark",
+  );
 
   useEffect(() => {
-    if (darkMode) {
-      document.documentElement.classList.add("dark");
-      window.localStorage.setItem("theme", "dark");
-    } else {
-      document.documentElement.classList.remove("dark");
-      window.localStorage.setItem("theme", "light");
-    }
+    document.documentElement.classList.toggle("dark", darkMode);
+    window.localStorage.setItem("theme", darkMode ? "dark" : "light");
   }, [darkMode]);
+
+  const isSubmitting = navigation.state === "submitting";
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-background text-foreground">
       <div className="w-full max-w-md space-y-6 p-6 border rounded-xl shadow-sm bg-card relative">
-        {/* 🌗 Dark Mode Toggle */}
+
+        {/* Dark-mode-knapp */}
         <button
           onClick={() => setDarkMode(!darkMode)}
           className="absolute top-4 right-4 p-2 rounded-lg bg-secondary text-secondary-foreground"
@@ -92,29 +91,23 @@ export default function LoginPage() {
 
         <Form method="post" className="space-y-4">
           <div>
-            <label htmlFor="email" className="block text-sm mb-1">
-              E-post
-            </label>
-            <Input type="email" name="email" id="email" required />
+            <label htmlFor="email" className="block text-sm mb-1">E-post</label>
+            <Input id="email" type="email" name="email" required />
           </div>
 
           <div>
-            <label htmlFor="password" className="block text-sm mb-1">
-              Lösenord
-            </label>
-            <Input type="password" name="password" id="password" required />
+            <label htmlFor="password" className="block text-sm mb-1">Lösenord</label>
+            <Input id="password" type="password" name="password" required />
           </div>
 
           <Button type="submit" className="w-full" disabled={isSubmitting}>
-            {isSubmitting ? "Loggar in..." : "Logga in"}
+            {isSubmitting ? "Loggar in…" : "Logga in"}
           </Button>
         </Form>
 
         <p className="text-center text-sm text-muted-foreground">
           Har du inget konto?{" "}
-          <a href="/auth/register" className="text-primary underline">
-            Skapa ett här
-          </a>
+          <a href="/auth/register" className="text-primary underline">Skapa ett här</a>
         </p>
       </div>
     </div>
