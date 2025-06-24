@@ -20,17 +20,18 @@ export const users = pgTable("users", {
 
 export const questions = pgTable("questions", {
   id: uuid("id").primaryKey().defaultRandom(),
-  passage: text("passage"),
   content: text("content").notNull(),
   explanation: text("explanation"),
   difficulty: integer("difficulty"),
   type: text("type").notNull(),
+  passage_id: uuid("passage_id").references(() => passages.id, { onDelete: "set null" }),
   createdAt: timestamp("created_at").defaultNow().notNull(),
   updatedAt: timestamp("updated_at").defaultNow().notNull(),
 });
 
+
 export const answers = pgTable("answers", {
-  id: uuid("id").primaryKey().defaultRandom(), // ✅ ändrat till UUID
+  id: uuid("id").primaryKey().defaultRandom(), 
   question_id: uuid("question_id").notNull().references(() => questions.id, { onDelete: "cascade" }),
   content: text("content").notNull(),
   is_correct: boolean("is_correct").notNull(),
@@ -76,6 +77,14 @@ export const userProgress = pgTable("user_progress", {
   created_at: timestamp("created_at").defaultNow().notNull(),
 });
 
+export const passages = pgTable("passages", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  title: varchar("title", { length: 255 }).notNull(),
+  content: text("content"),
+  imageUrl: text("image_url"),
+});
+
+
 export default {
   users,
   questions,
@@ -85,4 +94,5 @@ export default {
   topics,
   questionTopics,
   userProgress,
+  passages,
 };
