@@ -19,3 +19,4 @@ docker-compose.override.yml
 # Ignore build directories (for example, if you're compiling TypeScript)
 dist/
 build/
+.DS_Store
