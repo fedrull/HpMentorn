@@ -1,0 +1,267 @@
+{
+  "passages": [
+    {
+      "id": "auto",
+      "title": "Angkor collapse",
+      "content": "Throughout history, cities have risen and fallen, often as a result of environmental factors. One of the most well-documented examples is the decline of the ancient city of Angkor in present-day Cambodia. Once the heart of the Khmer Empire, Angkor was a flourishing metropolis in the 12th century, supported by an advanced water management system. However, by the 15th century, the city had largely been abandoned.\n\nRecent studies suggest that a combination of prolonged droughts and intense monsoons destabilized the hydraulic infrastructure that sustained the city. The intricate network of canals and reservoirs, designed for relatively stable weather, could not cope with such extreme variability. Additionally, political unrest and external invasions may have compounded the crisis, accelerating Angkor's decline.\n\nThis case exemplifies how environmental challenges can undermine even the most sophisticated societies, especially when compounded by social and political pressures. Understanding such historical patterns helps modern urban planners anticipate risks posed by climate change and resource mismanagement.",
+      "image_url": null
+    },
+    {
+      "id": "auto",
+      "title": "Tidal power",
+      "content": "Although solar and wind energy receive most of the headlines, engineers are increasingly revisiting tidal power as a reliable contributor to future electricity grids. Because tides are governed by predictable lunar cycles, the output of tidal turbines can be forecast decades in advance—an advantage over the variability of wind and sunlight. Recent prototypes placed in Scotland’s Pentland Firth indicate that modern composite blades and improved gearbox designs have doubled energy capture compared with early-2000s models, while maintenance intervals have been extended from six months to nearly two years. Critics note that installation costs remain high, owing to corrosive seawater and complex seabed anchoring, yet proponents argue that learning curves and economies of scale will lower prices much as they did for offshore wind. If these projections hold, coastal nations may find in tides a dependable, low-carbon complement to intermittent renewables.",
+      "image_url": null
+    },
+    {
+      "id": "auto",
+      "title": "Green roofs",
+      "content": "Green roofs—vegetated layers installed on building tops—are gaining attention as a strategy for mitigating the urban heat-island effect, the phenomenon in which dense city centers remain several degrees warmer than surrounding rural areas. By replacing dark, impermeable surfaces with soil and plants, green roofs increase albedo, absorb solar radiation for photosynthesis, and facilitate evaporative cooling. A 2024 meta-analysis of 93 European case studies found that buildings retrofitted with extensive green roofs reduced summertime roof-surface temperatures by an average of 28 °C and lowered indoor cooling demand by up to 15 %. Beyond thermal benefits, the vegetation captures fine particulate matter and slows storm-water runoff, easing pressure on aging drainage infrastructure. Critics argue that upfront installation costs remain high and that poorly maintained systems can become biodiversity traps dominated by hardy, non-native species. Nevertheless, several Scandinavian municipalities now offer tax incentives or expedited permitting to encourage adoption, framing green roofs as a multipurpose climate-adaptation tool rather than a mere architectural novelty.",
+      "image_url": null
+    }
+  ],
+  "questions": [
+    {
+      "passage_id": "auto",
+      "content": "What is the main idea of the passage?",
+      "explanation": "Assesses whether the reader grasps that both environmental and political pressures contributed to Angkor’s collapse and serve as a cautionary tale.",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "topic": "reading_comprehension",
+      "question_set": "ELF",
+      "answers": [
+        {
+          "content": "A The Khmer Empire was primarily a military power.",
+          "is_correct": false
+        },
+        {
+          "content": "B Ancient cities rarely faced environmental challenges.",
+          "is_correct": false
+        },
+        {
+          "content": "C Environmental and political factors contributed to the fall of Angkor.",
+          "is_correct": true
+        },
+        {
+          "content": "D Modern cities are not at risk of similar collapses.",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "What does the passage suggest was a key reason the water system failed?",
+      "explanation": "Tests ability to locate the detail that extreme, fluctuating weather—droughts followed by heavy monsoons—overwhelmed the canals and reservoirs.",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "topic": "reading_comprehension",
+      "question_set": "ELF",
+      "answers": [
+        {
+          "content": "A The system was poorly constructed from the beginning.",
+          "is_correct": false
+        },
+        {
+          "content": "B It was damaged during a military conflict.",
+          "is_correct": false
+        },
+        {
+          "content": "C It could not handle the changing weather patterns.",
+          "is_correct": true
+        },
+        {
+          "content": "D The inhabitants abandoned maintenance efforts early on.",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "Which of the following can be inferred from the passage?",
+      "explanation": "Requires reasoning that if Angkor’s sophisticated network failed under volatile climate conditions, stable weather is crucial for complex infrastructure elsewhere.",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "topic": "reading_comprehension",
+      "question_set": "ELF",
+      "answers": [
+        {
+          "content": "A Stable weather patterns are essential for complex infrastructure.",
+          "is_correct": true
+        },
+        {
+          "content": "B Angkor’s population chose to leave voluntarily for better land.",
+          "is_correct": false
+        },
+        {
+          "content": "C Political unrest was the only cause of Angkor’s fall.",
+          "is_correct": false
+        },
+        {
+          "content": "D The water system at Angkor was not technologically advanced.",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "Why does the author mention modern urban planners?",
+      "explanation": "Checks the reader’s understanding that the historical example is invoked to highlight the relevance of past failures for contemporary planning against climate risk.",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "topic": "reading_comprehension",
+      "question_set": "ELF",
+      "answers": [
+        {
+          "content": "A To show how much more advanced modern cities are.",
+          "is_correct": false
+        },
+        {
+          "content": "B To suggest they study ancient failures for insight.",
+          "is_correct": true
+        },
+        {
+          "content": "C To criticize their current methods.",
+          "is_correct": false
+        },
+        {
+          "content": "D To compare them directly to Khmer rulers.",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "What is the primary focus of the passage?",
+      "explanation": "Checks whether the reader identifies the central discussion of tidal power’s emerging role and advantages.",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "topic": "reading_comprehension",
+      "question_set": "ELF",
+      "answers": [
+        {
+          "content": "A Comparing all forms of renewable energy.",
+          "is_correct": false
+        },
+        {
+          "content": "B Highlighting recent advancements and prospects in tidal power.",
+          "is_correct": true
+        },
+        {
+          "content": "C Detailing the history of lunar studies.",
+          "is_correct": false
+        },
+        {
+          "content": "D Explaining why solar power will dominate future grids.",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "According to the passage, what technological improvement has contributed to doubling energy capture in recent tidal prototypes?",
+      "explanation": "Requires locating the specific detail about modern composite blades and better gearboxes.",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "topic": "reading_comprehension",
+      "question_set": "ELF",
+      "answers": [
+        {
+          "content": "A Increased turbine height above sea level.",
+          "is_correct": false
+        },
+        {
+          "content": "B Use of composite blades and improved gearbox designs.",
+          "is_correct": true
+        },
+        {
+          "content": "C Replacement of anchors with floating moorings.",
+          "is_correct": false
+        },
+        {
+          "content": "D Addition of solar panels on turbine hubs.",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "What can be logically inferred about the future cost of tidal power if economies of scale materialize as suggested?",
+      "explanation": "Tests reasoning: readers infer that costs are expected to decrease similarly to offshore wind.",
+      "difficulty": 3,
+      "type": "multiple_choice",
+      "topic": "reading_comprehension",
+      "question_set": "ELF",
+      "answers": [
+        {
+          "content": "A Tidal power will remain more expensive than fossil fuels.",
+          "is_correct": false
+        },
+        {
+          "content": "B The price of tidal energy is projected to fall over time.",
+          "is_correct": true
+        },
+        {
+          "content": "C Installation costs will increase due to harsher marine environments.",
+          "is_correct": false
+        },
+        {
+          "content": "D Economies of scale have minimal effect on renewable technologies.",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "What is the main idea of the passage?",
+      "explanation": "Checks whether the reader recognizes that the text focuses on green roofs as a multifaceted strategy to combat urban heat and other environmental challenges.",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "topic": "reading_comprehension",
+      "question_set": "ELF",
+      "answers": [
+        {
+          "content": "A Green roofs are primarily decorative features for modern architecture.",
+          "is_correct": false
+        },
+        {
+          "content": "B Green roofs can alleviate urban heat while providing additional environmental benefits.",
+          "is_correct": true
+        },
+        {
+          "content": "C Urban heat islands cannot be mitigated without large-scale tree planting.",
+          "is_correct": false
+        },
+        {
+          "content": "D Scandinavian cities have eliminated installation costs for green roofs.",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "Which detail in the passage supports the claim that green roofs reduce building energy consumption?",
+      "explanation": "Tests the ability to locate specific evidence: the meta-analysis reporting a 15 % drop in indoor cooling demand.",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "topic": "reading_comprehension",
+      "question_set": "ELF",
+      "answers": [
+        {
+          "content": "A Green roofs capture fine particulate matter from the air.",
+          "is_correct": false
+        },
+        {
+          "content": "B A meta-analysis found indoor cooling demand fell by up to 15 %.",
+          "is_correct": true
+        },
+        {
+          "content": "C Municipalities offer tax incentives for installation.",
+          "is_correct": false
+        },
+        {
+          "content": "D Critics warn of biodiversity traps.",
+          "is_correct": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "passages": [
+    {
+      "id": "auto",
+      "title": "Klostertext",
+      "content": "Under medeltiden var klostren inte bara religiösa institutioner utan också viktiga samhällscentrum. Här bedrevs utbildning, medicinsk vård och jordbruk, ofta i mycket större skala än vad som var vanligt utanför klostermurarna. Munkar och nunnor förvaltade bibliotek, odlade medicinalväxter och spred ny teknik och kunskap. I en tid då läskunnighet var låg fungerade klostren som bevarare av kultur och lärdom, genom att kopiera manuskript och upprätthålla skolor. Många kloster utvecklades till ekonomiskt starka enheter, med omfattande jordägor och specialiserad produktion. Deras kontakt med andra kloster, även i andra länder, bidrog till kunskapsutbyte och ett mer enhetligt tänkande inom den västerländska kyrkan. Klosterväsendet kunde dock också kritiseras för maktmissbruk, särskilt under senmedeltiden, då vissa institutioner anklagades för lyxliv och korruption. Reformationen på 1500-talet innebar ett kraftigt bakslag för många kloster, särskilt i norra Europa där de konfiskerades av staten eller stängdes. Trots detta är det tydligt att klostren spelade en avgörande roll för den medeltida samhällsutvecklingen – både som religiösa och sekulära aktörer.",
+      "image_url": null
+    },
+    {
+      "id": "auto",
+      "title": "Tyst revolution",
+      "content": "Under 1900-talet genomgick Sverige en djupgående förändring från jordbrukssamhälle till modern industrination. En aspekt av denna omvandling som ofta hamnar i skymundan är förändringen av vardagslivet, särskilt hur hushållsarbete och könsroller utvecklades under denna period. I början av seklet var hushållsarbetet tungt, manuellt och nästan uteslutande kvinnans ansvar. Att tvätta kläder kunde ta en hel dag, och maten lagades från grunden – ofta över öppen eld eller vedspis. I takt med att elektricitet, rinnande vatten och senare även hushållsmaskiner som dammsugare och tvättmaskiner introducerades, förändrades dessa villkor dramatiskt.\n\nMen tekniken var bara en del av omvandlingen. Lika viktig var den kulturella och politiska diskussionen om kvinnans roll i samhället. Under 1960- och 70-talet blev kvinnans rätt till arbete utanför hemmet en central fråga. Den svenska välfärdsstaten tog form, med utbyggd barnomsorg och föräldraförsäkring, vilket underlättade för kvinnor att kombinera familj och yrkesliv. Denna utveckling förde också med sig en mer jämställd syn på hushållsarbete, även om verkligheten ofta släpade efter idealen.\n\nIntressant nog är det inte självklart att ny teknik alltid leder till mindre arbete. Studier visar att när nya apparater införs i hemmet, tenderar människor att höja sina standarder – till exempel städa oftare eller laga mer varierad mat. Hushållsarbetet förändrades alltså inte bara kvantitativt utan också kvalitativt. Det blev kanske mindre fysiskt ansträngande men samtidigt mer tidskrävande på andra sätt. Denna dubbelhet – att teknik både frigör tid och skapar nya förväntningar – belyser det komplexa samspelet mellan materiella villkor och sociala normer.",
+      "image_url": null
+    },
+    {
+      "id": "auto",
+      "title": "Smart och rättvis",
+      "content": "När man diskuterar framtidens städer, är det ofta teknologiska innovationer som hamnar i fokus: självkörande bilar, smarta byggnader och artificiell intelligens som styr trafikflöden. Men bakom dessa visioner döljer sig en mer grundläggande fråga: hur ska städer organiseras för att vara både hållbara och inkluderande? I takt med att fler människor flyttar till urbana områden – enligt FN kommer närmare 70 procent av världens befolkning att bo i städer år 2050 – ställs vi inför nya utmaningar och möjligheter.\n\nEn central aspekt är mobilitet. Det handlar inte bara om hur människor rör sig från punkt A till punkt B, utan om hur tillgång till transport påverkar jämlikhet, miljö och livskvalitet. I många moderna storstäder är bilen fortfarande norm, vilket bidrar till både utsläpp och social segregation. De som inte har råd med bil eller bor långt från centrum får ofta sämre tillgång till arbete, utbildning och kultur. Mot den bakgrunden lyfts cykling, gång och kollektivtrafik som nyckelstrategier i den hållbara stadsplaneringen.\n\nEn annan fråga rör bostäder. I takt med urbaniseringen ökar trycket på bostadsmarknaden, vilket driver upp priserna och försvårar för låginkomsttagare att bo centralt. Samtidigt ser vi en växande trend där städer försöker skapa blandade bostadsområden – med både hyres- och bostadsrätter – för att främja social integration. Hur framgångsrika dessa initiativ är beror dock inte bara på arkitektur eller planering, utan också på politisk vilja och ekonomiska incitament.\n\nTill sist måste man betrakta staden som mer än ett fysiskt rum. Den är också en plats för gemenskap, identitet och delaktighet. I takt med att tekniken gör det lättare att mäta och styra städernas funktioner, riskerar vi att glömma den mänskliga dimensionen. Framtidens stad måste inte bara vara smart – den måste också vara rättvis, tillgänglig och kännas som hemma för alla som lever där.",
+      "image_url": null
+    }
+  ],
+  "questions": [
+    {
+      "content": "Vilken utveckling framstår som mest avgörande för klostrens ökade samhällspåverkan enligt texten?",
+      "difficulty": 3,
+      "type": "multiple_choice",
+      "topic": "läsförståelse",
+      "answers": [
+        {
+          "content": "Munkarnas och nunnornas höga läskunnighet jämfört med resten av befolkningen.",
+          "is_correct": false
+        },
+        {
+          "content": "Klostrens förmåga att samordna religiös och ekonomisk verksamhet över nationsgränser.",
+          "is_correct": true
+        },
+        {
+          "content": "Att klostren inte längre enbart fungerade som avskilda andliga reträtter.",
+          "is_correct": false
+        },
+        {
+          "content": "Statens ökade samarbete med klostren i takt med att reformationen närmade sig.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Texten lyfter fram hur klostren kombinerade religiös, ekonomisk och internationell funktion vilket stärkte deras roll i samhället.",
+      "passage_id": "auto",
+      "question_set": "LÄS"
+    },
+    {
+      "content": "Vilken underliggande kritik mot klosterväsendet antyds i texten?",
+      "difficulty": 3,
+      "type": "multiple_choice",
+      "topic": "läsförståelse",
+      "answers": [
+        {
+          "content": "Att klostren underminerade kungamaktens inflytande över samhället.",
+          "is_correct": false
+        },
+        {
+          "content": "Att klostren ofta försökte påverka folkets tro med våld eller tvång.",
+          "is_correct": false
+        },
+        {
+          "content": "Att vissa kloster övergick från bildningscenter till maktcentra med tveksam etik.",
+          "is_correct": true
+        },
+        {
+          "content": "Att klostren vägrade anpassa sig till nya teknologiska och samhälleliga behov.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Texten nämner kritik mot lyxliv och korruption – en etisk förskjutning hos vissa kloster.",
+      "passage_id": "auto",
+      "question_set": "LÄS"
+    },
+    {
+      "content": "Vilken funktion hos klostren illustrerar bäst deras dubbla roll som både religiösa och sekulära aktörer?",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "topic": "läsförståelse",
+      "answers": [
+        {
+          "content": "Att de odlade medicinalväxter.",
+          "is_correct": false
+        },
+        {
+          "content": "Att de kopierade manuskript.",
+          "is_correct": false
+        },
+        {
+          "content": "Att de bedrev utbildning och kontrollerade jordägor.",
+          "is_correct": true
+        },
+        {
+          "content": "Att de höll kontakt med andra kloster i Europa.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Utbildning och jordbruk visar tydligt klostrens samtidiga andliga och världsliga roll.",
+      "passage_id": "auto",
+      "question_set": "LÄS"
+    },
+    {
+      "content": "Vad antyder texten om sambandet mellan teknisk utveckling och mängden hushållsarbete?",
+      "difficulty": 3,
+      "type": "multiple_choice",
+      "topic": "läsförståelse",
+      "answers": [
+        {
+          "content": "Teknisk utveckling har entydigt minskat arbetsbördan i hemmet.",
+          "is_correct": false
+        },
+        {
+          "content": "Ny teknik kan leda till högre standarder och därmed mer arbete.",
+          "is_correct": true
+        },
+        {
+          "content": "Hushållsarbete har blivit obsolet i moderna hem.",
+          "is_correct": false
+        },
+        {
+          "content": "Teknik påverkar endast det fysiska, inte det sociala arbetet.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Frågan kräver att man kopplar ihop två resonemang – teknisk utveckling och förändrade förväntningar – vilket gör den inferenskrävande.",
+      "passage_id": "auto",
+      "question_set": "LÄS"
+    },
+    {
+      "content": "Vilken slutsats kan man dra om könsrollernas utveckling under 1900-talet enligt texten?",
+      "difficulty": 3,
+      "type": "multiple_choice",
+      "topic": "läsförståelse",
+      "answers": [
+        {
+          "content": "Kvinnor avstod frivilligt från hushållsarbete efter 1970.",
+          "is_correct": false
+        },
+        {
+          "content": "Män tog snabbt över hushållsansvaret när tekniken förbättrades.",
+          "is_correct": false
+        },
+        {
+          "content": "Jämställdheten ökade genom både politiska reformer och nya attityder.",
+          "is_correct": true
+        },
+        {
+          "content": "Könsrollerna förblev i stort sett oförändrade under seklet.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Eleven måste dra slutsatsen att flera faktorer – teknik, politik och normer – samverkade till förändringen.",
+      "passage_id": "auto",
+      "question_set": "LÄS"
+    },
+    {
+      "content": "Vad är textens huvudbudskap om framtidens städer?",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "topic": "läsförståelse",
+      "answers": [
+        {
+          "content": "Att tekniska lösningar kommer lösa alla urbana problem.",
+          "is_correct": false
+        },
+        {
+          "content": "Att framtidens stad måste balansera teknik med sociala behov.",
+          "is_correct": true
+        },
+        {
+          "content": "Att bilen bör förbjudas i framtidens städer.",
+          "is_correct": false
+        },
+        {
+          "content": "Att urbaniseringen måste stoppas för att rädda miljön.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Frågan testar förståelse för helheten och kräver viss tolkning av resonemangen i textens avslutning.",
+      "passage_id": "auto",
+      "question_set": "LÄS"
+    },
+    {
+      "content": "Vilken av följande konsekvenser av bilberoende nämns i texten?",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "topic": "läsförståelse",
+      "answers": [
+        {
+          "content": "Ökad förmögenhetskoncentration i innerstäder.",
+          "is_correct": false
+        },
+        {
+          "content": "Minskad kollektivtrafikens lönsamhet.",
+          "is_correct": false
+        },
+        {
+          "content": "Ökade utsläpp och social segregation.",
+          "is_correct": true
+        },
+        {
+          "content": "Fler trafikolyckor bland unga vuxna.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Svaret återfinns direkt i texten, vilket gör frågan relativt enkel.",
+      "passage_id": "auto",
+      "question_set": "LÄS"
+    },
+    {
+      "content": "Vilket syfte har de blandade bostadsområdena enligt texten?",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "topic": "läsförståelse",
+      "answers": [
+        {
+          "content": "Att höja fastighetsvärdena i innerstaden.",
+          "is_correct": false
+        },
+        {
+          "content": "Att öka konkurrensen på bostadsmarknaden.",
+          "is_correct": false
+        },
+        {
+          "content": "Att främja social integration.",
+          "is_correct": true
+        },
+        {
+          "content": "Att minska statens bostadsutgifter.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Frågan kräver att man förstår underliggande motiv bakom stadsplanering.",
+      "passage_id": "auto",
+      "question_set": "LÄS"
+    },
+    {
+      "content": "Vad antyds om teknikens roll i stadsutvecklingen?",
+      "difficulty": 3,
+      "type": "multiple_choice",
+      "topic": "läsförståelse",
+      "answers": [
+        {
+          "content": "Den riskerar att överskugga mänskliga och sociala behov.",
+          "is_correct": true
+        },
+        {
+          "content": "Den ersätter i allt större grad politiska beslut.",
+          "is_correct": false
+        },
+        {
+          "content": "Den gör att arkitekter tappar inflytande över staden.",
+          "is_correct": false
+        },
+        {
+          "content": "Den försvårar inkludering av låginkomsttagare.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Frågan kräver att man tolkar en antydan i slutet av texten, vilket gör den mer avancerad.",
+      "passage_id": "auto",
+      "question_set": "LÄS"
+    }
+  ]
+}

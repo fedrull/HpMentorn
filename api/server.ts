@@ -15,6 +15,7 @@ import questionsBySetAndTopicRoutes from "./routes/questionsBySetAndTopic.routes
 import questionSetRoutes from "./routes/questionSets.routes";
 import questionSetTopicsRoutes from "./routes/questionSetTopics.routes";
 import progressRoutes from "./routes/progress.routes";
+import passageRoutes from "./routes/passages.routes";
 
 dotenv.config();
 
@@ -45,6 +46,8 @@ app.use("/user", userRoutes);
 // 🔹 Questions
 app.use("/questions", questionRoutes);
 app.use("/questions", questionsBySetAndTopicRoutes); // ✅ FIXAD namn
+app.use("/passages", passageRoutes); //passages 
+
 
 // 🔹 Question Sets
 app.use("/question-sets", questionSetTopicsRoutes); // Lägg Topics först

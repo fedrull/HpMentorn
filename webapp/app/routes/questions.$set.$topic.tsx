@@ -1,4 +1,5 @@
 // app/routes/questions.$set.$topic.tsx
+
 import { LoaderFunctionArgs, json, redirect } from "@remix-run/node";
 import { useLoaderData } from "@remix-run/react";
 import { getSession } from "~/sessions";
@@ -21,12 +22,12 @@ export async function loader({ request, params }: LoaderFunctionArgs) {
   const userId = decoded.id;
   const { set, topic } = params;
 
-  // 🔁 Hämta frågorna
+  // Fetch questions
   const res = await fetch(`${API_URL}/questions/${set}/${topic}`);
   if (!res.ok) throw new Error("Kunde inte hämta frågor");
   const questions = await res.json();
 
-  // 🔁 Hämta senaste attempt
+  // Fetch latest attempt
   const attemptRes = await fetch(
     `${API_URL}/progress/attempt?userId=${userId}&set=${set}&topic=${topic}`
   );
@@ -107,7 +108,15 @@ export default function QuizPage() {
 
         {question.passage && (
           <div className="mb-4 p-4 rounded bg-muted text-sm text-muted-foreground shadow-inner animate-fade-in">
-            <p>{question.passage}</p>
+            <h3 className="font-semibold">{question.passage.title}</h3>
+            {question.passage.imageUrl && (
+              <img
+                src={question.passage.imageUrl}
+                alt={question.passage.title}
+                className="rounded my-2"
+              />
+            )}
+            <p className="text-sm">{question.passage.content}</p>
           </div>
         )}
 

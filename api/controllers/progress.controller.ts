@@ -1,6 +1,6 @@
 import { Request, Response } from "express";
 import { db } from "@db/db.server";
-import schema from "@db/schema";
+import * as schema from "@db/schema";
 import { eq, and, sql } from "drizzle-orm";
 import { randomUUID } from "crypto";
 
