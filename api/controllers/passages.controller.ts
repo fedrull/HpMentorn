@@ -10,9 +10,15 @@ export const getPassageWithQuestions = async (req: Request, res: Response) => {
   const { id } = req.params;
 
   try {
-    // 1️⃣ Hämta passage
+    // 1️⃣ Hämta passage med imagePrompt och imageUrl
     const [passage] = await db
-      .select()
+      .select({
+        id: passages.id,
+        title: passages.title,
+        content: passages.content,
+        imageUrl: passages.imageUrl,         // ✅ inkludera bild-url
+        imagePrompt: passages.imagePrompt,   // ✅ inkludera diagram-konfiguration
+      })
       .from(passages)
       .where(eq(passages.id, id));
 

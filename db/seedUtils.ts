@@ -17,6 +17,8 @@ type SeedData = {
     title: string;
     content: string;
     image_url: string | null;
+    image_prompt?: Record<string, any> | null;
+
   }[];
   questions: {
     passage_id: string | null;
@@ -46,6 +48,7 @@ export async function insertData(data: SeedData) {
       title: p.title,
       content: p.content,
       imageUrl: p.image_url,
+      imagePrompt: p.image_prompt,
     });
   }
 

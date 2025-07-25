@@ -1,11 +1,10 @@
-// app/routes/questions.$set.$topic.tsx
-
 import { LoaderFunctionArgs, json, redirect } from "@remix-run/node";
 import { useLoaderData } from "@remix-run/react";
 import { getSession } from "~/sessions";
 import jwt from "jsonwebtoken";
 import { useState } from "react";
 import { Button } from "~/components/ui/button";
+import ChartRenderer from "~/components/ui/ChartRenderer";
 
 const { verify } = jwt;
 
@@ -41,11 +40,17 @@ export async function loader({ request, params }: LoaderFunctionArgs) {
 export default function QuizPage() {
   const { set, topic, questions, token, userId, attemptNumber } =
     useLoaderData<typeof loader>();
+
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
   const [showExplanation, setShowExplanation] = useState(false);
 
   const question = questions[currentIndex];
+  const passage = question?.passage;
+
+  // 🔍 Loggar första frågan och dess passage
+  console.log("🚨 Första frågan:", questions[0]);
+  console.log("👉 Första frågans passage:", questions[0]?.passage);
 
   if (!question) {
     return (
@@ -69,13 +74,6 @@ export default function QuizPage() {
     setSelected(idx);
 
     const selectedAnswerId = question.answers[idx].id;
-
-    console.log("Skickar progress:", {
-      userId,
-      questionId: question.id,
-      selectedAnswerId,
-      attemptNumber,
-    });
 
     try {
       await fetch("http://localhost:3000/progress", {
@@ -106,17 +104,25 @@ export default function QuizPage() {
           Fråga {currentIndex + 1} av {questions.length}
         </p>
 
-        {question.passage && (
+        {passage && (
           <div className="mb-4 p-4 rounded bg-muted text-sm text-muted-foreground shadow-inner animate-fade-in">
-            <h3 className="font-semibold">{question.passage.title}</h3>
-            {question.passage.imageUrl && (
+            <h3 className="font-semibold">{passage.title}</h3>
+
+            {/* Visa interaktivt diagram — felsökning aktiv */}
+            <div className="my-4">
+              <ChartRenderer chartConfig={passage.imagePrompt?.chart_config} />
+            </div>
+
+            {/* Fallback-bild */}
+            {passage.imageUrl && (
               <img
-                src={question.passage.imageUrl}
-                alt={question.passage.title}
+                src={passage.imageUrl}
+                alt={passage.title}
                 className="rounded my-2"
               />
             )}
-            <p className="text-sm">{question.passage.content}</p>
+
+            <p className="text-sm">{passage.content}</p>
           </div>
         )}
 

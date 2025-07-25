@@ -79,6 +79,7 @@ export const getQuestionsBySetAndTopic = async (req: Request, res: Response) => 
         pTitle:      passages.title,
         pContent:    passages.content,
         pImg:        passages.imageUrl,
+        pPrompt:     passages.imagePrompt,
       })
       .from(questions)
       .leftJoin(passages, eq(questions.passage_id, passages.id))
@@ -105,6 +106,7 @@ export const getQuestionsBySetAndTopic = async (req: Request, res: Response) => 
             title:     q.pTitle,
             content:   q.pContent,
             imageUrl:  q.pImg,
+            imagePrompt: q.pPrompt,
           }
         : null,
 

@@ -1,0 +1,424 @@
+{
+  "passages": [
+    {
+      "id": "auto",
+      "title": "Passagerare per busslinje",
+      "content": "Tabellen visar antalet passagerare på tre busslinjer (Linje 1–3) under fyra vardagar.",
+      "image_prompt": {
+        "type": "chart",
+        "format": "quickchart",
+        "description": "Plain table, white background, sans-serif",
+        "chart_config": {
+          "type": "table",
+          "data": {
+            "labels": [
+              "Mån",
+              "Tis",
+              "Ons",
+              "Tor"
+            ],
+            "datasets": [
+              {
+                "label": "Linje 1",
+                "data": [
+                  120,
+                  130,
+                  110,
+                  140
+                ]
+              },
+              {
+                "label": "Linje 2",
+                "data": [
+                  95,
+                  100,
+                  105,
+                  115
+                ]
+              },
+              {
+                "label": "Linje 3",
+                "data": [
+                  80,
+                  85,
+                  90,
+                  95
+                ]
+              }
+            ]
+          },
+          "options": {}
+        }
+      },
+      "image_url": null
+    },
+    {
+      "id": "auto",
+      "title": "Cykeltrafik 2020–2024",
+      "content": "Stapeldiagrammet visar antalet cyklister som passerade en inräkningspunkt i en storstad åren 2020–2024.",
+      "image_prompt": {
+        "type": "chart",
+        "format": "quickchart",
+        "description": "Bar chart, white background, sans-serif",
+        "chart_config": {
+          "type": "bar",
+          "data": {
+            "labels": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024"
+            ],
+            "datasets": [
+              {
+                "label": "Antal cyklister",
+                "data": [
+                  12000,
+                  13500,
+                  14900,
+                  17200,
+                  19000
+                ]
+              }
+            ]
+          },
+          "options": {
+            "legend": {
+              "display": false
+            },
+            "scales": {
+              "yAxes": [
+                {
+                  "ticks": {
+                    "beginAtZero": true
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "image_url": null
+    },
+    {
+      "id": "auto",
+      "title": "Mätstationer A–D",
+      "content": "Kartan visar fyra mätstationer (A–D) i ett rektangulärt rutnät där varje ruta motsvarar 5 kilometer i verkligheten.",
+      "image_prompt": {
+        "type": "chart",
+        "format": "quickchart",
+        "description": "Scatter map with labelled points A–D, white background, sans-serif",
+        "chart_config": {
+          "type": "scatter",
+          "data": {
+            "datasets": [
+              {
+                "label": "A",
+                "data": [
+                  {
+                    "x": 2,
+                    "y": 1
+                  }
+                ]
+              },
+              {
+                "label": "B",
+                "data": [
+                  {
+                    "x": 8,
+                    "y": 1
+                  }
+                ]
+              },
+              {
+                "label": "C",
+                "data": [
+                  {
+                    "x": 6,
+                    "y": 7
+                  }
+                ]
+              },
+              {
+                "label": "D",
+                "data": [
+                  {
+                    "x": 1,
+                    "y": 8
+                  }
+                ]
+              }
+            ]
+          },
+          "options": {
+            "scales": {
+              "x": {
+                "min": 0,
+                "max": 10,
+                "title": {
+                  "display": true,
+                  "text": "x (ruta)"
+                }
+              },
+              "y": {
+                "min": 0,
+                "max": 10,
+                "title": {
+                  "display": true,
+                  "text": "y (ruta)"
+                }
+              }
+            }
+          }
+        }
+      },
+      "image_url": null
+    }
+  ],
+  "questions": [
+    {
+      "passage_id": "auto",
+      "content": "Hur många passagerare åkte med Linje 2 på onsdagen?",
+      "explanation": "Direkt avläsning av tabellen: kolumn Linje 2, rad Ons = 105.",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "topic": "tabell",
+      "question_set": "DTK",
+      "answers": [
+        {
+          "content": "105",
+          "is_correct": true
+        },
+        {
+          "content": "95",
+          "is_correct": false
+        },
+        {
+          "content": "100",
+          "is_correct": false
+        },
+        {
+          "content": "115",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "Hur många passagerare åkte med Linje 3 sammanlagt under måndagen och tisdagen?",
+      "explanation": "Summera Linje 3 för Mån (80) och Tis (85): 80 + 85 = 165.",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "topic": "tabell",
+      "question_set": "DTK",
+      "answers": [
+        {
+          "content": "155",
+          "is_correct": false
+        },
+        {
+          "content": "160",
+          "is_correct": false
+        },
+        {
+          "content": "165",
+          "is_correct": true
+        },
+        {
+          "content": "170",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "På vilken dag utgjorde passagerarna på Linje 1 den största andelen av dagens totala antal passagerare?",
+      "explanation": "Beräkna andel Linje 1/total per dag. Högst kvot: Tisdag (130 av 315 ≈ 41 %).",
+      "difficulty": 3,
+      "type": "multiple_choice",
+      "topic": "tabell",
+      "question_set": "DTK",
+      "answers": [
+        {
+          "content": "Måndag",
+          "is_correct": false
+        },
+        {
+          "content": "Tisdag",
+          "is_correct": true
+        },
+        {
+          "content": "Onsdag",
+          "is_correct": false
+        },
+        {
+          "content": "Torsdag",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "Hur många cyklister räknades år 2022 enligt diagrammet?",
+      "explanation": "Läs av stapeln för 2022 (tredje stapeln): värdet är 14 900.",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "topic": "diagram",
+      "question_set": "DTK",
+      "answers": [
+        {
+          "content": "13500",
+          "is_correct": false
+        },
+        {
+          "content": "14900",
+          "is_correct": true
+        },
+        {
+          "content": "16300",
+          "is_correct": false
+        },
+        {
+          "content": "19000",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "Med cirka hur många procent ökade antalet cyklister från 2020 till 2021?",
+      "explanation": "Ökning = 13 500 – 12 000 = 1 500. Dividera med 12 000 ⇒ 1 500/12 000 ≈ 0,125 = 12,5 % ≈ 13 %.",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "topic": "diagram",
+      "question_set": "DTK",
+      "answers": [
+        {
+          "content": "10 %",
+          "is_correct": false
+        },
+        {
+          "content": "12 %",
+          "is_correct": false
+        },
+        {
+          "content": "11 %",
+          "is_correct": false
+        },
+        {
+          "content": "13 %",
+          "is_correct": true
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "Mellan vilka två på varandra följande år var den procentuella ökningen av cyklister störst?",
+      "explanation": "Beräkna procentuell ökning varje mellanårspar: 2020–21 ≈ 12,5 %, 2021–22 ≈ 10,4 %, 2022–23 ≈ 15,4 %, 2023–24 ≈ 10,5 %. Störst mellan 2022 och 2023.",
+      "difficulty": 3,
+      "type": "multiple_choice",
+      "topic": "diagram",
+      "question_set": "DTK",
+      "answers": [
+        {
+          "content": "2020–2021",
+          "is_correct": false
+        },
+        {
+          "content": "2021–2022",
+          "is_correct": false
+        },
+        {
+          "content": "2022–2023",
+          "is_correct": true
+        },
+        {
+          "content": "2023–2024",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "Vilken station ligger längst norrut på kartan?",
+      "explanation": "Högsta y-koordinaten anger nordligast läge; station D har y = 8 och ligger därför längst norrut.",
+      "difficulty": 1,
+      "type": "multiple_choice",
+      "topic": "karta",
+      "question_set": "DTK",
+      "answers": [
+        {
+          "content": "Station C",
+          "is_correct": false
+        },
+        {
+          "content": "Station D",
+          "is_correct": true
+        },
+        {
+          "content": "Station B",
+          "is_correct": false
+        },
+        {
+          "content": "Station A",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "Ungefär hur långt är det fågelvägen mellan station A och station C?",
+      "explanation": "dx = 4, dy = 6 ⇒ √(4² + 6²) ≈ 7,2 rutor. Varje ruta är 5 km ⇒ 7,2 × 5 ≈ 36 km.",
+      "difficulty": 2,
+      "type": "multiple_choice",
+      "topic": "karta",
+      "question_set": "DTK",
+      "answers": [
+        {
+          "content": "36 km",
+          "is_correct": true
+        },
+        {
+          "content": "30 km",
+          "is_correct": false
+        },
+        {
+          "content": "42 km",
+          "is_correct": false
+        },
+        {
+          "content": "55 km",
+          "is_correct": false
+        }
+      ]
+    },
+    {
+      "passage_id": "auto",
+      "content": "En bil kör rakaste vägen från station A till C och därefter direkt till D. Hur lång blir den totala sträckan?",
+      "explanation": "A–C ≈ 36 km (från föregående beräkning). C–D: dx = 5, dy = 1 ⇒ √26 ≈ 5,1 rutor ⇒ 5,1 × 5 ≈ 25,5 km. Totalt ≈ 61,5 km ≈ 62 km.",
+      "difficulty": 3,
+      "type": "multiple_choice",
+      "topic": "karta",
+      "question_set": "DTK",
+      "answers": [
+        {
+          "content": "55 km",
+          "is_correct": false
+        },
+        {
+          "content": "58 km",
+          "is_correct": false
+        },
+        {
+          "content": "60 km",
+          "is_correct": false
+        },
+        {
+          "content": "62 km",
+          "is_correct": true
+        }
+      ]
+    }
+  ]
+}

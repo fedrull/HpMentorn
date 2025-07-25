@@ -11,15 +11,21 @@ import { tokenCookie } from "~/sessions";
 import { Card } from "~/components/ui/card";
 import { Button } from "~/components/ui/button";
 import { cn } from "~/lib/utils";
+import ChartRenderer from "~/components/ui/ChartRenderer";
 
 /* ---------- small helper types (enough to satisfy TS) ------------- */
 type Answer = { id: string; content: string; is_correct: boolean };
 type Question = { id: string; content: string; answers: Answer[] };
+type ImagePrompt = {
+  chart_config?: any;
+  [key: string]: any;
+};
 type PassagePayload = {
   id: string;
   title: string;
   content: string;
   imageUrl: string | null;
+  imagePrompt?: ImagePrompt;
   questions: Question[];
 };
 
@@ -39,7 +45,6 @@ export async function loader({ params, request }: LoaderFunctionArgs) {
 
   const data: PassagePayload = await apiRes.json();
 
-  // ❌ REMOVE console.log here since it won't show in vite:dev
   return json(data);
 }
 
@@ -47,8 +52,7 @@ export async function loader({ params, request }: LoaderFunctionArgs) {
 export default function PassagePage() {
   const passage = useLoaderData<typeof loader>();
 
-  // ✅ SEE DATA IN BROWSER CONSOLE
-  console.log("passage", passage);
+  console.log("💬 passage", passage);
 
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [submitted, setSubmitted] = useState(false);
@@ -63,6 +67,15 @@ export default function PassagePage() {
       {/* ----------- passage header ------------ */}
       <Card className="prose max-w-none p-6">
         <h2>{passage.title}</h2>
+
+        {/* ⬇️ Visa interaktivt diagram om chart_config finns */}
+        {passage.imagePrompt?.chart_config && (
+          <div className="my-4">
+            <ChartRenderer chartConfig={passage.imagePrompt.chart_config} />
+          </div>
+        )}
+
+        {/* ⬇️ Visa fallback-bild om den finns */}
         {passage.imageUrl && (
           <img
             src={passage.imageUrl}
@@ -70,6 +83,7 @@ export default function PassagePage() {
             className="my-4 rounded-xl"
           />
         )}
+
         <p>{passage.content}</p>
       </Card>
 

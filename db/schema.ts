@@ -1,4 +1,5 @@
 import { relations } from "drizzle-orm";
+import { jsonb } from "drizzle-orm/pg-core";
 import {
   pgTable,
   uuid,
@@ -19,6 +20,7 @@ export const passages = pgTable("passages", {
   title: varchar("title", { length: 255 }).notNull(),
   content: text("content"),
   imageUrl: text("image_url"),
+  imagePrompt: jsonb("image_prompt"),
 });
 
 export const users = pgTable("users", {
