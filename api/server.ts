@@ -9,6 +9,7 @@ import loginRoutes from "./routes/auth.login";
 import registerRoutes from "./routes/auth.register";
 import userRoutes from "./routes/user.routes";
 import { registerLimiter, loginLimiter } from "./middleware/rateLimiter";
+import premiumRoutes from "./routes/premium.routes";
 
 import questionRoutes from "./routes/questions.routes";
 import questionsBySetAndTopicRoutes from "./routes/questionsBySetAndTopic.routes"; // ✅ FIXAT
@@ -16,6 +17,8 @@ import questionSetRoutes from "./routes/questionSets.routes";
 import questionSetTopicsRoutes from "./routes/questionSetTopics.routes";
 import progressRoutes from "./routes/progress.routes";
 import passageRoutes from "./routes/passages.routes";
+
+
 
 dotenv.config();
 
@@ -37,6 +40,7 @@ app.use(cors({
 // 🔐 Rate Limiting för auth
 app.use("/auth/register", registerLimiter);
 app.use("/auth/login", loginLimiter);
+app.use("/premium", premiumRoutes);
 
 // 🔐 Auth Routes
 app.use("/auth/login", loginRoutes);

@@ -30,6 +30,8 @@ export const users = pgTable("users", {
   passwordHash: text("password_hash").notNull(),
   createdAt: timestamp("created_at").defaultNow().notNull(),
   updatedAt: timestamp("updated_at").defaultNow().notNull(),
+  isPremium: boolean("is_premium").default(false),
+  role: text("role").default("user").notNull(),
 });
 
 export const questions = pgTable("questions", {

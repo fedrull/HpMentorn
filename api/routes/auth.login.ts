@@ -16,13 +16,14 @@ router.post("/", async (req, res) => {
   }
 
   try {
-    // Hämta användare med name och passwordHash
+    // Hämta användare med isPremium och passwordHash
     const [foundUser] = await db
       .select({
         id: users.id,
         email: users.email,
         name: users.name,
         passwordHash: users.passwordHash,
+        isPremium: users.isPremium, // ✅ hämta premiumstatus
       })
       .from(users)
       .where(eq(users.email, email))
@@ -37,12 +38,13 @@ router.post("/", async (req, res) => {
       return res.status(401).json({ error: "Invalid email or password." });
     }
 
-    // Skapa token med name inkluderat
+    // Skapa token med isPremium inkluderat
     const token = jwt.sign(
       {
         id: foundUser.id,
         email: foundUser.email,
         name: foundUser.name,
+        isPremium: foundUser.isPremium, // ✅ inkludera i JWT
       },
       process.env.JWT_SECRET || "your_jwt_secret",
       { expiresIn: "1h" }
