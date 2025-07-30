@@ -20,10 +20,7 @@ export const getPremiumQuestions = async (req: Request, res: Response) => {
   }
 
   try {
-    const questionsData = await db
-      .select()
-      .from(questions)
-      .limit(10);
+    const questionsData = await db.select().from(questions);
 
     const questionIds = questionsData.map((q) => q.id);
 
@@ -34,10 +31,22 @@ export const getPremiumQuestions = async (req: Request, res: Response) => {
           .where(inArray(answers.question_id, questionIds))
       : [];
 
-    const questionsWithAnswers = questionsData.map((q) => ({
-      ...q,
-      answers: answersData.filter((a) => a.question_id === q.id),
-    }));
+    // 👇 Skapa en lookup-tabell så vi slipper filter() flera gånger
+    const answerMap = new Map<string, typeof answers.$inferSelect[]>();
+    for (const answer of answersData) {
+      if (!answerMap.has(answer.question_id)) {
+        answerMap.set(answer.question_id, []);
+      }
+      answerMap.get(answer.question_id)?.push(answer);
+    }
+
+    // 👇 Koppla ihop frågor + svar, men ta bara med de som har svar
+    const questionsWithAnswers = questionsData
+      .map((q) => ({
+        ...q,
+        answers: answerMap.get(q.id) ?? [],
+      }))
+      .filter((q) => q.answers.length > 0) // 👈 Endast frågor med svar
 
     return res.status(200).json({ questions: questionsWithAnswers });
   } catch (err) {
