@@ -1,130 +1,106 @@
-import { ActionFunctionArgs, json, redirect } from "@remix-run/node";
-import { Form, useActionData, useNavigation } from "@remix-run/react";
+// app/routes/auth.register.tsx
+"use client";
+
+import { useEffect, useState } from "react";
+import { createUserWithEmailAndPassword, updateProfile } from "firebase/auth";
+import { auth } from "~/lib/firebase";
+import { Moon, Sun } from "lucide-react";
 import { Input } from "~/components/ui/input";
 import { Button } from "~/components/ui/button";
-import { useEffect, useState } from "react";
-import { tokenCookie } from "~/sessions";
-import { Moon, Sun } from "lucide-react";
-import { API_URL } from "~/env.server";
 
-const REGISTER_URL = `${API_URL}/auth/register`;
+const API_URL = (import.meta as any).env?.VITE_API_URL ?? "http://localhost:3000";
 
-type ActionData = {
-  error?: string;
-};
-
-// ✅ Server-side registreringshantering
-export async function action({ request }: ActionFunctionArgs) {
-  const formData = await request.formData();
-  const name = formData.get("name");
-  const email = formData.get("email");
-  const password = formData.get("password");
-
-  if (
-    typeof name !== "string" ||
-    typeof email !== "string" ||
-    typeof password !== "string"
-  ) {
-    return json<ActionData>({ error: "Ogiltig inmatning." }, { status: 400 });
-  }
-
-  try {
-    const response = await fetch(REGISTER_URL, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ name, email, password }),
-    });
-
-    if (!response.ok) {
-      const errorData = await response.json();
-      return json<ActionData>(
-        { error: errorData?.message ?? "Registreringen misslyckades." },
-        { status: response.status }
-      );
-    }
-
-    const { token } = await response.json();
-
-    return redirect("/dashboard", {
-      headers: {
-        "Set-Cookie": await tokenCookie.serialize(token),
-      },
-    });
-    
-  } catch (error) {
-    return json<ActionData>(
-      { error: "Något gick fel. Försök igen!" },
-      { status: 500 }
-    );
-  }
-}
-
-// ✅ Register form
 export default function RegisterPage() {
-  const actionData = useActionData<ActionData>();
-  const navigation = useNavigation();
-  const isSubmitting = navigation.state === "submitting";
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [status, setStatus] = useState("");
+  const [error, setError] = useState<string | null>(null);
 
   const [darkMode, setDarkMode] = useState(() => {
-    return (
-      typeof window !== "undefined" &&
-      window.localStorage.getItem("theme") === "dark"
-    );
+    if (typeof window === "undefined") return false;
+    return window.localStorage.getItem("theme") === "dark";
   });
 
   useEffect(() => {
-    if (darkMode) {
-      document.documentElement.classList.add("dark");
-      window.localStorage.setItem("theme", "dark");
-    } else {
-      document.documentElement.classList.remove("dark");
-      window.localStorage.setItem("theme", "light");
+    document.documentElement.classList.toggle("dark", darkMode);
+    if (typeof window !== "undefined") {
+      window.localStorage.setItem("theme", darkMode ? "dark" : "light");
     }
   }, [darkMode]);
+
+  const onSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError(null);
+    try {
+      setStatus("Skapar konto…");
+      const cred = await createUserWithEmailAndPassword(auth, email, password);
+
+      // spara visningsnamn i Firebase-profilen (om angivet)
+      if (name) {
+        await updateProfile(cred.user, { displayName: name });
+      }
+
+      // hämta ID-token och synka användaren i din DB
+      const idToken = await cred.user.getIdToken();
+      setStatus("Synkar konto…");
+      const r1 = await fetch(`${API_URL}/auth/firebase-login`, {
+        method: "POST",
+        headers: { Authorization: `Bearer ${idToken}` },
+      });
+      if (!r1.ok) throw new Error(`firebase-login: ${r1.status}`);
+
+      // klart → vidare till dashboard
+      window.location.href = "/dashboard";
+    } catch (e: any) {
+      setStatus("");
+      setError(mapFirebaseError(e));
+    }
+  };
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-background text-foreground">
       <div className="w-full max-w-md space-y-6 p-6 border rounded-xl shadow-sm bg-card relative">
-        {/* 🌗 Dark Mode Toggle */}
+        {/* Dark-mode */}
         <button
           onClick={() => setDarkMode(!darkMode)}
           className="absolute top-4 right-4 p-2 rounded-lg bg-secondary text-secondary-foreground"
+          aria-label="Växla tema"
         >
           {darkMode ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
         </button>
 
         <h1 className="text-2xl font-bold text-center">Skapa konto</h1>
 
-        {actionData?.error && (
-          <p className="text-red-500 text-center">{actionData.error}</p>
-        )}
+        {error && <p className="text-red-600 text-sm text-center">{error}</p>}
+        {status && <p className="text-sm text-muted-foreground text-center">{status}</p>}
 
-        <Form method="post" className="space-y-4">
+        <form onSubmit={onSubmit} className="space-y-4">
           <div>
             <label htmlFor="name" className="block text-sm mb-1">
-              Namn
+              Namn (valfritt)
             </label>
-            <Input type="text" name="name" id="name" required />
+            <Input id="name" value={name} onChange={(e) => setName(e.target.value)} />
           </div>
 
           <div>
             <label htmlFor="email" className="block text-sm mb-1">
               E-post
             </label>
-            <Input type="email" name="email" id="email" required />
+            <Input id="email" type="email" required
+              value={email} onChange={(e) => setEmail(e.target.value)} />
           </div>
 
           <div>
             <label htmlFor="password" className="block text-sm mb-1">
               Lösenord
             </label>
-            <Input type="password" name="password" id="password" required />
+            <Input id="password" type="password" required
+              value={password} onChange={(e) => setPassword(e.target.value)} />
           </div>
 
-          <Button type="submit" className="w-full" disabled={isSubmitting}>
-            {isSubmitting ? "Skapar konto..." : "Skapa konto"}
-          </Button>
-        </Form>
+          <Button type="submit" className="w-full">Skapa konto</Button>
+        </form>
 
         <p className="text-center text-sm text-muted-foreground">
           Har du redan ett konto?{" "}
@@ -135,4 +111,18 @@ export default function RegisterPage() {
       </div>
     </div>
   );
+}
+
+function mapFirebaseError(e: any): string {
+  const code = e?.code as string | undefined;
+  switch (code) {
+    case "auth/email-already-in-use":
+      return "E-postadressen används redan.";
+    case "auth/invalid-email":
+      return "Ogiltig e-postadress.";
+    case "auth/weak-password":
+      return "Lösenordet är för svagt (minst 6 tecken).";
+    default:
+      return e?.message ?? "Kunde inte skapa konto.";
+  }
 }

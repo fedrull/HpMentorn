@@ -1,113 +1,87 @@
-import {
-  json,
-  redirect,
-  type ActionFunctionArgs,
-} from "@remix-run/node";
-import { Form, useActionData, useNavigation } from "@remix-run/react";
-import { useEffect, useState } from "react";
+// app/routes/auth.login.tsx
+"use client";
+
+import { useState } from "react";
+import { signInWithPopup } from "firebase/auth";
+import { auth, googleProvider } from "~/lib/firebase";
 import { Moon, Sun } from "lucide-react";
-import { Input } from "~/components/ui/input";
 import { Button } from "~/components/ui/button";
-import { commitToken } from "~/sessions";          // ⬅️ använd helpern
-import { API_URL } from "~/env.server";
 
-const LOGIN_URL = `${API_URL}/auth/login`;
+const API_URL = (import.meta as any).env?.VITE_API_URL ?? "http://localhost:3000";
 
-type ActionData = { error?: string };
+export default function AuthLoginPage() {
+  const [status, setStatus] = useState("");
+  const [error, setError] = useState<string | null>(null);
+  const [darkMode, setDarkMode] = useState(() => {
+    if (typeof window === "undefined") return false;
+    return window.localStorage.getItem("theme") === "dark";
+  });
 
-// ─────────────────────────────────────────────────────
-//  SERVER: action
-// ─────────────────────────────────────────────────────
-export async function action({ request }: ActionFunctionArgs) {
-  const formData = await request.formData();
-  const email = formData.get("email");
-  const password = formData.get("password");
-
-  try {
-    const res = await fetch(LOGIN_URL, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ email, password }),
-    });
-
-    if (!res.ok) {
-      const { message } = await res.json();
-      return json<ActionData>(
-        { error: message ?? "Inloggningen misslyckades." },
-        { status: res.status },
-      );
+  const toggleTheme = () => {
+    const v = !darkMode;
+    setDarkMode(v);
+    if (typeof document !== "undefined") {
+      document.documentElement.classList.toggle("dark", v);
     }
+    if (typeof window !== "undefined") {
+      window.localStorage.setItem("theme", v ? "dark" : "light");
+    }
+  };
 
-    const { token } = await res.json();
+  const doGoogleLogin = async () => {
+    setError(null);
+    try {
+      setStatus("Öppnar Google…");
+      const { user } = await signInWithPopup(auth, googleProvider);
+       
+      const idToken = await user.getIdToken(true);
 
-    return redirect("/dashboard", {
-      headers: {
-        "Set-Cookie": await commitToken(token),  // ❗️ vänta här också
-      },
-    });
-  } catch {
-    return json<ActionData>(
-      { error: "Något gick fel. Försök igen!" },
-      { status: 500 },
-    );
-  }
-}
+      setStatus("Synkar konto…");
+      const r1 = await fetch(`${API_URL}/auth/firebase-login`, {
+        method: "POST",
+        headers: { Authorization: `Bearer ${idToken}` },
+      });
+      if (!r1.ok) throw new Error(`firebase-login: ${r1.status}`);
 
-// ─────────────────────────────────────────────────────
-//  CLIENT: React-komponenten
-// ─────────────────────────────────────────────────────
-export default function LoginPage() {
-  const actionData = useActionData<ActionData>();
-  const navigation = useNavigation();
-  const [darkMode, setDarkMode] = useState(() =>
-    typeof window !== "undefined" &&
-    window.localStorage.getItem("theme") === "dark",
-  );
+      setStatus("Hämtar profil…");
+      const r2 = await fetch(`${API_URL}/auth/me`, {
+        headers: { Authorization: `Bearer ${idToken}` },
+      });
+      if (!r2.ok) throw new Error(`auth/me: ${r2.status}`);
 
-  useEffect(() => {
-    document.documentElement.classList.toggle("dark", darkMode);
-    window.localStorage.setItem("theme", darkMode ? "dark" : "light");
-  }, [darkMode]);
-
-  const isSubmitting = navigation.state === "submitting";
+      // Allt klart → vidare!
+      window.location.href = "/dashboard";
+    } catch (e: any) {
+      setError(e?.message ?? "Login failed");
+      setStatus("");
+    }
+  };
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-background text-foreground">
       <div className="w-full max-w-md space-y-6 p-6 border rounded-xl shadow-sm bg-card relative">
-
-        {/* Dark-mode-knapp */}
+        {/* Dark-mode */}
         <button
-          onClick={() => setDarkMode(!darkMode)}
+          onClick={toggleTheme}
           className="absolute top-4 right-4 p-2 rounded-lg bg-secondary text-secondary-foreground"
+          aria-label="Växla tema"
         >
           {darkMode ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
         </button>
 
         <h1 className="text-2xl font-bold text-center">Logga in</h1>
 
-        {actionData?.error && (
-          <p className="text-red-500 text-center">{actionData.error}</p>
-        )}
+        {/* Google-knapp */}
+        <Button onClick={doGoogleLogin} className="w-full">
+          Fortsätt med Google
+        </Button>
 
-        <Form method="post" className="space-y-4">
-          <div>
-            <label htmlFor="email" className="block text-sm mb-1">E-post</label>
-            <Input id="email" type="email" name="email" required />
-          </div>
+        {status && <p className="text-sm text-muted-foreground text-center">{status}</p>}
+        {error && <p className="text-sm text-red-600 text-center">{error}</p>}
 
-          <div>
-            <label htmlFor="password" className="block text-sm mb-1">Lösenord</label>
-            <Input id="password" type="password" name="password" required />
-          </div>
-
-          <Button type="submit" className="w-full" disabled={isSubmitting}>
-            {isSubmitting ? "Loggar in…" : "Logga in"}
-          </Button>
-        </Form>
-
-        <p className="text-center text-sm text-muted-foreground">
-          Har du inget konto?{" "}
-          <a href="/auth/register" className="text-primary underline">Skapa ett här</a>
+        {/* Valfritt: länk till terms/policy */}
+        <p className="text-center text-xs text-muted-foreground">
+          Genom att fortsätta godkänner du våra villkor och integritetspolicy.
         </p>
       </div>
     </div>

@@ -1,13 +1,16 @@
-import { LoaderFunctionArgs, json, redirect } from "@remix-run/node";
-import { useLoaderData } from "@remix-run/react";
-import { API_URL, JWT_SECRET } from "~/env.server";
-import { getSession } from "~/sessions";
-import jwt from "jsonwebtoken";
-const { verify } = jwt;
+// app/routes/dashboard.tsx
+"use client";
+
+import { useEffect, useState } from "react";
+import { onAuthStateChanged } from "firebase/auth";
+import { auth } from "~/lib/firebase";
 
 import Header from "~/components/dashboard/header";
 import QuestionSetCard from "~/components/dashboard/questionSetCard";
 import RightPanel from "~/components/dashboard/rightPanel";
+
+const API_URL =
+  (import.meta as any).env?.VITE_API_URL ?? "http://localhost:3000";
 
 type QuestionSet = {
   id: string;
@@ -18,26 +21,56 @@ type QuestionSet = {
   prognosis: number; // 0–2
 };
 
-export async function loader({ request }: LoaderFunctionArgs) {
-  const cookieHeader = request.headers.get("Cookie");
-  const session = await getSession(cookieHeader);
-  const token = session.get("token");
-
-  if (!token) return redirect("/auth/login");
-
-  const decoded = verify(token, JWT_SECRET!) as { id: string; name: string };
-  const userId = decoded.id;
-  const name = decoded.name;
-
-  const res = await fetch(`${API_URL}/question-sets?userId=${userId}`);
-  if (!res.ok) throw new Error("Failed to fetch question sets");
-  const questionSets: QuestionSet[] = await res.json();
-
-  return json({ name, questionSets });
-}
+type Me = {
+  id: string;
+  email: string;
+  name: string | null;
+  role: "user" | "admin";
+  isPremium: boolean;
+};
 
 export default function Dashboard() {
-  const { name, questionSets } = useLoaderData<typeof loader>();
+  const [me, setMe] = useState<Me | null>(null);
+  const [questionSets, setQuestionSets] = useState<QuestionSet[]>([]);
+
+  useEffect(() => {
+    const unsub = onAuthStateChanged(auth, async (fbUser) => {
+      if (!fbUser) {
+        window.location.href = "/auth/login";
+        return;
+      }
+      try {
+        const idToken = await fbUser.getIdToken(true); // force fresh token
+
+        // 1) Hämta /auth/me
+        const rMe = await fetch(`${API_URL}/auth/me`, {
+          headers: { Authorization: `Bearer ${idToken}` },
+        });
+        if (!rMe.ok) {
+          window.location.href = "/auth/login";
+          return;
+        }
+        const meJson: Me = await rMe.json();
+        setMe(meJson);
+
+        // 2) Hämta question sets
+        const rSets = await fetch(
+          `${API_URL}/question-sets?userId=${meJson.id}`,
+          { headers: { Authorization: `Bearer ${idToken}` } }
+        );
+        if (rSets.ok) {
+          const sets: QuestionSet[] = await rSets.json();
+          setQuestionSets(sets);
+        }
+      } catch {
+        window.location.href = "/auth/login";
+      }
+    });
+
+    return () => unsub();
+  }, []);
+
+  const name = me?.name ?? me?.email ?? "";
 
   const quantitative = questionSets.filter((q) =>
     ["XYZ", "KVA", "NOG", "DTK"].includes(q.name)

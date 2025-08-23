@@ -11,6 +11,7 @@ import "./tailwind.css";
 
 import NavbarPublic from "~/components/layout/navbarPublic";
 import NavbarDashboard from "~/components/layout/navbarDashboard";
+import { AuthProvider } from "~/lib/useAuth"; // ← NEW
 
 export const links: LinksFunction = () => [
   { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -21,14 +22,15 @@ export const links: LinksFunction = () => [
   },
   {
     rel: "stylesheet",
-    href: "https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,14..32,100..900;1,14..32,100..900&display=swap",
+    href:
+      "https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,14..32,100..900;1,14..32,100..900&display=swap",
   },
 ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
   const location = useLocation();
 
-  /** ⏩ Dashboard‑vägar som ska ha container + padding */
+  // Routes that should use the dashboard layout spacing
   const isDashboard = ["/dashboard", "/categories", "/questions"].some((path) =>
     location.pathname.startsWith(path)
   );
@@ -42,29 +44,21 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Links />
       </head>
 
-      {/* 🟢 bg-white för att matcha nav‑baren och marknadssektionerna */}
       <body className="min-h-screen bg-white text-foreground flex flex-col antialiased">
-        {/* 🔄 Välj navbar beroende på route */}
-        {isDashboard ? <NavbarDashboard /> : <NavbarPublic />}
+        {/* Provide auth to nav + page content */}
+        <AuthProvider>
+          {isDashboard ? <NavbarDashboard /> : <NavbarPublic />}
 
-        {/* 🌍 Main‑innehåll */}
-        <main
-          className={
-            isDashboard
-              ? "flex-grow container mx-auto p-6"
-              : "flex-grow" /* marketing‑sidor (full bredd) */
-          }
-        >
-          {children}
-        </main>
+          <main className={isDashboard ? "flex-grow container mx-auto p-6" : "flex-grow"}>
+            {children}
+          </main>
 
-        {/* 📌 FOOTER */}
-        <footer className="p-4 text-center text-sm text-muted-foreground">
-          &copy; {new Date().getFullYear()} HP‑Mentorn. Alla rättigheter
-          reserverade.
-        </footer>
+          <footer className="p-4 text-center text-sm text-muted-foreground">
+            &copy; {new Date().getFullYear()} HP-Mentorn. Alla rättigheter
+            reserverade.
+          </footer>
+        </AuthProvider>
 
-        {/* Remix scripts */}
         <ScrollRestoration />
         <Scripts />
       </body>
@@ -73,5 +67,6 @@ export function Layout({ children }: { children: React.ReactNode }) {
 }
 
 export default function App() {
+  // Keep this as-is; Layout wraps <Outlet /> for you.
   return <Outlet />;
 }

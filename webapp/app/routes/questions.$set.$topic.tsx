@@ -1,56 +1,92 @@
-import { LoaderFunctionArgs, json, redirect } from "@remix-run/node";
-import { useLoaderData } from "@remix-run/react";
-import { getSession } from "~/sessions";
-import jwt from "jsonwebtoken";
-import { useState } from "react";
+// app/routes/questions.$set.$topic.tsx
+"use client";
+
+import { useEffect, useState } from "react";
+import { useParams } from "@remix-run/react";
+import { onAuthStateChanged } from "firebase/auth";
+import { auth } from "~/lib/firebase";
 import { Button } from "~/components/ui/button";
 import ChartRenderer from "~/components/ui/ChartRenderer";
 
-const { verify } = jwt;
+const API_URL =
+  (import.meta as any).env?.VITE_API_URL ?? "http://localhost:3000";
 
-export async function loader({ request, params }: LoaderFunctionArgs) {
-  const { API_URL, JWT_SECRET } = await import("~/env.server");
-
-  const cookieHeader = request.headers.get("Cookie");
-  const session = await getSession(cookieHeader);
-  const token = session.get("token");
-
-  if (!token) return redirect("/auth/login");
-
-  const decoded = verify(token, JWT_SECRET!) as { id: string };
-  const userId = decoded.id;
-  const { set, topic } = params;
-
-  // Fetch questions
-  const res = await fetch(`${API_URL}/questions/${set}/${topic}`);
-  if (!res.ok) throw new Error("Kunde inte hämta frågor");
-  const questions = await res.json();
-
-  // Fetch latest attempt
-  const attemptRes = await fetch(
-    `${API_URL}/progress/attempt?userId=${userId}&set=${set}&topic=${topic}`
-  );
-  if (!attemptRes.ok) throw new Error("Kunde inte hämta attempt-nummer");
-  const { latestAttempt } = await attemptRes.json();
-  const nextAttempt = latestAttempt + 1;
-
-  return json({ set, topic, questions, token, userId, attemptNumber: nextAttempt });
-}
+type Answer = { id: string; content: string; is_correct: boolean };
+type Passage = {
+  id: string;
+  title: string;
+  content: string;
+  imageUrl?: string | null;
+  imagePrompt?: { chart_config?: any } | null;
+};
+type Question = {
+  id: string;
+  content: string;
+  explanation?: string;
+  answers: Answer[];
+  passage?: Passage | null;
+};
 
 export default function QuizPage() {
-  const { set, topic, questions, token, userId, attemptNumber } =
-    useLoaderData<typeof loader>();
+  const { set, topic } = useParams();
+  const [questions, setQuestions] = useState<Question[]>([]);
+  const [attemptNumber, setAttemptNumber] = useState<number>(1);
+  const [userId, setUserId] = useState<string>("");
+  const [idToken, setIdToken] = useState<string>("");
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
   const [showExplanation, setShowExplanation] = useState(false);
 
-  const question = questions[currentIndex];
-  const passage = question?.passage;
+  // Init: auth + ladda data
+  useEffect(() => {
+    const unsub = onAuthStateChanged(auth, async (fbUser) => {
+      if (!fbUser) {
+        window.location.href = "/auth/login";
+        return;
+      }
+      if (!set || !topic) return;
 
-  // 🔍 Loggar första frågan och dess passage
-  console.log("🚨 Första frågan:", questions[0]);
-  console.log("👉 Första frågans passage:", questions[0]?.passage);
+      try {
+        const tok = await fbUser.getIdToken(true);
+        setIdToken(tok);
+
+        // 1) /auth/me för userId
+        const rMe = await fetch(`${API_URL}/auth/me`, {
+          headers: { Authorization: `Bearer ${tok}` },
+        });
+        if (!rMe.ok) {
+          window.location.href = "/auth/login";
+          return;
+        }
+        const me = await rMe.json();
+        setUserId(me.id);
+
+        // 2) Frågor
+        const rQ = await fetch(`${API_URL}/questions/${set}/${topic}`);
+        if (rQ.ok) {
+          const qs: Question[] = await rQ.json();
+          setQuestions(qs);
+        }
+
+        // 3) Attempt-nummer
+        const rA = await fetch(
+          `${API_URL}/progress/attempt?userId=${me.id}&set=${set}&topic=${topic}`,
+          { headers: { Authorization: `Bearer ${tok}` } }
+        );
+        if (rA.ok) {
+          const { latestAttempt } = await rA.json();
+          setAttemptNumber(Number(latestAttempt ?? 0) + 1);
+        }
+      } catch {
+        window.location.href = "/auth/login";
+      }
+    });
+    return () => unsub();
+  }, [set, topic]);
+
+  const question = questions[currentIndex];
+  const passage = question?.passage ?? null;
 
   if (!question) {
     return (
@@ -72,15 +108,14 @@ export default function QuizPage() {
 
   async function handleAnswer(idx: number) {
     setSelected(idx);
-
     const selectedAnswerId = question.answers[idx].id;
 
     try {
-      await fetch("http://localhost:3000/progress", {
+      await fetch(`${API_URL}/progress`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
-          Authorization: `Bearer ${token}`,
+          ...(idToken ? { Authorization: `Bearer ${idToken}` } : {}),
         },
         body: JSON.stringify({
           userId,
@@ -108,7 +143,7 @@ export default function QuizPage() {
           <div className="mb-4 p-4 rounded bg-muted text-sm text-muted-foreground shadow-inner animate-fade-in">
             <h3 className="font-semibold">{passage.title}</h3>
 
-            {/* Visa interaktivt diagram — felsökning aktiv */}
+            {/* Interaktivt diagram */}
             <div className="my-4">
               <ChartRenderer chartConfig={passage.imagePrompt?.chart_config} />
             </div>

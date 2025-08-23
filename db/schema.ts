@@ -27,10 +27,11 @@ export const users = pgTable("users", {
   id: uuid("id").primaryKey().defaultRandom(),
   name: varchar("name", { length: 50 }).notNull(),
   email: text("email").notNull().unique(),
-  passwordHash: text("password_hash").notNull(),
+  passwordHash: text("password_hash"), 
+  firebaseUid: text("firebase_uid").unique(),
   createdAt: timestamp("created_at").defaultNow().notNull(),
   updatedAt: timestamp("updated_at").defaultNow().notNull(),
-  isPremium: boolean("is_premium").default(false),
+  isPremium: boolean("is_premium").default(false).notNull(),
   role: text("role").default("user").notNull(),
 });
 
