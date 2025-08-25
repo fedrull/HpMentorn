@@ -3,10 +3,10 @@
 /* ------------------------------------------------------------------ */
 
 import React, { useState } from "react";
-import { json, redirect } from "@remix-run/node";
+import { json } from "@remix-run/node";
 import type { LoaderFunctionArgs } from "@remix-run/node";
 import { useLoaderData } from "@remix-run/react";
-import { tokenCookie } from "~/sessions";
+import { API_URL } from "~/env.server";
 
 import { Card } from "~/components/ui/card";
 import { Button } from "~/components/ui/button";
@@ -30,35 +30,28 @@ type PassagePayload = {
 };
 
 /* ----------------------  LOADER  ---------------------------------- */
-export async function loader({ params, request }: LoaderFunctionArgs) {
-  const token = await tokenCookie.parse(request.headers.get("Cookie"));
-  if (!token) throw redirect("/auth/login");
-
+export async function loader({ params }: LoaderFunctionArgs) {
   const { id } = params;
-  const apiRes = await fetch(
-    `http://localhost:3000/api/passages/${id}/questions`,
-    { headers: { Authorization: `Bearer ${token}` } }
-  );
+  if (!id) throw new Response("Missing passage id", { status: 400 });
 
-  if (!apiRes.ok)
+  // ✅ Public endpoint (no Authorization header needed)
+  const apiRes = await fetch(`${API_URL}/passages/${id}/questions`);
+  if (!apiRes.ok) {
     throw new Response("Failed to load passage", { status: apiRes.status });
+  }
 
   const data: PassagePayload = await apiRes.json();
-
   return json(data);
 }
 
 /* ----------------------  COMPONENT  ------------------------------- */
 export default function PassagePage() {
   const passage = useLoaderData<typeof loader>();
-
-  console.log("💬 passage", passage);
-
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [submitted, setSubmitted] = useState(false);
 
   const handleSelect = (qId: string, aId: string) =>
-    setAnswers(prev => ({ ...prev, [qId]: aId }));
+    setAnswers((prev) => ({ ...prev, [qId]: aId }));
 
   const handleFinish = () => setSubmitted(true);
 
@@ -68,14 +61,14 @@ export default function PassagePage() {
       <Card className="prose max-w-none p-6">
         <h2>{passage.title}</h2>
 
-        {/* ⬇️ Visa interaktivt diagram om chart_config finns */}
+        {/* Interaktivt diagram om chart_config finns */}
         {passage.imagePrompt?.chart_config && (
           <div className="my-4">
             <ChartRenderer chartConfig={passage.imagePrompt.chart_config} />
           </div>
         )}
 
-        {/* ⬇️ Visa fallback-bild om den finns */}
+        {/* Fallback-bild */}
         {passage.imageUrl && (
           <img
             src={passage.imageUrl}
@@ -88,13 +81,13 @@ export default function PassagePage() {
       </Card>
 
       {/* ----------- questions ----------------- */}
-      {passage.questions.map(q => {
+      {passage.questions.map((q) => {
         const picked = answers[q.id];
         return (
           <Card key={q.id} className="p-6 space-y-4">
             <p className="font-medium">{q.content}</p>
 
-            {q.answers.map(a => {
+            {q.answers.map((a) => {
               const isPicked = picked === a.id;
               const showCorrect = submitted && a.is_correct;
               const wrongPick = submitted && isPicked && !a.is_correct;
@@ -119,7 +112,7 @@ export default function PassagePage() {
             {submitted && (
               <p className="text-sm italic">
                 Correct answer:{" "}
-                {q.answers.find(a => a.is_correct)?.content ?? "-"}
+                {q.answers.find((a) => a.is_correct)?.content ?? "-"}
               </p>
             )}
           </Card>
@@ -128,9 +121,7 @@ export default function PassagePage() {
 
       <Button
         onClick={handleFinish}
-        disabled={
-          submitted || passage.questions.some(q => !answers[q.id])
-        }
+        disabled={submitted || passage.questions.some((q) => !answers[q.id])}
         className="w-full"
       >
         {submitted ? "Completed" : "Submit answers"}

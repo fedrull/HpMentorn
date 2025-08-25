@@ -48,7 +48,7 @@ export default function QuizPage() {
       if (!set || !topic) return;
 
       try {
-        const tok = await fbUser.getIdToken(true);
+        const tok = await fbUser.getIdToken(); //(chanched)
         setIdToken(tok);
 
         // 1) /auth/me för userId

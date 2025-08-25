@@ -43,7 +43,7 @@ export default function CategoriesSetPage() {
       }
 
       try {
-        const idToken = await fbUser.getIdToken(true); // force fresh
+        const idToken = await fbUser.getIdToken(); // force fresh (chanched)
 
         // 1) Hämta /auth/me för userId
         const rMe = await fetch(`${API_URL}/auth/me`, {

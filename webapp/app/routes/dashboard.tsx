@@ -40,7 +40,7 @@ export default function Dashboard() {
         return;
       }
       try {
-        const idToken = await fbUser.getIdToken(true); // force fresh token
+        const idToken = await fbUser.getIdToken(); // force fresh token (chanched)
 
         // 1) Hämta /auth/me
         const rMe = await fetch(`${API_URL}/auth/me`, {
